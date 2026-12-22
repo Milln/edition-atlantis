@@ -288,9 +288,35 @@ const isFrench = lang === 'fr';
           <Icon name="lucide:shield-check" class="h-7 w-7 text-accent" />
           <span>{t('footer.privacy')}</span>
         </h2>
-        <div class="bg-white border border-gray-200/80 rounded-lg p-6 sm:p-7 shadow-sm space-y-4 text-sm sm:text-base text-gray-700 leading-relaxed">
-          <p>{t('about.privacy_text1')}</p>
-          <p>{t('about.privacy_text2')}</p>
+        <div class="bg-white border border-gray-200/80 rounded-lg p-6 sm:p-7 shadow-sm space-y-6 text-sm sm:text-base text-gray-700 leading-relaxed">
+          <p>{t('about.privacy_intro')}</p>
+
+          <div class="space-y-2 pt-4 border-t border-gray-100">
+            <h3 class="font-serif text-lg font-bold text-primary">{t('about.privacy_controller_title')}</h3>
+            <p>{t('about.privacy_controller_text')}</p>
+          </div>
+
+          <div class="space-y-2 pt-4 border-t border-gray-100">
+            <h3 class="font-serif text-lg font-bold text-primary">{t('about.privacy_hosting_title')}</h3>
+            <p>{t('about.privacy_hosting_text1')}</p>
+            <p>{t('about.privacy_hosting_text2')}</p>
+          </div>
+
+          <div class="space-y-2 pt-4 border-t border-gray-100">
+            <h3 class="font-serif text-lg font-bold text-primary">{t('about.privacy_contact_title')}</h3>
+            <p>{t('about.privacy_contact_text')}</p>
+          </div>
+
+          <div class="space-y-2 pt-4 border-t border-gray-100">
+            <h3 class="font-serif text-lg font-bold text-primary">{t('about.privacy_external_title')}</h3>
+            <p>{t('about.privacy_external_text')}</p>
+          </div>
+
+          <div class="space-y-2 pt-4 border-t border-gray-100">
+            <h3 class="font-serif text-lg font-bold text-primary">{t('about.privacy_rights_title')}</h3>
+            <p>{t('about.privacy_rights_text1')}</p>
+            <p>{t('about.privacy_rights_text2')}</p>
+          </div>
         </div>
       </section>
     </div>
