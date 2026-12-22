@@ -39,12 +39,6 @@ description:
       L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le
       soleil colonial – Au Royaume des cailloux (Atlantis, 2014; Prix Terre
       d'Eghriss 2014) und Les enfants de la Licorne (Atlantis, 2015).
-
-
-      Roman – 232 Seiten
-
-
-      Sammlung France-Algérie 49
     original: false
   en:
     text: >-
@@ -71,12 +65,6 @@ description:
       Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le soleil colonial
       – Au Royaume des cailloux (Atlantis, 2014; Prix Terre d'Eghriss 2014), and
       Les enfants de la Licorne (Atlantis, 2015).
-
-
-      Novel - 232 pages
-
-
-      Collection France-Algérie 49
     original: false
   fr:
     text: >-
@@ -110,12 +98,6 @@ description:
       L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le
       soleil colonial – Au Royaume des cailloux (Atlantis, 2014 ; Prix Terre
       d'Eghriss 2014) et Les enfants de la Licorne (Atlantis, 2015).
-
-
-      Roman - 232 pages
-
-
-      Collection France-Algérie 49
     original: true
 downloads: null
 ---

@@ -79,9 +79,6 @@ description:
 
 
       Neue, überarbeitete und korrigierte Auflage der Ausgabe von 2012.
-
-
-      Sammlung France-Algérie 38
     original: false
   en:
     text: >-
@@ -148,9 +145,6 @@ description:
 
 
       New, revised, and corrected edition of the 2012 edition.
-
-
-      France-Algérie Collection 38
     original: false
   fr:
     text: >-
@@ -216,9 +210,6 @@ description:
 
 
       Nouvelle édition revue et corrigée de l'édition de 2012.
-
-
-      Collection France-Algérie 38
     original: true
 downloads:
   - label: Table des matières

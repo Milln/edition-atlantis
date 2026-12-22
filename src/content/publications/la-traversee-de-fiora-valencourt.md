@@ -58,9 +58,6 @@ description:
 
 
       La Traversée de Fiora Valencourt schließt diese große algerische Saga ab.
-
-
-      Sammlung Frankreich-Algerien 29
     original: false
   en:
     text: >-
@@ -104,9 +101,6 @@ description:
 
       La Traversée de Fiora Valencourt brings this great Algerian saga to a
       close.
-
-
-      France-Algeria Collection 29
     original: false
   fr:
     text: >-
@@ -152,9 +146,6 @@ description:
 
 
       La Traversée de Fiora Valencourt vient clore cette grande saga algérienne.
-
-
-      Collection France-Algérie 29
     original: true
 downloads:
   - label: La Préface de Maurice Calmein

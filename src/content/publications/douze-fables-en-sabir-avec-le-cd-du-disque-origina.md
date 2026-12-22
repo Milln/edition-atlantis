@@ -44,12 +44,6 @@ description:
       Genießen wir sie also ohne Mäßigung, eingedenk der Tatsache, dass sie vor
       allem das Spiegelbild eines großen menschlichen Abenteuers sind, der
       Schaum einer tiefen Vermischung der Seelen. (Maurice Calmein)
-
-
-      Sammlung France-Algérie 39
-
-
-      60 Seiten + 1 CD
     original: false
   en:
     text: >-
@@ -80,12 +74,6 @@ description:
       therefore savor them without moderation, keeping in mind that they are
       above all the reflection of a great human adventure, the foam of a deep
       mixture of souls. (Maurice Calmein)
-
-
-      Collection France-Algérie 39
-
-
-      60 pages + 1 CD
     original: false
   fr:
     text: >-
@@ -117,12 +105,6 @@ description:
       donc sans modération, en ayant à l'esprit qu'elles sont avant tout le
       reflet d'une grande aventure humaine, l'écume d'une profonde mêlée d'âmes.
       (Maurice Calmein)
-
-
-      Collection France-Algérie 39
-
-
-      60 pages + 1 CD
     original: true
 downloads: null
 ---

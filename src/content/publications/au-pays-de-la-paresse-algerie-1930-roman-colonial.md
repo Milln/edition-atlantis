@@ -63,12 +63,6 @@ description:
 
       Neuauflage der Originalausgabe von 1942 (Librairie Alphonse Lemerre,
       Paris) : Au Pays de la Paresse
-
-
-      Sammlung Frankreich-Algerien 57
-
-
-      22 €
     original: false
   en:
     text: >-
@@ -116,12 +110,6 @@ description:
 
       Reprint of the original 1942 edition (Librairie Alphonse Lemerre, Paris) :
       Au Pays de la Paresse
-
-
-      France-Algeria Collection 57
-
-
-      22 €
     original: false
   fr:
     text: >-
@@ -169,12 +157,6 @@ description:
 
       Réédition de l'édition originale de 1942 (Librairie Alphonse Lemerre,
       Paris) : Au Pays de la Paresse
-
-
-      Collection France-Algérie 57
-
-
-      22 €
     original: true
 downloads: null
 ---

@@ -1,12 +1,41 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Home from '../components/Home.astro';
-import { useTranslations } from '../i18n/utils';
+import { useTranslations, getPath } from '../i18n/utils';
 
 const lang = 'de';
 const t = useTranslations(lang);
+const frPath = getPath('/fr/');
+const enPath = getPath('/en/');
 ---
 
 <Layout title={t('nav.home')}>
+  <script slot="head" is:inline define:vars={{ frPath, enPath }}>
+    (function () {
+      if (document.referrer) {
+        try {
+          if (new URL(document.referrer).origin === window.location.origin) return;
+        } catch {}
+      }
+
+      var langs =
+        navigator.languages && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language || ''];
+
+      for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i] || '').toLowerCase().split('-')[0];
+        if (code === 'de') return;
+        if (code === 'fr') {
+          window.location.replace(frPath);
+          return;
+        }
+        if (code === 'en') {
+          window.location.replace(enPath);
+          return;
+        }
+      }
+    })();
+  </script>
   <Home lang={lang} />
 </Layout>

@@ -68,9 +68,6 @@ description:
 
 
       Buch-DVD: 230 Seiten und 50 Fotos, teilweise in Farbe.
-
-
-      Sammlung France-Algérie 34
     original: false
   en:
     text: >-
@@ -117,12 +114,6 @@ description:
 
       - An analysis by Wolf Albes of the film Hors-la-loi by Rachid Bouchareb
       (50 pages);
-
-
-      Book-DVD: 230 pages and 50 photos, some in color.
-
-
-      France-Algeria Collection 34
     original: false
   fr:
     text: >-
@@ -175,12 +166,6 @@ description:
 
       - une analyse de Wolf Albes du film Hors-la-loi de Rachid Bouchareb (50
       pages) ;
-
-
-      Livre-DVD : 230 pages et 50 photos dont certaines en couleur
-
-
-      Collection France-Algérie 34
     original: true
 downloads: null
 ---

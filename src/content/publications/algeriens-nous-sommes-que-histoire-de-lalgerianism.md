@@ -48,9 +48,6 @@ description:
       Maurice Calmein ist Autor mehrerer Bücher über Algerien, darunter der
       Roman Le Sel des Andalouses. Er war über zehn Jahre lang für das Editorial
       der Zeitschrift L'Algérianiste verantwortlich.
-
-
-      Sammlung Frankreich-Algerien 30.
     original: false
   en:
     text: >-
@@ -86,9 +83,6 @@ description:
       Maurice Calmein is the author of several books on Algeria, including the
       novel Le Sel des Andalouses. He served as the editor of the journal
       L'Algérianiste for more than ten years.
-
-
-      Collection France-Algeria 30.
     original: false
   fr:
     text: >-
@@ -124,9 +118,6 @@ description:
       Maurice Calmein est l'auteur de plusieurs livres sur l'Algérie, dont le
       roman Le Sel des Andalouses. Il a assuré l'éditorial de la revue
       L'Algérianiste pendant plus de dix ans.
-
-
-      Collection France-Algérie 30.
     original: true
 downloads:
   - label: L’avant-propos de l’éditeur

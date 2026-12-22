@@ -1,10 +1,27 @@
 ---
+import { ViewTransitions } from 'astro:transitions';
 import Header from '../components/Header.astro';
 import { getLangFromUrl, useTranslations, getPath } from '../i18n/utils';
-import '@fontsource/playfair-display';
-import '@fontsource/inter';
+import { getGitHash } from '../utils/git';
+import { Icon } from 'astro-icon/components';
 
-import { execSync } from 'node:child_process';
+// Crisp editorial font weights (Latin & Latin-Ext for DE/FR/EN)
+import '@fontsource/playfair-display/latin-400.css';
+import '@fontsource/playfair-display/latin-600.css';
+import '@fontsource/playfair-display/latin-700.css';
+import '@fontsource/playfair-display/latin-400-italic.css';
+import '@fontsource/playfair-display/latin-ext-400.css';
+import '@fontsource/playfair-display/latin-ext-600.css';
+import '@fontsource/playfair-display/latin-ext-700.css';
+import '@fontsource/inter/latin-300.css';
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-500.css';
+import '@fontsource/inter/latin-600.css';
+import '@fontsource/inter/latin-700.css';
+import '@fontsource/inter/latin-ext-400.css';
+import '@fontsource/inter/latin-ext-500.css';
+import '@fontsource/inter/latin-ext-600.css';
+import '@fontsource/inter/latin-ext-700.css';
 
 interface Props {
   title: string;
@@ -13,15 +30,8 @@ interface Props {
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
-const { title, description = "Edition Atlantis - Premium Book Publisher" } = Astro.props;
-
-const gitHash = (() => {
-  try {
-    return execSync('git rev-parse --short HEAD').toString().trim();
-  } catch (e) {
-    return 'no-git-info';
-  }
-})();
+const { title, description = 'Edition Atlantis - Premium Book Publisher' } = Astro.props;
+const gitHash = getGitHash();
 ---
 
 <!doctype html>
@@ -29,31 +39,209 @@ const gitHash = (() => {
   <head>
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/jpeg" href={getPath("/images/favicon.jpg")} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#002366" />
+    <link rel="icon" type="image/jpeg" href={getPath('/images/favicon.jpg')} />
     <meta name="generator" content={Astro.generator} />
     <title>{title} | Edition Atlantis</title>
+    <slot name="head" />
+    <ViewTransitions />
   </head>
-  <body class="bg-background text-gray-900 font-sans antialiased min-h-screen flex flex-col overflow-x-hidden">
+  <body class="bg-background text-gray-900 font-sans antialiased min-h-screen flex flex-col overflow-x-clip selection:bg-primary/15 selection:text-primary">
     <Header />
-    
-    <main class="flex-grow">
+
+    <main class="flex-grow" transition:animate="fade">
       <slot />
     </main>
 
-    <footer class="bg-gray-50 border-t border-gray-100 py-12 mt-20">
-      <div class="container mx-auto px-4 text-center text-gray-500 text-sm space-y-3 flex flex-col items-center">
-        <p>&copy; {new Date().getFullYear()} Edition Atlantis. {t('footer.rights')}</p>
-        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
-          <a href={getPath(`/${lang}/about#impressum`)} class="hover:text-primary transition-colors underline decoration-gray-300 underline-offset-4">{t('footer.imprint')}</a>
-          <span class="text-gray-300 hidden sm:inline">|</span>
-          <a href={getPath(`/${lang}/about#payment`)} class="hover:text-primary transition-colors underline decoration-gray-300 underline-offset-4">{t('about.payment_info')}</a>
-          <span class="text-gray-300 hidden sm:inline">|</span>
-          <a href={getPath(`/${lang}/about#privacy`)} class="hover:text-primary transition-colors underline decoration-gray-300 underline-offset-4">{t('footer.privacy')}</a>
+    <footer class="bg-white border-t border-gray-200/80 mt-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-gray-100">
+          <!-- Brand Column -->
+          <div class="md:col-span-5 space-y-4">
+            <a href={getPath(`/${lang}/`)} class="inline-block">
+              <img
+                src={getPath('/images/logo.jpg')}
+                alt="Edition Atlantis"
+                class="h-10 w-auto object-contain rounded-sm"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <p class="text-sm text-gray-500 leading-relaxed max-w-sm">
+              {t('footer.tagline')}
+            </p>
+          </div>
+
+          <!-- Navigation Column -->
+          <div class="md:col-span-3 space-y-3">
+            <h3 class="text-xs font-bold uppercase tracking-widest text-primary">{t('nav.navigation')}</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li>
+                <a href={getPath(`/${lang}/`)} class="hover:text-accent transition-colors">{t('nav.home')}</a>
+              </li>
+              <li>
+                <a href={getPath(`/${lang}/publications`)} class="hover:text-accent transition-colors">{t('nav.publications')}</a>
+              </li>
+              <li>
+                <a href={getPath(`/${lang}/authors`)} class="hover:text-accent transition-colors">{t('nav.authors')}</a>
+              </li>
+              <li>
+                <a href={getPath(`/${lang}/about`)} class="hover:text-accent transition-colors">{t('nav.about')}</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Info & Legal Column -->
+          <div class="md:col-span-4 space-y-3">
+            <h3 class="text-xs font-bold uppercase tracking-widest text-primary">{t('nav.info')}</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li>
+                <a href={getPath(`/${lang}/about#impressum`)} class="hover:text-accent transition-colors">{t('footer.imprint')}</a>
+              </li>
+              <li>
+                <a href={getPath(`/${lang}/about#payment`)} class="hover:text-accent transition-colors">{t('about.payment_info')}</a>
+              </li>
+              <li>
+                <a href={getPath(`/${lang}/about#privacy`)} class="hover:text-accent transition-colors">{t('footer.privacy')}</a>
+              </li>
+            </ul>
+            <p class="text-xs text-gray-400 pt-2 flex items-center gap-1.5">
+              <Icon name="lucide:shield-check" class="h-3.5 w-3.5 shrink-0 text-primary/50" />
+              <span>{t('footer.privacy_hint')}</span>
+            </p>
+          </div>
         </div>
-        <p class="text-xs text-gray-400 max-w-lg mx-auto leading-relaxed">{t('footer.privacy_hint')}</p>
-        <span class="text-[8px] opacity-0 hover:opacity-20 transition-opacity cursor-default select-all" aria-hidden="true" title="Git Hash">{gitHash}</span>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
+          <p>&copy; {new Date().getFullYear()} Edition Atlantis. {t('footer.rights')}</p>
+          <span class="text-[9px] opacity-0 hover:opacity-40 transition-opacity cursor-default select-all" aria-hidden="true" title="Git Hash">{gitHash}</span>
+        </div>
       </div>
     </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label={t('common.back_to_top')}
+      title={t('common.back_to_top')}
+      class="fixed bottom-6 right-6 z-30 p-3 rounded-full bg-primary text-white shadow-lg shadow-primary/25 hover:bg-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 opacity-0 translate-y-4 pointer-events-none transition-all duration-300"
+    >
+      <Icon name="lucide:arrow-up" class="h-5 w-5" />
+    </button>
+
+    <script>
+      function initGlobalUI() {
+        // 1. Update Coming Soon badges cleanly once per page load
+        const now = new Date();
+        document.querySelectorAll('.coming-soon-badge, .coming-soon-notice').forEach((el) => {
+          const htmlEl = el as HTMLElement;
+          const dateStr = htmlEl.dataset.date;
+          if (!dateStr) return;
+          const pubDate = new Date(dateStr);
+          if (pubDate > now) {
+            htmlEl.classList.remove('opacity-0');
+          } else {
+            htmlEl.classList.add('hidden');
+            if (htmlEl.classList.contains('coming-soon-notice')) {
+              document.querySelectorAll('.coming-soon-tag').forEach((tag) => tag.classList.add('hidden'));
+            }
+          }
+        });
+
+        // 2. Floating Back-to-Top button
+        const btn = document.getElementById('back-to-top');
+        if (btn && !btn.dataset.bound) {
+          btn.dataset.bound = 'true';
+          btn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+
+        const updateScrollState = () => {
+          const topBtn = document.getElementById('back-to-top');
+          const header = document.getElementById('site-header');
+          const scrolled = window.scrollY > 360;
+          if (topBtn) {
+            topBtn.classList.toggle('opacity-0', !scrolled);
+            topBtn.classList.toggle('translate-y-4', !scrolled);
+            topBtn.classList.toggle('pointer-events-none', !scrolled);
+          }
+          if (header) {
+            header.classList.toggle('shadow-sm', window.scrollY > 12);
+          }
+        };
+
+        updateScrollState();
+        // Bind passive scroll listener once globally
+        if (!(window as any).__atlantisScrollBound) {
+          (window as any).__atlantisScrollBound = true;
+          let ticking = false;
+          window.addEventListener(
+            'scroll',
+            () => {
+              if (!ticking) {
+                window.requestAnimationFrame(() => {
+                  updateScrollState();
+                  ticking = false;
+                });
+                ticking = true;
+              }
+            },
+            { passive: true }
+          );
+        }
+      }
+
+      document.addEventListener('astro:page-load', initGlobalUI);
+    </script>
+
+    <style is:global>
+      /* Accessible keyboard focus rings */
+      :focus-visible {
+        outline: 2px solid #002366;
+        outline-offset: 2px;
+      }
+
+      /* Smooth, subtle ViewTransitions */
+      ::view-transition-old(root),
+      ::view-transition-new(root) {
+        animation-duration: 180ms;
+        animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      /* Refined custom scrollbars */
+      .custom-scrollbar {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(0, 35, 102, 0.22) transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 5px;
+        height: 5px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(0, 35, 102, 0.22);
+        border-radius: 9999px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(0, 35, 102, 0.4);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto !important;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
   </body>
 </html>

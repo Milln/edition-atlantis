@@ -37,8 +37,6 @@ description:
       Werden sie eines Tages endlich rehabilitiert werden, wie ihre Harki-Brüder, die dasselbe Schicksal mit ihnen geteilt haben?
 
       Oder werden sie für immer „Verdammte“ bleiben, wie es Jean Brune noch 1967 befürchtete?
-
-      *Collection France-Algérie 65*
     original: false
   en:
     text: |-
@@ -63,8 +61,6 @@ description:
       Will they one day finally be rehabilitated like their Harki brothers who shared the same fate?
 
       Or will they forever remain "outcasts," as Jean Brune still feared in 1967?
-
-      *Collection France-Algérie 65*
     original: false
   fr:
     text: |-
@@ -89,8 +85,6 @@ description:
       Seront-ils un jour enfin réhabilités comme leurs frères harkis qui ont partagé le même sort qu'eux ?
 
       Ou resteront-ils pour toujours des « maudits » comme le craignait Jean Brune en 1967 encore ?
-
-      *Collection France-Algérie 65*
     original: true
 downloads: null
 ---

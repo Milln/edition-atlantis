@@ -15,44 +15,178 @@ const t = useTranslations(lang);
 const allPublications = await getCollection('publications');
 const allAuthors = await getCollection('authors');
 
-// Create a map for quick author lookup
-const authorMap = new Map(allAuthors.map(a => [a.id, a.data.name]));
+const authorMap = new Map<string, string>(allAuthors.map((a) => [a.id, a.data.name]));
 
 function getAuthorName(authorRef: { id: string }) {
   return authorMap.get(authorRef.id) || authorRef.id;
 }
 
-// Get the 3 newest publications
-const newestPublications = allPublications
-  .sort((a, b) => {
-    const dateA = a.data.publicationDate ? a.data.publicationDate.valueOf() : 0;
-    const dateB = b.data.publicationDate ? b.data.publicationDate.valueOf() : 0;
-    return dateB - dateA;
-  })
-  .slice(0, 3);
+const sortedPublications = [...allPublications].sort((a, b) => {
+  const dateA = a.data.publicationDate ? a.data.publicationDate.valueOf() : 0;
+  const dateB = b.data.publicationDate ? b.data.publicationDate.valueOf() : 0;
+  return dateB - dateA;
+});
+
+const heroBooks = sortedPublications.slice(0, 3);
+const newestPublications = sortedPublications.slice(0, 6);
+
+// Dynamic stats
+const totalPublications = allPublications.length;
+const totalAuthors = allAuthors.length;
+
+const langCounts = {
+  fr: allPublications.filter((p) => (Array.isArray(p.data.language) ? p.data.language : [p.data.language]).includes('fr')).length,
+  de: allPublications.filter((p) => (Array.isArray(p.data.language) ? p.data.language : [p.data.language]).includes('de')).length,
+  en: allPublications.filter((p) => (Array.isArray(p.data.language) ? p.data.language : [p.data.language]).includes('en')).length,
+};
 ---
 
 <!-- Hero Section -->
-<section class="relative h-[80vh] flex items-center overflow-hidden bg-primary">
-  <!-- Decorative background elements -->
-  <div class="absolute inset-0 opacity-20">
-    <div class="absolute top-0 -left-1/4 w-1/2 h-full bg-accent/30 blur-[120px] rounded-full"></div>
-    <div class="absolute bottom-0 -right-1/4 w-1/2 h-full bg-white/10 blur-[120px] rounded-full"></div>
+<section class="relative overflow-hidden bg-primary text-white">
+  <!-- Subtle ambient brand lighting -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <div class="absolute -top-24 -left-24 w-[28rem] h-[28rem] bg-accent/20 blur-[120px] rounded-full"></div>
+    <div class="absolute -bottom-32 right-0 w-[34rem] h-[34rem] bg-white/10 blur-[130px] rounded-full"></div>
   </div>
 
-  <div class="container mx-auto px-4 relative z-10">
-    <div class="max-w-3xl">
-      <h1 class="font-serif text-3xl sm:text-4xl md:text-7xl font-bold text-white mb-6 leading-tight" set:html={t('home.hero.title')}>
-      </h1>
-      <p class="text-lg md:text-2xl text-white/80 mb-10 leading-relaxed font-light">
-        {t('home.hero.subtitle')}
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href={getPath(`/${lang}/publications`)} class="px-8 py-4 bg-accent text-primary font-bold rounded-sm hover:bg-white hover:text-primary transition-all duration-300 shadow-xl hover:shadow-accent/20 text-center">
-          {t('home.hero.browse')}
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 md:pt-20 md:pb-28 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Hero Text -->
+      <div class="lg:col-span-7">
+        <h1
+          class="font-serif text-4xl sm:text-5xl xl:text-6xl font-bold text-white mb-6 leading-[1.12] tracking-tight"
+          set:html={t('home.hero.title')}
+        />
+
+        <p class="text-base sm:text-lg md:text-xl text-white/80 mb-9 leading-relaxed max-w-2xl font-light">
+          {t('home.hero.subtitle')}
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5">
+          <a
+            href={getPath(`/${lang}/publications`)}
+            class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-accent text-white font-semibold rounded-md hover:bg-accent/90 transition-all duration-200 shadow-lg shadow-black/20 hover:-translate-y-0.5"
+          >
+            <span>{t('home.hero.browse')}</span>
+            <Icon name="lucide:arrow-right" class="h-4 w-4" />
+          </a>
+          <a
+            href={getPath(`/${lang}/authors`)}
+            class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white/10 border border-white/25 text-white font-semibold rounded-md hover:bg-white/20 transition-all duration-200"
+          >
+            <Icon name="lucide:users" class="h-4 w-4 opacity-85" />
+            <span>{t('home.hero.authors')}</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Curated Cover Showcase (existing book covers) -->
+      {heroBooks.length >= 3 && (
+        <div class="lg:col-span-5 hidden lg:flex items-center justify-center">
+          <div class="relative w-full max-w-md h-[23rem] flex items-center justify-center">
+            <!-- Left Book -->
+            <a
+              href={getPath(`/${lang}/publications/${heroBooks[1].slug}`)}
+              class="group absolute left-2 top-10 w-40 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/40 border border-white/20 -rotate-6 hover:-rotate-3 hover:-translate-y-2 hover:z-30 transition-all duration-300 bg-primary"
+              title={heroBooks[1].data.title}
+            >
+              <img
+                src={getPath(heroBooks[1].data.cover)}
+                alt={heroBooks[1].data.title}
+                class="w-full h-full object-cover"
+                loading="eager"
+                decoding="async"
+                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+              />
+            </a>
+
+            <!-- Right Book -->
+            <a
+              href={getPath(`/${lang}/publications/${heroBooks[2].slug}`)}
+              class="group absolute right-2 top-10 w-40 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/40 border border-white/20 rotate-6 hover:rotate-3 hover:-translate-y-2 hover:z-30 transition-all duration-300 bg-primary"
+              title={heroBooks[2].data.title}
+            >
+              <img
+                src={getPath(heroBooks[2].data.cover)}
+                alt={heroBooks[2].data.title}
+                class="w-full h-full object-cover"
+                loading="eager"
+                decoding="async"
+                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+              />
+            </a>
+
+            <!-- Featured Center Book -->
+            <a
+              href={getPath(`/${lang}/publications/${heroBooks[0].slug}`)}
+              class="group relative z-20 w-48 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/50 ring-2 ring-white/30 hover:-translate-y-2.5 transition-all duration-300 bg-primary"
+              title={heroBooks[0].data.title}
+            >
+              <img
+                src={getPath(heroBooks[0].data.cover)}
+                alt={heroBooks[0].data.title}
+                class="w-full h-full object-cover"
+                loading="eager"
+                decoding="async"
+                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+              />
+            </a>
+          </div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>
+
+<!-- Catalog Stats & Quick-Filter Strip -->
+<section class="relative z-20 -mt-10">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-lg shadow-lg shadow-primary/5 border border-gray-200/80 p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+      <!-- Key Stats -->
+      <div class="grid grid-cols-3 divide-x divide-gray-200/80 lg:flex lg:items-center lg:gap-8 lg:divide-x-0">
+        <a href={getPath(`/${lang}/publications`)} class="group pr-4 lg:pr-0 text-center lg:text-left">
+          <div class="font-serif text-2xl sm:text-3xl font-bold text-primary group-hover:text-accent transition-colors">{totalPublications}</div>
+          <div class="text-xs font-medium text-gray-500 uppercase tracking-wider mt-0.5">{t('home.stats.publications')}</div>
         </a>
-        <a href={getPath(`/${lang}/authors`)} class="px-8 py-4 bg-transparent border border-white/30 text-white font-bold rounded-sm hover:bg-white/10 transition-all duration-300 text-center">
-          {t('home.hero.authors')}
+        <a href={getPath(`/${lang}/authors`)} class="group px-4 lg:px-0 lg:pl-8 lg:border-l lg:border-gray-200 text-center lg:text-left">
+          <div class="font-serif text-2xl sm:text-3xl font-bold text-primary group-hover:text-accent transition-colors">{totalAuthors}</div>
+          <div class="text-xs font-medium text-gray-500 uppercase tracking-wider mt-0.5">{t('home.stats.authors')}</div>
+        </a>
+        <div class="pl-4 lg:pl-8 lg:border-l lg:border-gray-200 text-center lg:text-left">
+          <div class="font-serif text-2xl sm:text-3xl font-bold text-primary">3</div>
+          <div class="text-xs font-medium text-gray-500 uppercase tracking-wider mt-0.5">{t('home.stats.languages')}</div>
+        </div>
+      </div>
+
+      <!-- Quick Filter Links -->
+      <div class="flex flex-wrap items-center gap-2 pt-4 lg:pt-0 border-t lg:border-t-0 border-gray-100">
+        <span class="text-xs font-semibold text-gray-400 uppercase tracking-wider mr-1">{t('home.quick_filter')}</span>
+        <a
+          href={getPath(`/${lang}/publications?lang=fr`)}
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+        >
+          <span>Français</span>
+          <span class="opacity-65">({langCounts.fr})</span>
+        </a>
+        <a
+          href={getPath(`/${lang}/publications?lang=de`)}
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+        >
+          <span>Deutsch</span>
+          <span class="opacity-65">({langCounts.de})</span>
+        </a>
+        <a
+          href={getPath(`/${lang}/publications?lang=en`)}
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-primary/5 text-primary hover:bg-primary hover:text-white transition-colors"
+        >
+          <span>English</span>
+          <span class="opacity-65">({langCounts.en})</span>
+        </a>
+        <a
+          href={getPath(`/${lang}/publications?category=${encodeURIComponent('Collection France-Algérie')}`)}
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-accent/10 text-accent hover:bg-accent hover:text-white transition-colors"
+        >
+          <span>Collection France-Algérie</span>
         </a>
       </div>
     </div>
@@ -60,39 +194,85 @@ const newestPublications = allPublications
 </section>
 
 <!-- New Releases Section -->
-<section class="py-24 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<section class="py-16 md:py-20">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
       <div>
-        <h2 class="font-serif text-3xl md:text-4xl font-bold text-primary mb-4">{t('home.new_releases')}</h2>
-        <div class="h-1.5 w-20 bg-accent"></div>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-primary mb-2">{t('home.new_releases')}</h2>
+        <p class="text-sm sm:text-base text-gray-500">{t('home.new_releases_sub')}</p>
+        <div class="h-1 w-16 bg-accent mt-4 rounded-full"></div>
       </div>
-      <a href={getPath(`/${lang}/publications`)} class="text-primary font-bold hover:text-accent transition-colors flex items-center gap-2 group">
-        {t('home.hero.browse')}
-        <Icon name="lucide:arrow-right" class="h-5 w-5 transform group-hover:translate-x-1 transition-transform" />
+      <a
+        href={getPath(`/${lang}/publications`)}
+        class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-accent transition-colors group self-start md:self-auto"
+      >
+        <span>{t('home.view_all')}</span>
+        <Icon name="lucide:arrow-right" class="h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
       </a>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-      {newestPublications.map(publication => (
-        <PublicationCard 
-          publication={publication} 
-          lang={lang} 
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      {newestPublications.map((publication, idx) => (
+        <PublicationCard
+          publication={publication}
+          lang={lang}
           authorName={getAuthorName(publication.data.author)}
-          coAuthorNames={publication.data.coAuthors ? publication.data.coAuthors.map(ca => getAuthorName(ca)).join(', ') : undefined}
+          coAuthorNames={publication.data.coAuthors ? publication.data.coAuthors.map((ca) => getAuthorName(ca)).join(', ') : undefined}
           showFilters={false}
+          eager={idx < 3}
         />
       ))}
     </div>
   </div>
 </section>
 
-<!-- Newsletter / Call to Action (Optional, for premium feel) -->
-<section class="py-20 bg-gray-50 border-y border-gray-100">
-    <div class="container mx-auto px-4 text-center">
-        <h3 class="font-serif text-2xl md:text-3xl font-bold text-primary mb-6 italic">Edition Atlantis</h3>
-        <p class="text-gray-500 max-w-2xl mx-auto mb-8">
-            {t('home.hero.subtitle')}
-        </p>
+<!-- Editorial Discovery Cards -->
+<section class="pb-8">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Authors Card -->
+      <a
+        href={getPath(`/${lang}/authors`)}
+        class="group bg-white border border-gray-200/80 rounded-lg p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-primary/25 transition-all duration-300 flex flex-col justify-between"
+      >
+        <div>
+          <div class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-primary/5 text-primary mb-5 group-hover:bg-primary group-hover:text-white transition-colors">
+            <Icon name="lucide:feather" class="h-5 w-5" />
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-primary mb-2.5 group-hover:text-accent transition-colors">
+            {t('home.spotlight.authors_title')}
+          </h3>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-6">
+            {t('home.spotlight.authors_desc')}
+          </p>
+        </div>
+        <span class="inline-flex items-center gap-2 text-sm font-semibold text-accent">
+          <span>{t('home.hero.authors')} ({totalAuthors})</span>
+          <Icon name="lucide:arrow-right" class="h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
+        </span>
+      </a>
+
+      <!-- Contact & Ordering Card -->
+      <a
+        href={getPath(`/${lang}/about`)}
+        class="group bg-white border border-gray-200/80 rounded-lg p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-primary/25 transition-all duration-300 flex flex-col justify-between"
+      >
+        <div>
+          <div class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-accent/10 text-accent mb-5 group-hover:bg-accent group-hover:text-white transition-colors">
+            <Icon name="lucide:mail" class="h-5 w-5" />
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-primary mb-2.5 group-hover:text-accent transition-colors">
+            {t('home.spotlight.about_title')}
+          </h3>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-6">
+            {t('home.spotlight.about_desc')}
+          </p>
+        </div>
+        <span class="inline-flex items-center gap-2 text-sm font-semibold text-primary group-hover:text-accent transition-colors">
+          <span>{t('home.spotlight.about_cta')}</span>
+          <Icon name="lucide:arrow-right" class="h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
+        </span>
+      </a>
     </div>
+  </div>
 </section>

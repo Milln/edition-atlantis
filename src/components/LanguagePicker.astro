@@ -6,45 +6,106 @@ import { Icon } from 'astro-icon/components';
 const lang = getLangFromUrl(Astro.url);
 
 // Remove both the base URL and the current language prefix from the pathname
-// e.g., /edition-atlantis/en/publications -> /publications
-const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, ''); // Remove trailing slash
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 let currentPath = Astro.url.pathname;
 
-// Remove base URL if present
 if (baseUrl && currentPath.startsWith(baseUrl)) {
   currentPath = currentPath.substring(baseUrl.length);
 }
 
-// Remove language prefix
 currentPath = currentPath.replace(new RegExp(`^/${lang}`), '') || '/';
 ---
-<div class="relative group">
-  <button class="flex items-center space-x-1 text-primary hover:text-accent font-medium uppercase">
+
+<div class="lang-picker relative">
+  <button
+    type="button"
+    class="lang-picker-btn inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-sm font-semibold text-primary hover:bg-primary/5 hover:text-accent transition-colors uppercase"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    aria-label="Language"
+  >
+    <Icon name="lucide:globe" class="h-4 w-4 opacity-75" />
     <span>{lang}</span>
-    <Icon name="lucide:chevron-down" class="h-4 w-4" />
+    <Icon name="lucide:chevron-down" class="lang-chevron h-3.5 w-3.5 transition-transform duration-200" />
   </button>
-  <div class="absolute right-0 top-full pt-2 w-24 hidden group-hover:block z-50">
-    <div class="bg-white border border-gray-100 shadow-lg rounded-md overflow-hidden">
+
+  <div
+    class="lang-picker-menu absolute right-0 top-full mt-2 w-40 bg-white border border-gray-200/90 shadow-xl shadow-primary/10 rounded-md overflow-hidden z-50 opacity-0 scale-95 pointer-events-none origin-top-right transition-all duration-150"
+    role="menu"
+  >
+    <div class="py-1">
       {Object.entries(languages).map(([code, label]) => {
-        // Build the new path with the selected language
-        let newPath;
-        if (currentPath === '/' && code === 'de') {
-            // Special case for German root
-            newPath = getPath('/');
-        } else if (currentPath === '/') {
-            newPath = getPath(`/${code}`);
+        let newPath: string;
+        if (currentPath === '/') {
+          newPath = getPath(`/${code}/`);
         } else {
-           newPath = getPath(`/${code}${currentPath}`);
+          newPath = getPath(`/${code}${currentPath}`);
         }
-  
+        const isCurrent = code === lang;
+
         return (
-        <a
-          href={newPath}
-          class={`block px-4 py-2 text-sm hover:bg-gray-50 ${code === lang ? 'text-accent font-bold' : 'text-gray-700'}`}
-        >
-          {code.toUpperCase()}
-        </a>
-      )})}
+          <a
+            href={newPath}
+            role="menuitem"
+            aria-current={isCurrent ? 'true' : undefined}
+            class:list={[
+              'flex items-center justify-between px-3.5 py-2.5 text-sm transition-colors',
+              isCurrent
+                ? 'bg-primary/5 text-primary font-semibold'
+                : 'text-gray-700 hover:bg-gray-50 hover:text-primary',
+            ]}
+          >
+            <span class="flex items-center gap-2.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400 w-5">{code}</span>
+              <span>{label}</span>
+            </span>
+            {isCurrent && <Icon name="lucide:check" class="h-4 w-4 text-accent" />}
+          </a>
+        );
+      })}
     </div>
   </div>
 </div>
+
+<script>
+  function initLanguagePickers() {
+    document.querySelectorAll('.lang-picker').forEach((picker) => {
+      if ((picker as HTMLElement).dataset.bound) return;
+      (picker as HTMLElement).dataset.bound = 'true';
+
+      const btn = picker.querySelector('.lang-picker-btn') as HTMLButtonElement | null;
+      const menu = picker.querySelector('.lang-picker-menu') as HTMLElement | null;
+      const chevron = picker.querySelector('.lang-chevron') as HTMLElement | null;
+      if (!btn || !menu) return;
+
+      const setOpen = (open: boolean) => {
+        btn.setAttribute('aria-expanded', String(open));
+        menu.classList.toggle('opacity-0', !open);
+        menu.classList.toggle('scale-95', !open);
+        menu.classList.toggle('pointer-events-none', !open);
+        if (chevron) chevron.style.transform = open ? 'rotate(180deg)' : '';
+      };
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        setOpen(!isOpen);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!picker.contains(e.target as Node)) {
+          setOpen(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+          setOpen(false);
+          btn.focus();
+        }
+      });
+    });
+  }
+
+  document.addEventListener('astro:page-load', initLanguagePickers);
+</script>

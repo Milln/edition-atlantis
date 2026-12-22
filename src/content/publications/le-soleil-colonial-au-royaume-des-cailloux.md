@@ -52,9 +52,6 @@ description:
       Preis Terre d'Eghriss 2014.
 
 
-      Sammlung Frankreich-Algerien 40.
-
-
       Hier ist ein Brief an die Autorin (Oktober 2014):
 
 
@@ -133,9 +130,6 @@ description:
       Terre d'Eghriss Prize 2014.
 
 
-      Collection France-Algeria 40.
-
-
       Here is a letter to the author (October 2014):
 
 
@@ -210,9 +204,6 @@ description:
 
 
       Prix Terre d'Eghriss 2014.
-
-
-      Collection France–Algérie 40.
 
 
       Voici une lettre à l'auteur (octobre 2014) :

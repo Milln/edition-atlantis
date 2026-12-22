@@ -50,9 +50,6 @@ description:
       der sehr gefährlich, manchmal abenteuerlich und oft bewegend war.
 
 
-      Sammlung Frankreich-Algerien 32
-
-
       Neue, überarbeitete und korrigierte Ausgabe von 2014!
     original: false
   en:
@@ -88,9 +85,6 @@ description:
 
       In this book, he describes his journey between 1958 and 1964, a journey
       that was very dangerous, sometimes dramatic, and often moving.
-
-
-      France-Algeria Collection 32
 
 
       New, revised and corrected edition from 2014!
@@ -130,9 +124,6 @@ description:
 
       Dans ce livre, il décrit son parcours entre 1958 et 1964, un parcours qui
       fut très dangereux, parfois rocambolesque, souvent émouvant.
-
-
-      Collection France-Algérie 32
 
 
       Nouvelle édition revue et corrigée de 2014 !

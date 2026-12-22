@@ -82,15 +82,6 @@ description:
 
 
       Mit 50 Illustrationen und Karikaturen von Jean Brune.
-
-
-      Sammlung France-Algérie 43
-
-
-      Großformat: 20 x 30 cm
-
-
-      88 Seiten / 350 g
     original: false
   en:
     text: >-
@@ -158,15 +149,6 @@ description:
 
 
       With 50 illustrations and caricatures by Jean Brune.
-
-
-      Collection France-Algérie 43
-
-
-      Large format: 20 x 30 cm
-
-
-      88 pages / 350g
     original: false
   fr:
     text: >-
@@ -235,15 +217,6 @@ description:
 
 
       Avec 50 illustrations et caricatures de Jean Brune.
-
-
-      Collection France-Algérie 43
-
-
-      Grand format : 20 x 30 cm
-
-
-      88 pages / 350g
     original: true
 downloads: null
 ---

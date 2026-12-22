@@ -41,12 +41,6 @@ description:
       weitem nicht einheitlich. In ihren zwischen 1955 und 1962 verfassten
       Werken bezogen sie – je nach ihrer politischen Ausrichtung –
       unterschiedliche Positionen zu diesem existenziellen Konflikt.
-
-
-      404 Seiten
-
-
-      Sammlung Frankreich-Algerien 19
     original: false
   en:
     text: >-
@@ -71,12 +65,6 @@ description:
       unanimous. In their works written between 1955 and 1962, they took –
       according to their political leanings – different positions regarding this
       existential conflict.
-
-
-      404 pages
-
-
-      France-Algeria Collection 19
     original: false
   fr:
     text: >-
@@ -101,12 +89,6 @@ description:
       loin d’être unanime. Dans leurs œuvres écrites entre 1955 et 1962, ils ont
       – selon leur tendance politique – pris différentes positions par rapport à
       ce conflit existentiel.
-
-
-      404 pages
-
-
-      Collection France-Algérie 19
     original: true
 downloads:
   - label: Lire la préface de Maurice Calmein

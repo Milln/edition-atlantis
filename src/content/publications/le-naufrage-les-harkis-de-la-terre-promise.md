@@ -26,8 +26,6 @@ description:
       Vom kolonialen Algerien bis zur Schlacht um Verdun, von der französischen Mexiko-Expedition bis zum präkolumbischen Reich Moctezumas, von den Versprechungen des 13. Mai 1958 bis zum Exodus der Pieds-Noirs, zum Massaker und zur Preisgabe der Harkis im Jahr 1962, von den Gräueltaten der FLN bis zur Barbarei der Hamas am 7. Oktober 2023: Dieser historische Roman mit traumhafter Dimension ist eine Meditation über die Weitergabe der Wunden, welche die Geschichte den Überlebenden hinterlässt.
 
       Der Buchhändler und Journalist Jacques Allaman ist ein Freund des jüdischen Volkes. In seinem historischen Roman *Le Naufrage – Les Harkis de la terre promise* erweist der Autor Jacques Soustelle sowie dem Volk der Harkis eine bewegende Hommage und stellt dieses, nach dem Vorbild Israels, als Träger des Zeichens der Auserwählung dar.
-
-      *Collection France-Algérie 66*
     original: false
   en:
     text: |-
@@ -42,8 +40,6 @@ description:
       From colonial Algeria to the Battle of Verdun, from the French expedition to Mexico to the pre-Columbian empire of Moctezuma, from the promises of May 13, 1958 to the exodus of the Pieds-Noirs, the massacre and abandonment of the Harkis in 1962, from the atrocities of the FLN to the barbarity of Hamas on October 7, 2023: this historical novel with a dreamlike dimension is a meditation on the transmission of the wounds that History leaves to survivors.
 
       A bookseller and journalist, Jacques Allaman is a friend of the Jewish people. Through his historical novel *Le Naufrage – Les Harkis de la terre promise*, the author pays a vibrant tribute to Jacques Soustelle as well as to the Harki people, whom he portrays, in the image of Israel, as bearing the sign of Election.
-
-      *Collection France-Algérie 66*
     original: false
   fr:
     text: |-
@@ -58,8 +54,6 @@ description:
       De l’Algérie coloniale à la bataille de Verdun, de l’expédition française au Mexique à l’empire précolombien de Moctezuma, des promesses du 13 mai 1958 à l'exode des Pieds-Noirs, au massacre et à l'abandon des Harkis en 1962, des atrocités du FLN à la barbarie du Hamas, le 7 octobre 2023 : ce roman historique à dimension onirique est une méditation sur la transmission des blessures que l’Histoire laisse aux survivants.
 
       Libraire et journaliste, Jacques Allaman est un ami du peuple juif. À travers son roman historique *Le Naufrage – Les Harkis de la terre promise*, l'auteur rend un vibrant hommage à Jacques Soustelle ainsi qu’au Peuple Harki qu’il présente, à l’image d'Israël, comme porteur du signe de l’Élection.
-
-      *Collection France-Algérie 66*
     original: true
 downloads: null
 ---

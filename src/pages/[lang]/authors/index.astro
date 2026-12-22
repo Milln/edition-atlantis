@@ -1,6 +1,6 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { useTranslations, getPath } from '../../../i18n/utils';
 import { languages } from '../../../i18n/ui';
 import { parseMarkdown } from '../../../utils/markdown';
@@ -18,162 +18,532 @@ const { lang } = Astro.params;
 const t = useTranslations(lang as keyof typeof languages);
 
 const authors = await getCollection('authors');
-// Sort authors by last name (fallback to full name). Handle names like "Lastname, First" and
-// ignore diacritics/case by using localeCompare with sensitivity 'base'.
+const publications = await getCollection('publications');
+
+// Group publications per author (including co-authors), sorted newest first
+const authorPubsMap = new Map<string, CollectionEntry<'publications'>[]>();
+const sortedPubs = [...publications].sort((a, b) => {
+  const dateA = a.data.publicationDate ? a.data.publicationDate.valueOf() : 0;
+  const dateB = b.data.publicationDate ? b.data.publicationDate.valueOf() : 0;
+  return dateB - dateA;
+});
+
+for (const pub of sortedPubs) {
+  const add = (id: string) => {
+    const list = authorPubsMap.get(id) || [];
+    list.push(pub);
+    authorPubsMap.set(id, list);
+  };
+  add(pub.data.author.id);
+  if (pub.data.coAuthors) {
+    for (const ca of pub.data.coAuthors) {
+      if (ca.id !== pub.data.author.id) add(ca.id);
+    }
+  }
+}
+
+const extractLast = (n: string) => {
+  if (!n) return '';
+  if (n.includes(',')) return n.split(',')[0].trim();
+  const parts = n.trim().split(/\s+/);
+  return parts.length > 1 ? parts[parts.length - 1] : parts[0];
+};
+
+const getInitialLetter = (n: string) => {
+  const last = extractLast(n);
+  const normalized = last.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+  const match = normalized.match(/[A-Z]/);
+  return match ? match[0] : '#';
+};
+
+// Sort authors by last name
 authors.sort((a, b) => {
   const nameA: string = a.data.name || '';
   const nameB: string = b.data.name || '';
-
-  const extractLast = (n: string) => {
-    if (!n) return '';
-    if (n.includes(',')) return n.split(',')[0].trim();
-    const parts = n.trim().split(/\s+/);
-    return parts.length > 1 ? parts[parts.length - 1] : parts[0];
-  };
-
-  const lastA = extractLast(nameA);
-  const lastB = extractLast(nameB);
-
-  const cmp = lastA.localeCompare(lastB, undefined, { sensitivity: 'base', numeric: true });
+  const cmp = extractLast(nameA).localeCompare(extractLast(nameB), undefined, { sensitivity: 'base', numeric: true });
   if (cmp !== 0) return cmp;
   return nameA.localeCompare(nameB, undefined, { sensitivity: 'base', numeric: true });
 });
+
+const letters = [...new Set(authors.map((a) => getInitialLetter(a.data.name)))].sort();
+
+// Strip basic markdown syntax for clean card teaser text
+const toPlainExcerpt = (md: string) =>
+  md
+    .replace(/^#{1,3}\s+/gm, '')
+    .replace(/\*\*(.*?)\*\*/g, '$1')
+    .replace(/__(.*?)__/g, '$1')
+    .replace(/\*(.*?)\*/g, '$1')
+    .replace(/_(.*?)_/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
 ---
 
 <Layout title={t('nav.authors')}>
-  <div class="bg-primary text-white py-12">
-    <div class="container mx-auto px-4">
-      <h1 class="font-serif text-4xl md:text-5xl font-bold">{t('nav.authors')}</h1>
+  <!-- Page Banner -->
+  <section class="bg-primary text-white py-10 md:py-12 relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div class="absolute -right-24 -top-24 w-96 h-96 bg-accent/15 blur-[100px] rounded-full"></div>
     </div>
-  </div>
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-2">{t('nav.authors')}</h1>
+      <p class="text-white/75 text-sm sm:text-base max-w-2xl font-light">{t('author.subtitle')}</p>
+    </div>
+  </section>
 
-  <div class="container mx-auto px-4 py-12">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
+    <!-- Filter & Alphabet Toolbar -->
+    <div class="bg-white border border-gray-200/80 rounded-lg p-4 sm:p-5 shadow-sm mb-8 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <!-- Search Input -->
+        <div class="relative flex-grow max-w-md">
+          <Icon name="lucide:search" class="h-4 w-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <input
+            id="authorsSearchInput"
+            type="search"
+            autocomplete="off"
+            placeholder={t('search.author_placeholder')}
+            class="w-full bg-gray-50 hover:bg-gray-100/70 focus:bg-white border border-gray-200 focus:border-primary/50 rounded-md py-2 pl-10 pr-9 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:ring-2 focus:ring-primary/15 transition-all"
+          />
+          <button
+            id="authorsSearchClear"
+            type="button"
+            aria-label={t('search.clear')}
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-gray-400 hover:text-gray-700 hover:bg-gray-200/70 transition-colors"
+          >
+            <Icon name="lucide:x" class="h-3.5 w-3.5" />
+          </button>
+        </div>
+
+        <span
+          id="authorsCount"
+          class="text-sm font-medium text-gray-500 shrink-0"
+          data-template={t('author.count')}
+          data-total={String(authors.length)}
+        >
+          {t('author.count').replace('{shown}', String(authors.length)).replace('{total}', String(authors.length))}
+        </span>
+      </div>
+
+      <!-- Alphabet Jump Pills -->
+      <div class="flex flex-wrap items-center gap-1.5 pt-3 border-t border-gray-100" role="group" aria-label="Alphabet filter">
+        <button
+          type="button"
+          data-letter="all"
+          class="letter-btn active px-3 py-1 rounded-md text-xs font-bold bg-primary text-white transition-colors"
+        >
+          {t('filter.all')}
+        </button>
+        {letters.map((letter) => (
+          <button
+            type="button"
+            data-letter={letter}
+            class="letter-btn min-w-[2rem] px-2 py-1 rounded-md text-xs font-semibold bg-gray-100 text-gray-700 hover:bg-primary/10 hover:text-primary transition-colors"
+          >
+            {letter}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <!-- Uniform-Height Authors Grid -->
+    <div id="authorsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {authors.map((author) => {
         const bioData = author.data.bio;
         let displayBio = '';
         let isMachineTranslated = false;
 
         if (typeof bioData === 'string') {
-          displayBio = bioData;
+          displayBio = bioData.trim();
         } else if (bioData) {
-          const langPriority = [lang, 'de', 'en', 'fr'].filter((l, i, arr) => arr.indexOf(l) === i) as ('de' | 'en' | 'fr')[];
-          const originalLang = (['de', 'en', 'fr'] as const).find(l => bioData[l]?.original === true);
-          
+          const langPriority = [lang, 'de', 'en', 'fr'].filter(
+            (l, i, arr) => arr.indexOf(l) === i
+          ) as ('de' | 'en' | 'fr')[];
+          const originalLang = (['de', 'en', 'fr'] as const).find((l) => bioData[l]?.original === true);
+
           let selectedLang: 'de' | 'en' | 'fr' | undefined;
           for (const l of langPriority) {
-            if (bioData[l]?.text) {
+            if (bioData[l]?.text?.trim()) {
               selectedLang = l;
               break;
             }
           }
 
           if (selectedLang && bioData[selectedLang]) {
-            displayBio = bioData[selectedLang]!.text;
+            displayBio = bioData[selectedLang]!.text.trim();
             if (originalLang && selectedLang !== originalLang) {
               isMachineTranslated = true;
             }
           }
         }
 
+        const authorPubs = authorPubsMap.get(author.id) || [];
+        const pubCount = authorPubs.length;
+        const pubLabel = pubCount === 1 ? t('author.publication_singular') : t('author.publication_plural');
+        const initialLetter = getInitialLetter(author.data.name);
+        const photoSrc = getPath(author.data.photo || '/images/placeholder-author.png');
+        const placeholderAuthorSrc = getPath('/images/placeholder-author.png');
+        const authorPubsHref = getPath(`/${lang}/publications?author=${author.id}`);
+        const bioHtml = displayBio ? parseMarkdown(displayBio) : '';
+        const bioExcerpt = displayBio ? toPlainExcerpt(displayBio) : '';
+
         return (
-          <div id={author.id} class="group bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
-            {author.data.photo ? (
-              <div class="relative mb-6">
-                <img 
-                  src={getPath(author.data.photo)}
-                  alt={author.data.name} 
-                  class="w-32 h-32 rounded-full object-cover border-4 border-gray-50 shadow-sm group-hover:scale-105 transition-transform duration-300"
-                  onError={`this.onerror=null;this.src='${getPath("/images/placeholder-author.png")}';`}
-                />
+          <article
+            id={author.id}
+            data-author-card
+            data-name={author.data.name.toLowerCase()}
+            data-letter={initialLetter}
+            class="scroll-mt-24 group h-full bg-white p-5 sm:p-6 rounded-lg shadow-sm hover:shadow-md hover:border-primary/25 transition-all duration-200 border border-gray-200/80 flex flex-col"
+          >
+            <!-- Uniform Horizontal Header: Portrait + Name + Count -->
+            <div class="flex items-center gap-4 mb-4">
+              <img
+                src={photoSrc}
+                alt={author.data.name}
+                loading="lazy"
+                decoding="async"
+                class="w-16 h-16 rounded-full object-cover ring-2 ring-gray-100 bg-gray-100 shadow-sm group-hover:ring-primary/25 transition-all duration-300 shrink-0"
+                onerror={`this.onerror=null;this.src='${placeholderAuthorSrc}';`}
+              />
+              <div class="min-w-0">
+                <h2 class="font-serif text-lg sm:text-xl font-bold text-gray-900 group-hover:text-primary transition-colors leading-snug line-clamp-2">
+                  {author.data.name}
+                </h2>
+                {pubCount > 0 && (
+                  <span class="mt-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/5 text-primary text-xs font-semibold">
+                    <Icon name="lucide:book-open" class="h-3 w-3 opacity-70" />
+                    <span>{pubCount} {pubLabel}</span>
+                  </span>
+                )}
               </div>
-            ) : (
-              <div class="relative mb-6">
-                <img 
-                  src={getPath("/images/placeholder-author.png")}
-                  alt={author.data.name} 
-                  class="w-32 h-32 rounded-full object-cover border-4 border-gray-50 bg-gray-100 shadow-sm group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-            )}
-            
-            <h3 class="font-serif text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">{author.data.name}</h3>
-            
-            <div 
-              id={`bio-${author.id.replace(/\//g, '-')}`} 
-              class="bio-content prose prose-sm text-gray-600 text-sm leading-relaxed mb-2 line-clamp-4 transition-all duration-300"
-              set:html={parseMarkdown(displayBio)}
-            >
             </div>
 
-            <button 
-              class="read-more-btn text-accent hover:text-primary text-xs font-bold mb-4 opacity-0 pointer-events-none transition-opacity" 
-              data-target={`bio-${author.id.replace(/\//g, '-')}`}
-              data-more={t('author.read_more')}
-              data-less={t('author.read_less')}
-            >
-              {t('author.read_more')}
-            </button>
+            <!-- Uniform Middle Content Slot: either clean 3-line bio excerpt OR their published works -->
+            <div class="flex-grow mb-5 text-sm text-gray-600">
+              {displayBio ? (
+                <p class="line-clamp-3 leading-relaxed text-gray-600">
+                  {bioExcerpt}
+                </p>
+              ) : (
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5">
+                    {t('author.works_label')}
+                  </p>
+                  <ul class="space-y-1">
+                    {authorPubs.slice(0, 2).map((pub) => (
+                      <li>
+                        <a
+                          href={getPath(`/${lang}/publications/${pub.slug}`)}
+                          class="flex items-start gap-1.5 text-xs sm:text-sm text-gray-700 hover:text-accent transition-colors leading-snug"
+                        >
+                          <span class="text-accent mt-0.5 shrink-0">›</span>
+                          <span class="line-clamp-1">{pub.data.title}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
 
-            {isMachineTranslated && (
-              <div class="mb-6 flex items-start gap-2 px-3 py-2 rounded-sm border border-amber-100 bg-amber-50/50 text-amber-800 text-[10px] text-left leading-tight">
-                <Icon name="lucide:info" class="h-3 w-3 mt-0.5 shrink-0 text-amber-500" />
-                <span>{t('publication.machine_translation_hint')}</span>
-              </div>
+            <!-- Hidden Full Bio Template for Modal (only when author has a bio) -->
+            {displayBio && (
+              <template class="author-bio-template">
+                <div class="prose prose-sm sm:prose-base prose-headings:font-serif prose-headings:text-primary text-gray-700 leading-relaxed max-w-none" set:html={bioHtml} />
+              </template>
             )}
-            
-            <a href={getPath(`/${lang}/publications?author=${author.id}`)} class="inline-flex items-center text-accent hover:text-primary text-sm font-semibold uppercase tracking-widest mt-auto border-b-2 border-transparent hover:border-accent transition-all pb-1">
-              {t('author.view_publications')}
-              <Icon name="lucide:arrow-right" class="h-4 w-4 ml-2" />
-            </a>
-          </div>
+
+            <!-- Uniform Card Footer Actions -->
+            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center gap-2">
+              {displayBio && (
+                <button
+                  type="button"
+                  class="open-bio-btn flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-md border border-gray-200 bg-white hover:border-primary/40 hover:text-primary text-gray-700 text-xs sm:text-sm font-semibold transition-colors"
+                  data-author-name={author.data.name}
+                  data-author-photo={photoSrc}
+                  data-author-count={`${pubCount} ${pubLabel}`}
+                  data-author-href={authorPubsHref}
+                  data-translated={isMachineTranslated ? 'true' : 'false'}
+                >
+                  <Icon name="lucide:user-round" class="h-3.5 w-3.5 text-accent" />
+                  <span>{t('author.biography')}</span>
+                </button>
+              )}
+
+              <a
+                href={authorPubsHref}
+                class:list={[
+                  'inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-md bg-primary/5 hover:bg-primary text-primary hover:text-white text-xs sm:text-sm font-semibold transition-all',
+                  displayBio ? 'flex-1' : 'w-full',
+                ]}
+              >
+                <span class="truncate">{t('author.view_publications')}</span>
+                <Icon name="lucide:arrow-right" class="h-3.5 w-3.5 shrink-0" />
+              </a>
+            </div>
+          </article>
         );
       })}
     </div>
+
+    <!-- Empty State -->
+    <div id="authorsNoResults" class="hidden bg-white border border-gray-200/80 rounded-lg py-16 px-6 text-center shadow-sm">
+      <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/5 text-primary mb-4">
+        <Icon name="lucide:user-x" class="h-6 w-6" />
+      </div>
+      <p class="text-gray-600 text-base mb-5">{t('author.no_results')}</p>
+      <button
+        id="authorsResetBtn"
+        type="button"
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors"
+      >
+        <Icon name="lucide:rotate-ccw" class="h-4 w-4" />
+        <span>{t('filter.reset')}</span>
+      </button>
+    </div>
   </div>
 
-  <script is:inline>
-    function initBioToggles() {
-      const bios = document.querySelectorAll('.bio-content');
-      bios.forEach(bio => {
-        const btn = bio.nextElementSibling;
-        if (btn && btn.classList.contains('read-more-btn')) {
-          // Check if truncation is actually happening
-          const isTruncated = bio.scrollHeight > bio.clientHeight;
-          
-          if (isTruncated) {
-            btn.classList.remove('opacity-0', 'pointer-events-none');
-          }
+  <!-- Author Biography Modal -->
+  <div
+    id="bioModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bioModalTitle"
+    class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-primary/40 backdrop-blur-sm opacity-0 transition-opacity duration-200"
+  >
+    <div
+      id="bioModalPanel"
+      class="bg-white rounded-xl shadow-2xl border border-gray-200 w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden transform scale-95 transition-transform duration-200"
+    >
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between gap-4 px-6 py-5 border-b border-gray-100 shrink-0">
+        <div class="flex items-center gap-4 min-w-0">
+          <img
+            id="bioModalPhoto"
+            src=""
+            alt=""
+            class="w-14 h-14 rounded-full object-cover ring-2 ring-gray-100 bg-gray-100 shrink-0"
+          />
+          <div class="min-w-0">
+            <h3 id="bioModalTitle" class="font-serif text-xl sm:text-2xl font-bold text-primary truncate"></h3>
+            <p id="bioModalCount" class="text-xs font-semibold text-gray-500 mt-0.5"></p>
+          </div>
+        </div>
+        <button
+          id="bioModalClose"
+          type="button"
+          aria-label={t('common.close')}
+          class="p-2 rounded-full text-gray-400 hover:text-gray-800 hover:bg-gray-100 transition-colors shrink-0"
+        >
+          <Icon name="lucide:x" class="h-5 w-5" />
+        </button>
+      </div>
 
-          btn.addEventListener('click', () => {
-            const isCollapsing = !bio.classList.contains('line-clamp-4');
-            
-            if (isCollapsing) {
-              bio.classList.add('line-clamp-4');
-              btn.textContent = btn.dataset.more;
-              // Smooth scroll back to author image if expanding card pushed it too far down
-              const card = bio.closest('.group');
-              if (card) {
-                const rect = card.getBoundingClientRect();
-                if (rect.top < 0) {
-                  window.scrollTo({
-                    top: window.scrollY + rect.top - 20,
-                    behavior: 'smooth'
-                  });
-                }
-              }
-            } else {
-              bio.classList.remove('line-clamp-4');
-              btn.textContent = btn.dataset.less;
-            }
-          });
-        }
+      <!-- Modal Scrollable Body -->
+      <div class="px-6 py-5 overflow-y-auto custom-scrollbar flex-grow space-y-4">
+        <div
+          id="bioModalTranslatedHint"
+          class="hidden flex items-start gap-2.5 px-3.5 py-2.5 rounded-md border border-amber-200/90 bg-amber-50/80 text-amber-900 text-xs leading-relaxed"
+        >
+          <Icon name="lucide:info" class="h-4 w-4 mt-0.5 shrink-0 text-amber-600" />
+          <span>{t('publication.machine_translation_hint')}</span>
+        </div>
+
+        <div id="bioModalBody"></div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 bg-gray-50 border-t border-gray-100 flex items-center justify-end gap-3 shrink-0">
+        <button
+          id="bioModalCancel"
+          type="button"
+          class="px-4 py-2 rounded-md text-sm font-semibold text-gray-600 hover:text-gray-900 hover:bg-gray-200/60 transition-colors"
+        >
+          {t('common.close')}
+        </button>
+        <a
+          id="bioModalPublicationsLink"
+          href="#"
+          class="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors"
+        >
+          <span>{t('author.view_publications')}</span>
+          <Icon name="lucide:arrow-right" class="h-4 w-4" />
+        </a>
+      </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  function initAuthorsPage() {
+    const grid = document.getElementById('authorsGrid');
+    if (!grid || grid.dataset.bound === 'true') return;
+    const gridEl = grid;
+    gridEl.dataset.bound = 'true';
+
+    const searchInput = document.getElementById('authorsSearchInput') as HTMLInputElement | null;
+    const searchClear = document.getElementById('authorsSearchClear') as HTMLButtonElement | null;
+    const countEl = document.getElementById('authorsCount');
+    const noResultsEl = document.getElementById('authorsNoResults');
+    const resetBtn = document.getElementById('authorsResetBtn');
+    const letterBtns = Array.from(document.querySelectorAll('.letter-btn')) as HTMLButtonElement[];
+    const cards = Array.from(gridEl.querySelectorAll('[data-author-card]')) as HTMLElement[];
+
+    // Biography Modal elements
+    const bioModal = document.getElementById('bioModal');
+    const bioModalPanel = document.getElementById('bioModalPanel');
+    const bioModalTitle = document.getElementById('bioModalTitle');
+    const bioModalPhoto = document.getElementById('bioModalPhoto') as HTMLImageElement | null;
+    const bioModalCount = document.getElementById('bioModalCount');
+    const bioModalBody = document.getElementById('bioModalBody');
+    const bioModalTranslatedHint = document.getElementById('bioModalTranslatedHint');
+    const bioModalPubsLink = document.getElementById('bioModalPublicationsLink') as HTMLAnchorElement | null;
+    const bioModalClose = document.getElementById('bioModalClose');
+    const bioModalCancel = document.getElementById('bioModalCancel');
+
+    let selectedLetter = 'all';
+    let searchQuery = '';
+
+    const normalize = (s: string) =>
+      s
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+
+    function openBioModal(btn: HTMLButtonElement) {
+      if (!bioModal || !bioModalPanel || !bioModalBody) return;
+      const card = btn.closest('[data-author-card]');
+      const tpl = card?.querySelector('.author-bio-template') as HTMLTemplateElement | null;
+      if (!tpl) return;
+
+      if (bioModalTitle) bioModalTitle.textContent = btn.dataset.authorName || '';
+      if (bioModalPhoto) {
+        bioModalPhoto.src = btn.dataset.authorPhoto || '';
+        bioModalPhoto.alt = btn.dataset.authorName || '';
+      }
+      if (bioModalCount) bioModalCount.textContent = btn.dataset.authorCount || '';
+      if (bioModalPubsLink) bioModalPubsLink.href = btn.dataset.authorHref || '#';
+      if (bioModalTranslatedHint) {
+        bioModalTranslatedHint.classList.toggle('hidden', btn.dataset.translated !== 'true');
+      }
+
+      bioModalBody.innerHTML = '';
+      bioModalBody.appendChild(tpl.content.cloneNode(true));
+
+      bioModal.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        bioModal.classList.remove('opacity-0');
+        bioModalPanel.classList.remove('scale-95');
       });
+      document.body.style.overflow = 'hidden';
     }
 
-    // Run on load and potential content updates
-    window.addEventListener('load', initBioToggles);
-    // Also run if we support view transitions or similar
-    document.addEventListener('astro:page-load', initBioToggles);
-  </script>
-</Layout>
+    function closeBioModal() {
+      if (!bioModal || !bioModalPanel || bioModal.classList.contains('hidden')) return;
+      bioModal.classList.add('opacity-0');
+      bioModalPanel.classList.add('scale-95');
+      window.setTimeout(() => {
+        bioModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }, 200);
+    }
+
+    document.querySelectorAll('.open-bio-btn').forEach((btnEl) => {
+      btnEl.addEventListener('click', () => openBioModal(btnEl as HTMLButtonElement));
+    });
+
+    bioModalClose?.addEventListener('click', closeBioModal);
+    bioModalCancel?.addEventListener('click', closeBioModal);
+    bioModal?.addEventListener('click', (e) => {
+      if (e.target === bioModal) closeBioModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && bioModal && !bioModal.classList.contains('hidden')) {
+        closeBioModal();
+      }
+    });
+
+    function applyAuthorFilters() {
+      const normQuery = normalize(searchQuery.trim());
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const name = normalize(card.dataset.name || '');
+        const letter = card.dataset.letter || '';
+        const matchLetter = selectedLetter === 'all' || letter === selectedLetter;
+        const matchSearch = !normQuery || name.includes(normQuery);
+        const show = matchLetter && matchSearch;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+
+      if (countEl) {
+        const tpl = countEl.dataset.template || '{shown} of {total}';
+        const total = countEl.dataset.total || String(cards.length);
+        countEl.textContent = tpl.replace('{shown}', String(visible)).replace('{total}', total);
+      }
+
+      noResultsEl?.classList.toggle('hidden', visible > 0);
+      gridEl.classList.toggle('hidden', visible === 0);
+    }
+
+    letterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedLetter = btn.dataset.letter || 'all';
+        letterBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('bg-primary', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('active', active);
+          b.classList.toggle('bg-gray-100', !active);
+          b.classList.toggle('text-gray-700', !active);
+        });
+        applyAuthorFilters();
+      });
+    });
+
+    let timer: number | undefined;
+    searchInput?.addEventListener('input', () => {
+      searchClear?.classList.toggle('hidden', searchInput.value.length === 0);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        searchQuery = searchInput.value;
+        applyAuthorFilters();
+      }, 120);
+    });
+
+    searchClear?.addEventListener('click', () => {
+      if (!searchInput) return;
+      searchInput.value = '';
+      searchClear.classList.add('hidden');
+      searchQuery = '';
+      applyAuthorFilters();
+      searchInput.focus();
+    });
+
+    resetBtn?.addEventListener('click', () => {
+      selectedLetter = 'all';
+      searchQuery = '';
+      if (searchInput) searchInput.value = '';
+      searchClear?.classList.add('hidden');
+      letterBtns.forEach((b) => {
+        const active = b.dataset.letter === 'all';
+        b.classList.toggle('bg-primary', active);
+        b.classList.toggle('text-white', active);
+        b.classList.toggle('bg-gray-100', !active);
+        b.classList.toggle('text-gray-700', !active);
+      });
+      applyAuthorFilters();
+    });
+  }
+
+  document.addEventListener('astro:page-load', initAuthorsPage);
+</script>
+
+<style>
+  #authorsSearchInput::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+</style>

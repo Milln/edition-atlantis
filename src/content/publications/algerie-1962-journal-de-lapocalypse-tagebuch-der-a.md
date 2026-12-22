@@ -4,7 +4,9 @@ title: >-
   Boualem Sansal / Vorwort von Boualem Sansal
 author: nicole-guiraud
 coAuthors: null
-language: fr
+language:
+  - fr
+  - de
 category: Collection France-Algérie
 publicationDate: '2013-01-01'
 isbn10: 393271136X
@@ -40,9 +42,6 @@ description:
       vielfältigen algerischen Heimat.
 
 
-      SAMMLUNG FRANCE-ALGÉRIE 36
-
-
       Zweisprachige Ausgabe (Französisch/Deutsch). 106 Seiten. Mit 44
       Abbildungen, davon 24 farbig.
 
@@ -76,10 +75,7 @@ description:
       Main. Through her works, she evokes the memory of the intoxicating
       happiness and the cruel suffering in her once culturally diverse Algerian
       homeland.
-
-
-      COLLECTION FRANCE-ALGERIA 36
-
+      
 
       Bilingual edition (French/German). 106 pages. With 44 illustrations,
       including 24 in color.
@@ -113,9 +109,6 @@ description:
       Elle vit aujourd'hui à Montpellier et à Francfort-sur-le-Main. À travers
       ses œuvres, elle évoque le souvenir du bonheur enivrant et des souffrances
       cruelles de sa patrie algérienne, autrefois si diverse culturellement.
-
-
-      COLLECTION FRANCE-ALGÉRIE 36
 
 
       Édition bilingue (français/allemand). 106 pages. Avec 44 illustrations,

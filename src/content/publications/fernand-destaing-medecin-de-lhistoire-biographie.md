@@ -39,9 +39,6 @@ description:
       vorgestellt und analysiert, was den Leser dazu einlädt, seine wichtigsten
       Titel zu erkunden und deren literarische sowie historische Qualitäten
       (wieder) zu entdecken.
-
-
-      Sammlung France-Algérie 45
     original: false
   en:
     text: >-
@@ -66,9 +63,6 @@ description:
       In a third part, the entire work of Fernand Destaing is presented and
       analyzed, inviting the reader to explore his main titles and to
       (re)discover their literary and historical qualities.
-
-
-      France-Algérie Collection 45
     original: false
   fr:
     text: >-
@@ -94,9 +88,6 @@ description:
       Dans une troisième partie, toute l'œuvre de Fernand Destaing est présentée
       et analysée, invitant le lecteur à une exploration de ses principaux
       titres et à en (re)découvrir les qualités littéraires et historiques.
-
-
-      Collection France-Algérie 45
     original: true
 downloads: null
 ---

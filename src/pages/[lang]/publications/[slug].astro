@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
+import PublicationCard from '../../../components/PublicationCard.astro';
 import { useTranslations, getPath } from '../../../i18n/utils';
 import { languages } from '../../../i18n/ui';
 import { parseMarkdown } from '../../../utils/markdown';
@@ -8,17 +9,18 @@ import { Icon } from 'astro-icon/components';
 
 export async function getStaticPaths() {
   const publications = await getCollection('publications');
-  const languages = ['de', 'en', 'fr'];
-  
+  const allAuthors = await getCollection('authors');
+  const langs = ['de', 'en', 'fr'];
+
   const paths = [];
   for (const publication of publications) {
-    for (const lang of languages) {
+    for (const lang of langs) {
       paths.push({
-        params: { 
-          lang: lang, 
-          slug: publication.slug 
+        params: {
+          lang,
+          slug: publication.slug,
         },
-        props: { publication },
+        props: { publication, allPublications: publications, allAuthors },
       });
     }
   }
@@ -26,19 +28,31 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { publication } = Astro.props;
-const { Content } = await publication.render();
-const author = await getEntry(publication.data.author); // Helper to get referenced author
+const { publication, allPublications, allAuthors } = Astro.props;
+const author = await getEntry(publication.data.author);
 const { lang: pageLang } = Astro.params;
 const t = useTranslations(pageLang as keyof typeof languages);
+
+const authorMap = new Map<string, string>(allAuthors.map((a) => [a.id, a.data.name]));
+const getAuthorName = (ref: { id: string }) => authorMap.get(ref.id) || ref.id;
 
 const pubLanguages = Array.isArray(publication.data.language)
   ? publication.data.language
   : [publication.data.language];
-const languageLabel = pubLanguages.map(l => l.toUpperCase()).join(' / ');
+const languageLabel = pubLanguages.map((l) => l.toUpperCase()).join(' / ');
 
 const isFuture = publication.data.publicationDate ? publication.data.publicationDate > new Date() : false;
-const formattedReleaseDate = publication.data.publicationDate ? publication.data.publicationDate.toLocaleDateString(pageLang, { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+const formattedReleaseDate = publication.data.publicationDate
+  ? publication.data.publicationDate.toLocaleDateString(pageLang, {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    })
+  : '';
+
+const formattedPrice = publication.data.price
+  ? `${Number(publication.data.price).toFixed(2).replace('.', ',')} €`
+  : null;
 
 const amazonBaseUrls: Record<string, string> = {
   de: 'https://www.amazon.de/dp/',
@@ -50,13 +64,13 @@ const amazonUrl = cleanIsbn10
   ? `${amazonBaseUrls[pageLang as string] ?? amazonBaseUrls.de}${cleanIsbn10}`
   : null;
 
-// Get co-authors if present
+// Co-authors
 let coAuthors = [];
 if (publication.data.coAuthors) {
-    for (const caRef of publication.data.coAuthors) {
-        const ca = await getEntry(caRef);
-        if (ca) coAuthors.push(ca);
-    }
+  for (const caRef of publication.data.coAuthors) {
+    const ca = await getEntry(caRef);
+    if (ca) coAuthors.push(ca);
+  }
 }
 
 // Resolve description based on page language
@@ -67,13 +81,11 @@ if (typeof publication.data.description === 'string') {
   fullDescription = publication.data.description;
 } else if (publication.data.description) {
   const desc = publication.data.description;
-  // Priority: current page lang → en → de → fr
-  const langPriority = [pageLang, 'en', 'de', 'fr'].filter((l, i, arr) => arr.indexOf(l) === i) as ('de' | 'en' | 'fr')[];
-  
-  // Find the original language entry
-  const originalLang = (['de', 'en', 'fr'] as const).find(l => desc[l]?.original === true);
-  
-  // Pick the best available text
+  const langPriority = [pageLang, 'en', 'de', 'fr'].filter(
+    (l, i, arr) => arr.indexOf(l) === i
+  ) as ('de' | 'en' | 'fr')[];
+  const originalLang = (['de', 'en', 'fr'] as const).find((l) => desc[l]?.original === true);
+
   let selectedLang: 'de' | 'en' | 'fr' | undefined;
   for (const l of langPriority) {
     if (desc[l]?.text) {
@@ -84,393 +96,686 @@ if (typeof publication.data.description === 'string') {
 
   if (selectedLang && desc[selectedLang]) {
     fullDescription = desc[selectedLang]!.text;
-    // Show hint if we know there's an original and the selected lang is not it
     if (originalLang && selectedLang !== originalLang) {
       isMachineTranslated = true;
     }
   }
 }
 
-// Truncate for meta tag
 const metaDescription = fullDescription.substring(0, 160) + (fullDescription.length > 160 ? '...' : '');
 
+// Compute up to 3 related publications (same author -> same category -> same language)
+const relatedPublications = allPublications
+  .filter((p) => p.slug !== publication.slug)
+  .map((p) => {
+    let score = 0;
+    if (p.data.author.id === publication.data.author.id) score += 10;
+    if (publication.data.category && p.data.category === publication.data.category) score += 4;
+    const pLangs = Array.isArray(p.data.language) ? p.data.language : [p.data.language];
+    if (pLangs.some((l) => pubLanguages.includes(l))) score += 2;
+    const dateVal = p.data.publicationDate ? p.data.publicationDate.valueOf() : 0;
+    return { pub: p, score, dateVal };
+  })
+  .sort((a, b) => b.score - a.score || b.dateVal - a.dateVal)
+  .slice(0, 3)
+  .map((x) => x.pub);
+
+const frontCoverSrc = getPath(publication.data.cover);
+const backCoverSrc = publication.data.back ? getPath(publication.data.back) : null;
+const placeholderCoverSrc = getPath('/images/placeholder-publication.png');
+const mailtoHref = `mailto:contact@editionatlantis.de?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`;
 ---
 
 <Layout title={publication.data.title} description={metaDescription}>
-  <div class="container mx-auto px-4 py-12">
-    <!-- Breadcrumb / Back -->
-    <a href={getPath(`/${pageLang}/publications`)} class="inline-flex items-center text-sm text-gray-500 hover:text-primary mb-8 transition-colors">
-      <Icon name="lucide:arrow-left" class="h-4 w-4 mr-1" />
-      {t('nav.publications')}
-    </a>
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-gray-500 mb-8">
+      <a href={getPath(`/${pageLang}/`)} class="hover:text-primary transition-colors">{t('nav.home')}</a>
+      <Icon name="lucide:chevron-right" class="h-3.5 w-3.5 text-gray-300 shrink-0" />
+      <a href={getPath(`/${pageLang}/publications`)} class="hover:text-primary transition-colors">{t('nav.publications')}</a>
+      <Icon name="lucide:chevron-right" class="h-3.5 w-3.5 text-gray-300 shrink-0" />
+      <span class="text-gray-800 font-medium line-clamp-1">{publication.data.title}</span>
+    </nav>
 
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
-      <!-- Sidebar / Covers -->
-      <div class="md:col-span-4 lg:col-span-3 space-y-8">
-        <div class="bg-gray-100 rounded-sm shadow-md overflow-hidden aspect-[2/3] cursor-zoom-in group" onclick="openLightbox(this.querySelector('img').src)">
-           <img 
-              src={getPath(publication.data.cover)}
-              alt={publication.data.title}
-              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-              onError={`this.onerror=null;this.src='${getPath("/images/placeholder-publication.png")}';`}
-            />
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+      <!-- Left Column: Interactive Cover Gallery (Sticky on Desktop) -->
+      <div class="lg:col-span-4 xl:col-span-4 lg:sticky lg:top-24">
+        <div
+          id="coverGallery"
+          class="max-w-xs sm:max-w-sm mx-auto"
+          data-front={frontCoverSrc}
+          data-back={backCoverSrc || ''}
+          data-front-label={t('publication.front_cover')}
+          data-back-label={t('publication.back_cover')}
+        >
+          <!-- Active Cover Display (natural proportions, never cropped, always fits viewport) -->
+          <div class="flex justify-center">
+            <button
+              id="mainCoverBtn"
+              type="button"
+              aria-label={t('publication.zoom_hint')}
+              class="relative inline-block bg-white rounded-lg border border-gray-200/80 shadow-lg shadow-primary/10 overflow-hidden cursor-zoom-in group"
+            >
+              <img
+                id="mainCoverImg"
+                src={frontCoverSrc}
+                alt={publication.data.title}
+                class="block max-h-[60vh] max-w-full w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                onerror={`this.onerror=null;this.src='${placeholderCoverSrc}';`}
+              />
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-primary/85 backdrop-blur-sm text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity shadow-md">
+                <Icon name="lucide:zoom-in" class="h-3.5 w-3.5" />
+                <span>{t('publication.zoom_hint')}</span>
+              </span>
+            </button>
+          </div>
 
-        </div>
+          <!-- Front / Back Switcher Thumbnails -->
+          {backCoverSrc && (
+            <div id="coverThumbs" class="grid grid-cols-2 gap-3 mt-4 pb-2">
+              <button
+                type="button"
+                data-cover-index="0"
+                class="cover-thumb flex items-center gap-3 p-2.5 rounded-lg border-2 border-primary bg-white shadow-sm transition-all text-left"
+              >
+                <span class="w-9 h-12 flex items-center justify-center shrink-0">
+                  <img
+                    src={frontCoverSrc}
+                    alt={t('publication.front_cover')}
+                    class="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-sm"
+                    onerror={`this.onerror=null;this.src='${placeholderCoverSrc}';`}
+                  />
+                </span>
+                <span class="text-xs font-semibold text-primary leading-tight">{t('publication.front_cover')}</span>
+              </button>
 
-        {publication.data.back && (
-            <div class="bg-gray-100 rounded-sm shadow-md overflow-hidden aspect-[2/3] cursor-zoom-in group" onclick="openLightbox(this.querySelector('img').src)">
-                <img 
-                    src={getPath(publication.data.back)}
-                    alt={`Back cover of ${publication.data.title}`}
-                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                    onError="this.style.display='none';"
-                />
+              <button
+                type="button"
+                data-cover-index="1"
+                class="cover-thumb flex items-center gap-3 p-2.5 rounded-lg border-2 border-gray-200/80 bg-white/90 hover:border-gray-300 transition-all text-left"
+              >
+                <span class="w-9 h-12 flex items-center justify-center shrink-0">
+                  <img
+                    src={backCoverSrc}
+                    alt={t('publication.back_cover')}
+                    class="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-sm"
+                    onerror="this.closest('button').classList.add('hidden');"
+                  />
+                </span>
+                <span class="text-xs font-semibold text-gray-600 leading-tight">{t('publication.back_cover')}</span>
+              </button>
             </div>
-        )}
+          )}
+        </div>
       </div>
 
-      <!-- Content -->
-      <div class="md:col-span-8 lg:col-span-9">
-        <div class="mb-4 text-sm text-accent font-bold uppercase tracking-wider flex items-center gap-2">
-           <span>{languageLabel}</span>
-           {publication.data.publicationDate && <span>• {publication.data.publicationDate.getFullYear()}</span>}
-           {isFuture && (
-             <span class="bg-accent text-white text-xs px-2 py-0.5 rounded-sm coming-soon-tag font-bold uppercase">
-               {t('publication.coming_soon')}
-             </span>
-           )}
+      <!-- Right Column: Editorial Content & Details -->
+      <div class="lg:col-span-8 xl:col-span-8">
+        <!-- Meta Badges -->
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-primary/10 text-primary">
+            {languageLabel}
+          </span>
+          {publication.data.publicationDate && (
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-semibold bg-gray-100 text-gray-700">
+              {publication.data.publicationDate.getFullYear()}
+            </span>
+          )}
+          {publication.data.category && (
+            <a
+              href={getPath(`/${pageLang}/publications?category=${encodeURIComponent(publication.data.category)}`)}
+              class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-semibold bg-accent/10 text-accent hover:bg-accent hover:text-white transition-colors"
+            >
+              {publication.data.category}
+            </a>
+          )}
+          {isFuture && (
+            <span class="bg-accent text-white text-xs px-2.5 py-0.5 rounded coming-soon-tag font-bold uppercase tracking-wider">
+              {t('publication.coming_soon')}
+            </span>
+          )}
         </div>
-        
-        <h1 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-snug md:leading-snug">
+
+        <!-- Title -->
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-gray-900 mb-6 leading-[1.18] tracking-tight">
           {publication.data.title}
         </h1>
 
-        <div class="flex flex-wrap items-center gap-y-6 gap-x-8 mb-10 pb-10 border-b border-gray-100 relative">
-             {author && author.data && (
-              <a href={getPath(`/${pageLang}/publications?author=${author.id}`)} class="flex items-center group transition-all">
-                 {author.data.photo && (
-                   <div class="w-10 h-10 rounded-full overflow-hidden mr-3 ring-2 ring-gray-100 ring-offset-2 transition-all group-hover:ring-primary/20 shrink-0 bg-gray-50">
-                     <img src={getPath(author.data.photo)} alt={author.data.name} class="w-full h-full object-cover transition-transform group-hover:scale-110" onError="this.parentElement.style.display='none'"/>
-                   </div>
-                 )}
-                 <div class="flex flex-col">
-                   <span class="text-[10px] text-gray-400 uppercase font-bold tracking-widest leading-none mb-1">
-                     {t('publication.author')}
-                   </span>
-                   <span class="text-base font-serif font-bold text-gray-900 group-hover:text-primary transition-colors">
-                     {author.data.name}
-                   </span>
-                 </div>
+        <!-- Authors Row -->
+        <div class="flex flex-wrap items-center gap-4 mb-7">
+          {author && author.data && (
+            <a
+              href={getPath(`/${pageLang}/publications?author=${author.id}`)}
+              class="inline-flex items-center gap-3 pr-4 pl-2 py-1.5 rounded-full bg-white border border-gray-200/90 hover:border-primary/40 hover:shadow-sm transition-all group"
+            >
+              {author.data.photo && (
+                <div class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-gray-100 shrink-0 bg-gray-50">
+                  <img
+                    src={getPath(author.data.photo)}
+                    alt={author.data.name}
+                    class="w-full h-full object-cover"
+                    onerror="this.parentElement.style.display='none'"
+                  />
+                </div>
+              )}
+              <div class="flex flex-col">
+                <span class="text-[10px] text-gray-400 uppercase font-bold tracking-wider leading-none mb-0.5">
+                  {t('publication.author')}
+                </span>
+                <span class="text-sm font-serif font-bold text-gray-900 group-hover:text-primary transition-colors">
+                  {author.data.name}
+                </span>
+              </div>
+            </a>
+          )}
+
+          {coAuthors.map((ca) =>
+            ca && ca.data ? (
+              <a
+                href={getPath(`/${pageLang}/publications?author=${ca.id}`)}
+                class="inline-flex items-center gap-3 pr-4 pl-2 py-1.5 rounded-full bg-white border border-gray-200/90 hover:border-primary/40 hover:shadow-sm transition-all group"
+              >
+                {ca.data.photo && (
+                  <div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-gray-100 shrink-0 bg-gray-50">
+                    <img
+                      src={getPath(ca.data.photo)}
+                      alt={ca.data.name}
+                      class="w-full h-full object-cover"
+                      onerror="this.parentElement.style.display='none'"
+                    />
+                  </div>
+                )}
+                <div class="flex flex-col">
+                  <span class="text-[10px] text-gray-400 uppercase font-bold tracking-wider leading-none mb-0.5">
+                    {t('publication.coauthor')}
+                  </span>
+                  <span class="text-sm font-serif font-bold text-gray-900 group-hover:text-primary transition-colors">
+                    {ca.data.name}
+                  </span>
+                </div>
               </a>
-             )}
-             {coAuthors.map(ca => ca && ca.data ? (
-                 <a href={getPath(`/${pageLang}/publications?author=${ca.id}`)} class="flex items-center group transition-all">
-                     {ca.data.photo && (
-                       <div class="w-8 h-8 rounded-full overflow-hidden mr-3 ring-2 ring-gray-100 ring-offset-2 transition-all group-hover:ring-primary/20 shrink-0 bg-gray-50">
-                         <img src={getPath(ca.data.photo)} alt={ca.data.name} class="w-full h-full object-cover transition-transform group-hover:scale-110" onError="this.parentElement.style.display='none'"/>
-                       </div>
-                     )}
-                     <div class="flex flex-col">
-                       <span class="text-[10px] text-gray-400 uppercase font-bold tracking-widest leading-none mb-1">
-                         {t('publication.coauthor')}
-                       </span>
-                       <span class="text-base font-serif font-bold text-gray-900 group-hover:text-primary transition-colors">
-                         {ca.data.name}
-                       </span>
-                     </div>
-                 </a>
-             ) : null)}
+            ) : null
+          )}
         </div>
 
-        {publication.data.price && (
-            <div class="mb-8">
-                <span class="text-3xl font-bold text-primary">
-                    {Number(publication.data.price).toFixed(2)} €
+        <!-- Primary Action & Price Card (Above the Fold) -->
+        <div class="bg-white border border-gray-200/90 rounded-lg p-5 sm:p-6 shadow-sm mb-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            {formattedPrice && (
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-0.5">
+                  {t('publication.price')}
                 </span>
-                <span class="text-sm text-gray-500 ml-2">({t('publication.invat') || 'incl. VAT'})</span>
-            </div>
-        )}
+                <div class="flex items-baseline gap-2">
+                  <span class="text-3xl font-bold text-primary tracking-tight">{formattedPrice}</span>
+                  <span class="text-xs text-gray-500">({t('publication.invat')})</span>
+                </div>
+              </div>
+            )}
 
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-start gap-3">
+              <a
+                href={mailtoHref}
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-md text-sm font-semibold text-white bg-primary hover:bg-primary/90 transition-all shadow-sm hover:shadow-md active:scale-[0.98]"
+              >
+                <Icon name="lucide:mail" class="h-4 w-4" />
+                <span>{t('publication.request_info')}</span>
+              </a>
+
+              {amazonUrl && (
+                <div class="flex flex-col items-center">
+                  <a
+                    href={amazonUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md border border-gray-300 text-sm font-semibold text-gray-800 bg-white hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-all active:scale-[0.98]"
+                  >
+                    <Icon name="lucide:shopping-cart" class="h-4 w-4" />
+                    <span>{t('publication.buy_on_amazon')}*</span>
+                  </a>
+                  <span class="text-[11px] text-gray-400 mt-1">{t('publication.amazon_availability_hint')}</span>
+                </div>
+              )}
+            </div>
+          </div>
+
+          <!-- Quick Specs Bar -->
+          {(publication.data.pageCount || publication.data.isbn13 || publication.data.binding) && (
+            <div class="mt-5 pt-4 border-t border-gray-100 flex flex-wrap gap-x-6 gap-y-2 text-xs text-gray-500">
+              {publication.data.pageCount && (
+                <span class="inline-flex items-center gap-1.5">
+                  <Icon name="lucide:file-text" class="h-3.5 w-3.5 text-primary/60" />
+                  <span><strong class="text-gray-800">{publication.data.pageCount}</strong> {t('publication.pages_unit')}</span>
+                </span>
+              )}
+              {publication.data.binding && (
+                <span class="inline-flex items-center gap-1.5">
+                  <Icon name="lucide:layers" class="h-3.5 w-3.5 text-primary/60" />
+                  <span class="text-gray-800 font-medium">{publication.data.binding}</span>
+                </span>
+              )}
+              {publication.data.isbn13 && (
+                <span class="inline-flex items-center gap-1.5 font-mono">
+                  <Icon name="lucide:barcode" class="h-3.5 w-3.5 text-primary/60" />
+                  <span>ISBN {publication.data.isbn13}</span>
+                </span>
+              )}
+            </div>
+          )}
+        </div>
+
+        <!-- Notices -->
         {isFuture && (
-          <div 
-            class="flex items-start gap-3 mb-6 px-4 py-3 rounded-sm border border-primary/20 bg-primary/5 text-primary text-sm coming-soon-notice opacity-0 transition-opacity duration-300" 
+          <div
+            class="flex items-start gap-3 mb-6 px-4 py-3.5 rounded-md border border-primary/20 bg-primary/5 text-primary text-sm coming-soon-notice opacity-0 transition-opacity duration-300"
             data-date={publication.data.publicationDate?.toISOString()}
           >
             <Icon name="lucide:calendar" class="h-5 w-5 mt-0.5 shrink-0" />
             <span>
-              <strong class="font-bold">{t('publication.coming_soon')}</strong> • {t('publication.released_on').replace('{date}', formattedReleaseDate)}
+              <strong class="font-bold">{t('publication.coming_soon')}</strong> ·{' '}
+              {t('publication.released_on').replace('{date}', formattedReleaseDate)}
             </span>
           </div>
         )}
 
         {isMachineTranslated && (
-          <div class="flex items-start gap-3 mb-6 px-4 py-3 rounded-sm border border-amber-200 bg-amber-50 text-amber-800 text-sm">
-            <Icon name="lucide:info" class="h-5 w-5 mt-0.5 shrink-0 text-amber-500" />
+          <div class="flex items-start gap-3 mb-6 px-4 py-3.5 rounded-md border border-amber-200/90 bg-amber-50/80 text-amber-900 text-sm">
+            <Icon name="lucide:info" class="h-5 w-5 mt-0.5 shrink-0 text-amber-600" />
             <span>{t('publication.machine_translation_hint')}</span>
           </div>
         )}
-        <div class="prose prose-lg prose-headings:font-serif prose-headings:text-primary prose-a:text-accent max-w-none mb-12" set:html={parseMarkdown(fullDescription)}>
-        </div>
 
-        <div class="bg-gray-50 p-8 rounded-sm border border-gray-200 shadow-sm">
-           <h3 class="font-serif text-2xl font-bold mb-8 pb-4 border-b border-gray-200 text-primary flex items-center gap-3">
-             <Icon name="lucide:book-open" class="h-6 w-6" />
-             {t('publication.details')}
-           </h3>
-           
-           <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-10">
-             
-             <!-- Column 1: Bibliographic -->
-             <div class="space-y-6">
-               <ul class="space-y-4">
-                 <li class="flex items-start gap-3">
-                   <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                      <Icon name="lucide:globe" class="h-3.5 w-3.5" />
-                   </div>
-                   <div>
-                     <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('filter.languages')}</span>
-                     <span class="text-sm font-medium text-gray-900 uppercase">{languageLabel}</span>
-                   </div>
-                 </li>
-                 {publication.data.isbn10 && (
-                   <li class="flex items-start gap-3">
-                     <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                        <Icon name="lucide:barcode" class="h-3.5 w-3.5" />
-                     </div>
-                     <div>
-                       <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.isbn')} (10)</span>
-                       <span class="text-sm font-mono text-gray-900">{publication.data.isbn10}</span>
-                     </div>
-                   </li>
-                 )}
-                 {publication.data.isbn13 && (
-                   <li class="flex items-start gap-3">
-                     <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                        <Icon name="lucide:barcode" class="h-3.5 w-3.5" />
-                     </div>
-                     <div>
-                       <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.isbn')} (13)</span>
-                       <span class="text-sm font-mono text-gray-900">{publication.data.isbn13}</span>
-                     </div>
-                   </li>
-                 )}
-               </ul>
-             </div>
+        <!-- Description Body -->
+        {fullDescription && (
+          <div
+            class="prose prose-base sm:prose-lg prose-headings:font-serif prose-headings:text-primary prose-a:text-accent text-gray-700 leading-relaxed max-w-none mb-10"
+            set:html={parseMarkdown(fullDescription)}
+          />
+        )}
 
-             <!-- Column 2: Publishing -->
-             <div class="space-y-6">
-               <ul class="space-y-4">
-                 <li class="flex items-start gap-3">
-                   <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                      <Icon name="lucide:calendar-days" class="h-3.5 w-3.5" />
-                   </div>
-                   <div>
-                     <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.published')}</span>
-                     <span class="text-sm font-medium text-gray-900">
-                        {publication.data.publicationDate ? (
-                          <span class="flex items-center gap-1">
-                            {publication.data.publicationDate.getFullYear()}
-                            {isFuture && <span class="text-accent text-[10px] uppercase font-bold">({t('publication.coming_soon')})</span>}
-                          </span>
-                        ) : (
-                          t('publication.unknown_date') || 'Unknown'
-                        )}
-                     </span>
-                   </div>
-                 </li>
-                 {author && (
-                    <li class="flex items-start gap-3">
-                      <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                         <Icon name="lucide:user" class="h-3.5 w-3.5" />
-                      </div>
-                      <div>
-                        <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.author')}</span>
-                        <a href={getPath(`/${pageLang}/publications?author=${author.id}`)} class="text-sm font-medium text-primary hover:underline transition-colors">{author.data.name}</a>
-                      </div>
-                    </li>
-                  )}
-                  {coAuthors.length > 0 && (
-                    <li class="flex items-start gap-3">
-                      <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                         <Icon name="lucide:users" class="h-3.5 w-3.5" />
-                      </div>
-                      <div>
-                        <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{coAuthors.length > 1 ? t('publication.authors') : t('publication.coauthor')}</span>
-                        <div class="flex flex-wrap gap-x-2 text-sm font-medium text-gray-900">
-                          {coAuthors.map((ca, idx) => (
-                            <>
-                              <a href={getPath(`/${pageLang}/publications?author=${ca.id}`)} class="text-primary hover:underline transition-colors">{ca.data.name}</a>
-                              {idx < coAuthors.length - 1 && <span class="text-gray-400">,</span>}
-                            </>
-                          ))}
-                        </div>
-                      </div>
-                    </li>
-                  )}
-               </ul>
-             </div>
-             
-             <!-- Column 3: Specifications -->
-             <div class="space-y-6">
-               <ul class="space-y-4">
-                 {publication.data.pageCount && (
-                   <li class="flex items-start gap-3">
-                     <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                        <Icon name="lucide:file-text" class="h-3.5 w-3.5" />
-                     </div>
-                     <div>
-                       <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.page_count')}</span>
-                       <span class="text-sm font-medium text-gray-900">{publication.data.pageCount}</span>
-                     </div>
-                   </li>
-                 )}
-                 {publication.data.binding && (
-                   <li class="flex items-start gap-3">
-                     <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                        <Icon name="lucide:layers" class="h-3.5 w-3.5" />
-                     </div>
-                     <div>
-                       <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.binding')}</span>
-                       <span class="text-sm font-medium text-gray-900">{publication.data.binding}</span>
-                     </div>
-                   </li>
-                 )}
-                 {publication.data.category && (
-                   <li class="flex items-start gap-3">
-                     <div class="mt-1 bg-white p-1.5 rounded-sm border border-gray-100 shadow-sm text-primary">
-                        <Icon name="lucide:tag" class="h-3.5 w-3.5" />
-                     </div>
-                     <div>
-                       <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('publication.category')}</span>
-                       <a href={getPath(`/${pageLang}/publications?category=${encodeURIComponent(publication.data.category)}`)} class="text-sm font-medium text-primary hover:underline transition-colors">
-                         {publication.data.category}
-                       </a>
-                     </div>
-                   </li>
-                 )}
-               </ul>
-             </div>
-           </div>
+        <!-- Bibliographic Details & Downloads Card -->
+        <section class="bg-white border border-gray-200/80 rounded-lg p-6 sm:p-7 shadow-sm">
+          <h2 class="font-serif text-xl sm:text-2xl font-bold mb-6 pb-3.5 border-b border-gray-100 text-primary flex items-center gap-2.5">
+            <Icon name="lucide:book-open" class="h-5 w-5 text-accent" />
+            <span>{t('publication.details')}</span>
+          </h2>
 
-           <!-- Acquisition Section -->
-           <div class="flex flex-col md:flex-row items-center justify-between gap-8 pt-8 border-t border-gray-200">
-              <div class="flex items-center gap-4">
-                {publication.data.price && (
-                  <div class="bg-primary/5 px-6 py-4 rounded-sm border border-primary/10">
-                    <span class="block text-[10px] uppercase font-bold text-primary opacity-60 leading-none mb-1">{t('publication.price')}</span>
-                    <span class="text-3xl font-bold text-primary tracking-tight">
-                      {Number(publication.data.price).toFixed(2)} €
-                    </span>
-                    <span class="text-[10px] text-gray-400 block mt-1">{t('publication.invat')}</span>
-                  </div>
-                )}
+          <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                <Icon name="lucide:globe" class="h-4 w-4" />
               </div>
-              
-              <div class="flex flex-wrap items-start gap-4 justify-center md:justify-end flex-grow">
-                 <a href={`mailto:contact@editionatlantis.de?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`} class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-sm font-bold uppercase tracking-widest rounded-sm text-white bg-primary hover:bg-primary/90 transition-all hover:shadow-lg active:transform active:scale-95 min-w-[200px]">
-                    <Icon name="lucide:mail" class="h-5 w-5 mr-3 transition-colors group-hover:text-white" />
-                    {t('publication.request_info')}
-                 </a>
-                 {amazonUrl && (
-                   <div class="flex flex-col items-center">
-                     <a href={amazonUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 border-2 border-gray-900 text-sm font-bold uppercase tracking-widest rounded-sm text-gray-900 bg-transparent hover:bg-gray-900 hover:text-white transition-all hover:shadow-lg active:transform active:scale-95 min-w-[200px] group">
-                       <Icon name="lucide:shopping-cart" class="h-5 w-5 mr-3 transition-colors group-hover:text-white" />
-                       {t('publication.buy_on_amazon')}*
-                     </a>
-                     <span class="text-[11px] text-gray-500 mt-1.5">
-                       {t('publication.amazon_availability_hint')}
-                     </span>
-                   </div>
-                 )}
+              <div>
+                <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('filter.languages')}</dt>
+                <dd class="text-sm font-semibold text-gray-900 uppercase mt-0.5">{languageLabel}</dd>
               </div>
-           </div>
-
-           {publication.data.downloads && publication.data.downloads.length > 0 && (
-            <div class="mt-12 pt-8 border-t border-gray-200">
-               <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                 {publication.data.downloads.map(download => (
-                   <li>
-                     <a href={getPath(download.file)} target="_blank" rel="noopener noreferrer" class="flex items-center p-4 bg-white border border-gray-100 rounded-sm hover:border-red-200 hover:bg-red-50/30 transition-all group shadow-sm">
-                       <span class="p-2.5 bg-red-50 text-red-600 rounded-sm mr-4 group-hover:bg-red-600 group-hover:text-white transition-colors">
-                         <Icon name="lucide:file-down" class="h-5 w-5" />
-                       </span>
-                       <span class="text-gray-700 group-hover:text-red-700 font-bold text-sm transition-colors uppercase tracking-wide">
-                         {download.label}
-                       </span>
-                       <Icon name="lucide:download" class="h-4 w-4 ml-auto text-gray-300 group-hover:text-red-400 transition-colors" />
-                     </a>
-                   </li>
-                 ))}
-               </ul>
             </div>
-           )}
-        </div>
+
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                <Icon name="lucide:calendar-days" class="h-4 w-4" />
+              </div>
+              <div>
+                <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.published')}</dt>
+                <dd class="text-sm font-semibold text-gray-900 mt-0.5">
+                  {publication.data.publicationDate ? (
+                    <span class="inline-flex items-center gap-1.5">
+                      {publication.data.publicationDate.getFullYear()}
+                      {isFuture && <span class="text-accent text-[10px] uppercase font-bold">({t('publication.coming_soon')})</span>}
+                    </span>
+                  ) : (
+                    t('publication.unknown_date')
+                  )}
+                </dd>
+              </div>
+            </div>
+
+            {publication.data.pageCount && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:file-text" class="h-4 w-4" />
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.page_count')}</dt>
+                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{publication.data.pageCount}</dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.binding && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:layers" class="h-4 w-4" />
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.binding')}</dt>
+                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{publication.data.binding}</dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.category && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:tag" class="h-4 w-4" />
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.category')}</dt>
+                  <dd class="text-sm font-semibold mt-0.5">
+                    <a
+                      href={getPath(`/${pageLang}/publications?category=${encodeURIComponent(publication.data.category)}`)}
+                      class="text-primary hover:text-accent hover:underline transition-colors"
+                    >
+                      {publication.data.category}
+                    </a>
+                  </dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.isbn13 && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:barcode" class="h-4 w-4" />
+                </div>
+                <div class="min-w-0">
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.isbn')} (13)</dt>
+                  <dd class="flex items-center gap-2 mt-0.5">
+                    <span class="text-sm font-mono font-medium text-gray-900">{publication.data.isbn13}</span>
+                    <button
+                      type="button"
+                      class="copy-btn inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[11px] font-semibold text-primary/70 hover:text-primary hover:bg-primary/5 transition-colors"
+                      data-copy={publication.data.isbn13}
+                      data-label-copy={t('common.copy')}
+                      data-label-copied={t('common.copied')}
+                      title={t('common.copy')}
+                    >
+                      <Icon name="lucide:copy" class="h-3 w-3" />
+                      <span class="copy-text sr-only">{t('common.copy')}</span>
+                    </button>
+                  </dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.isbn10 && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:barcode" class="h-4 w-4" />
+                </div>
+                <div class="min-w-0">
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.isbn')} (10)</dt>
+                  <dd class="flex items-center gap-2 mt-0.5">
+                    <span class="text-sm font-mono font-medium text-gray-900">{publication.data.isbn10}</span>
+                    <button
+                      type="button"
+                      class="copy-btn inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[11px] font-semibold text-primary/70 hover:text-primary hover:bg-primary/5 transition-colors"
+                      data-copy={publication.data.isbn10}
+                      data-label-copy={t('common.copy')}
+                      data-label-copied={t('common.copied')}
+                      title={t('common.copy')}
+                    >
+                      <Icon name="lucide:copy" class="h-3 w-3" />
+                      <span class="copy-text sr-only">{t('common.copy')}</span>
+                    </button>
+                  </dd>
+                </div>
+              </div>
+            )}
+          </dl>
+
+          <!-- Downloads -->
+          {publication.data.downloads && publication.data.downloads.length > 0 && (
+            <div class="mt-8 pt-6 border-t border-gray-100">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3.5">{t('publication.downloads')}</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {publication.data.downloads.map((download) => (
+                  <li>
+                    <a
+                      href={getPath(download.file)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-3 p-3.5 bg-gray-50/80 border border-gray-200/80 rounded-md hover:border-accent/40 hover:bg-accent/5 transition-all group"
+                    >
+                      <span class="p-2 bg-accent/10 text-accent rounded-md group-hover:bg-accent group-hover:text-white transition-colors shrink-0">
+                        <Icon name="lucide:file-down" class="h-4 w-4" />
+                      </span>
+                      <span class="text-gray-800 group-hover:text-primary font-semibold text-sm transition-colors truncate">
+                        {download.label}
+                      </span>
+                      <Icon name="lucide:download" class="h-4 w-4 ml-auto text-gray-400 group-hover:text-accent shrink-0 transition-colors" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
       </div>
     </div>
+
+    <!-- Related Publications -->
+    {relatedPublications.length > 0 && (
+      <section class="mt-16 md:mt-20 pt-12 border-t border-gray-200/80">
+        <div class="flex items-end justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-primary">{t('publication.related')}</h2>
+            <div class="h-1 w-14 bg-accent mt-3 rounded-full"></div>
+          </div>
+          <a
+            href={getPath(`/${pageLang}/publications`)}
+            class="text-sm font-semibold text-primary hover:text-accent transition-colors inline-flex items-center gap-1.5 group"
+          >
+            <span>{t('home.view_all')}</span>
+            <Icon name="lucide:arrow-right" class="h-4 w-4 group-hover:translate-x-1 transition-transform" />
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          {relatedPublications.map((rel) => (
+            <PublicationCard
+              publication={rel}
+              lang={pageLang as string}
+              authorName={getAuthorName(rel.data.author)}
+              coAuthorNames={rel.data.coAuthors ? rel.data.coAuthors.map((ca) => getAuthorName(ca)).join(', ') : undefined}
+              showFilters={false}
+            />
+          ))}
+        </div>
+      </section>
+    )}
   </div>
 
-  <!-- Lightbox Modal -->
-  <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 hidden flex items-center justify-center opacity-0 transition-opacity duration-300" onclick="closeLightbox()">
-    <div class="absolute top-4 right-4 text-white hover:text-gray-300 cursor-pointer p-2">
-        <Icon name="lucide:x" class="h-8 w-8" />
+  <!-- Enhanced Lightbox Modal -->
+  <div
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label={publication.data.title}
+    class="fixed inset-0 z-50 bg-black/92 backdrop-blur-sm hidden flex flex-col items-center justify-center p-4 opacity-0 transition-opacity duration-200"
+  >
+    <div class="absolute top-4 inset-x-4 flex items-center justify-between text-white">
+      <span id="lightbox-caption" class="text-sm font-medium text-white/80 px-3 py-1 rounded-full bg-white/10"></span>
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label={t('common.close')}
+        class="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+      >
+        <Icon name="lucide:x" class="h-6 w-6" />
+      </button>
     </div>
-    <img id="lightbox-img" src="" alt="Full size cover" class="max-h-[90vh] max-w-[90vw] object-contain shadow-2xl rounded-sm transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()"/>
+
+    <div class="relative flex items-center justify-center w-full max-w-4xl">
+      <button
+        id="lightbox-prev"
+        type="button"
+        aria-label="Previous"
+        class="hidden absolute left-0 sm:-left-4 z-10 p-2.5 rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors"
+      >
+        <Icon name="lucide:chevron-left" class="h-6 w-6" />
+      </button>
+
+      <img
+        id="lightbox-img"
+        src=""
+        alt={publication.data.title}
+        class="max-h-[82vh] max-w-[88vw] object-contain shadow-2xl rounded-md transform scale-95 transition-transform duration-200"
+      />
+
+      <button
+        id="lightbox-next"
+        type="button"
+        aria-label="Next"
+        class="hidden absolute right-0 sm:-right-4 z-10 p-2.5 rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors"
+      >
+        <Icon name="lucide:chevron-right" class="h-6 w-6" />
+      </button>
+    </div>
   </div>
+</Layout>
 
-  <script is:inline>
+<script>
+  function initPublicationDetail() {
+    const gallery = document.getElementById('coverGallery');
+    if (!gallery || gallery.dataset.bound === 'true') return;
+    gallery.dataset.bound = 'true';
+
+    const mainCoverBtn = document.getElementById('mainCoverBtn');
+    const mainCoverImg = document.getElementById('mainCoverImg') as HTMLImageElement | null;
+    const thumbs = Array.from(document.querySelectorAll('.cover-thumb')) as HTMLButtonElement[];
+
     const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const lightboxPrev = document.getElementById('lightbox-prev');
+    const lightboxNext = document.getElementById('lightbox-next');
 
-    function openLightbox(src) {
-        if (!lightbox || !lightboxImg) return;
-        lightboxImg.src = src;
-        lightbox.classList.remove('hidden');
-        // Small delay to allow display:block to apply before opacity transition
-        requestAnimationFrame(() => {
-            lightbox.classList.remove('opacity-0');
-            lightboxImg.classList.remove('scale-95');
-        });
-        document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    const slides: { src: string; label: string }[] = [];
+    if (gallery.dataset.front) {
+      slides.push({ src: gallery.dataset.front, label: gallery.dataset.frontLabel || 'Front' });
+    }
+    if (gallery.dataset.back) {
+      slides.push({ src: gallery.dataset.back, label: gallery.dataset.backLabel || 'Back' });
     }
 
-    function closeLightbox() {
-        if (!lightbox || !lightboxImg) return;
-        lightbox.classList.add('opacity-0');
-        lightboxImg.classList.add('scale-95');
-        
-        setTimeout(() => {
-            lightbox.classList.add('hidden');
-            lightboxImg.src = '';
-            document.body.style.overflow = '';
-        }, 300);
-    }
+    let currentIndex = 0;
 
-    // Attach to window for inline onclick handlers
-    window.openLightbox = openLightbox;
-    window.closeLightbox = closeLightbox;
+    const selectSlide = (index: number) => {
+      if (slides.length === 0) return;
+      currentIndex = (index + slides.length) % slides.length;
+      const slide = slides[currentIndex];
+      if (mainCoverImg) {
+        mainCoverImg.src = slide.src;
+      }
+      thumbs.forEach((btn, i) => {
+        const active = i === currentIndex;
+        btn.classList.toggle('border-primary', active);
+        btn.classList.toggle('bg-white', active);
+        btn.classList.toggle('shadow-sm', active);
+        btn.classList.toggle('border-gray-200/80', !active);
+        btn.classList.toggle('bg-white/90', !active);
+        const labelEl = btn.querySelector('span:last-child');
+        if (labelEl) {
+          labelEl.classList.toggle('text-primary', active);
+          labelEl.classList.toggle('text-gray-600', !active);
+        }
+      });
+      if (lightbox && !lightbox.classList.contains('hidden') && lightboxImg) {
+        lightboxImg.src = slide.src;
+        if (lightboxCaption) lightboxCaption.textContent = slide.label;
+      }
+    };
 
-    // Close on Escape key
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeLightbox();
+    thumbs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.coverIndex || '0', 10);
+        selectSlide(idx);
+      });
     });
 
-    // Handle "Coming Soon" notice visibility
-    function updateComingSoonNotice() {
-        const now = new Date();
-        const notice = document.querySelector('.coming-soon-notice');
-        if (notice instanceof HTMLElement) {
-            const dateStr = notice.dataset.date;
-            if (dateStr) {
-                const pubDate = new Date(dateStr);
-                if (pubDate > now) {
-                    notice.classList.remove('opacity-0');
-                } else {
-                    notice.classList.add('hidden');
-                    document.querySelectorAll('.coming-soon-tag').forEach(tag => tag.classList.add('hidden'));
-                }
+    const openLightbox = () => {
+      if (!lightbox || !lightboxImg || slides.length === 0) return;
+      const slide = slides[currentIndex];
+      lightboxImg.src = slide.src;
+      if (lightboxCaption) lightboxCaption.textContent = slide.label;
+
+      const hasMultiple = slides.length > 1 && !thumbs[1]?.classList.contains('hidden');
+      lightboxPrev?.classList.toggle('hidden', !hasMultiple);
+      lightboxNext?.classList.toggle('hidden', !hasMultiple);
+
+      lightbox.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        lightbox.classList.remove('opacity-0');
+        lightboxImg.classList.remove('scale-95');
+      });
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeLightbox = () => {
+      if (!lightbox || !lightboxImg || lightbox.classList.contains('hidden')) return;
+      lightbox.classList.add('opacity-0');
+      lightboxImg.classList.add('scale-95');
+      window.setTimeout(() => {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = '';
+      }, 200);
+    };
+
+    mainCoverBtn?.addEventListener('click', openLightbox);
+    lightboxClose?.addEventListener('click', closeLightbox);
+    lightbox?.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    lightboxPrev?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectSlide(currentIndex - 1);
+    });
+    lightboxNext?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectSlide(currentIndex + 1);
+    });
+
+    const handleKeydown = (e: KeyboardEvent) => {
+      if (!lightbox || lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft' && slides.length > 1) selectSlide(currentIndex - 1);
+      else if (e.key === 'ArrowRight' && slides.length > 1) selectSlide(currentIndex + 1);
+    };
+    document.addEventListener('keydown', handleKeydown);
+
+    // Copy buttons (ISBN)
+    document.querySelectorAll('.copy-btn').forEach((btnEl) => {
+      const btn = btnEl as HTMLButtonElement;
+      if (btn.dataset.bound) return;
+      btn.dataset.bound = 'true';
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy || '';
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+          const textEl = btn.querySelector('.copy-text');
+          const origLabel = btn.dataset.labelCopy || 'Copy';
+          const copiedLabel = btn.dataset.labelCopied || 'Copied!';
+          if (textEl) {
+            textEl.classList.remove('sr-only');
+            textEl.textContent = copiedLabel;
+          }
+          btn.classList.add('text-accent');
+          window.setTimeout(() => {
+            if (textEl) {
+              textEl.classList.add('sr-only');
+              textEl.textContent = origLabel;
             }
+            btn.classList.remove('text-accent');
+          }, 1600);
+        } catch {
+          // Clipboard unavailable
         }
-    }
-    updateComingSoonNotice();
-  </script>
-</Layout>
+      });
+    });
+  }
+
+  document.addEventListener('astro:page-load', initPublicationDetail);
+</script>

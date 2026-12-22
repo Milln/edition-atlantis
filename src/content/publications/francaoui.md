@@ -52,15 +52,6 @@ description:
       Er lebte in Marokko und dann in Algier, bis er 19 Jahre alt war. Nach
       einer langen Karriere als Ingenieur in der Industrie ließ er sich in
       Südfrankreich nieder.
-
-
-      Sammlung Frankreich-Algerien 42
-
-
-      Roman
-
-
-      310 Seiten
     original: false
   en:
     text: >-
@@ -96,15 +87,6 @@ description:
 
       He lived in Morocco, then in Algiers, until the age of 19. After a long
       career as an engineer in industry, he settled in the South of France.
-
-
-      France-Algeria Collection 42
-
-
-      Novel
-
-
-      310 pages
     original: false
   fr:
     text: >-
@@ -143,15 +125,6 @@ description:
       Il a vécu au Maroc, puis à Alger, jusqu'à l'âge de 19 ans. Après une
       longue carrière d'ingénieur dans l'industrie, il s'est installé dans le
       Midi.
-
-
-      Collection France-Algérie 42
-
-
-      Roman
-
-
-      310 pages
     original: true
 downloads: null
 ---
