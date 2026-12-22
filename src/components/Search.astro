@@ -1,5 +1,6 @@
 ---
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
+import { getBuildVersion } from '../utils/git';
 import { Icon } from 'astro-icon/components';
 
 interface Props {
@@ -10,6 +11,7 @@ interface Props {
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.props;
+const buildVersion = getBuildVersion();
 ---
 
 <div
@@ -17,6 +19,7 @@ const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.pr
   data-no-results={t('search.no_results')}
   data-view-all={t('search.view_all')}
   data-base-url={import.meta.env.BASE_URL}
+  data-build-version={buildVersion}
 >
   <div class="relative flex items-center">
     <div class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none">
@@ -78,10 +81,11 @@ const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.pr
       .replace(/'/g, '&#39;');
   }
 
-  function getFuseInstance(baseUrl: string) {
+  function getFuseInstance(baseUrl: string, buildVersion: string) {
     if (fusePromise) return fusePromise;
 
-    fusePromise = fetch(`${baseUrl}/search-index.json`)
+    const versionQuery = buildVersion ? `?v=${encodeURIComponent(buildVersion)}` : '';
+    fusePromise = fetch(`${baseUrl}/search-index.json${versionQuery}`)
       .then((res) => res.json())
       .then((data) => {
         return new Fuse(data, {
@@ -132,6 +136,7 @@ const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.pr
       if (!searchInput || !resultsContainer || !spinner) return;
 
       const baseUrl = wrapper.dataset.baseUrl?.replace(/\/$/, '') || '';
+      const buildVersion = wrapper.dataset.buildVersion || '';
       let activeIndex = -1;
       let debounceTimer: number | undefined;
 
@@ -172,7 +177,7 @@ const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.pr
           if (clearBtn) clearBtn.classList.add('hidden');
         }
 
-        const fuse = await getFuseInstance(baseUrl);
+        const fuse = await getFuseInstance(baseUrl, buildVersion);
         spinner.classList.add('hidden');
         updateClearState();
 
@@ -245,7 +250,7 @@ const { placeholder = t('search.placeholder'), showShortcut = false } = Astro.pr
 
       // Preload search index lazily on focus
       searchInput.addEventListener('focus', () => {
-        getFuseInstance(baseUrl);
+        getFuseInstance(baseUrl, buildVersion);
         if (searchInput.value.trim().length >= 2 && resultsContainer.innerHTML.trim() !== '') {
           resultsContainer.classList.remove('hidden');
           searchInput.setAttribute('aria-expanded', 'true');

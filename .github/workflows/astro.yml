@@ -96,6 +96,7 @@ jobs:
         with:
           name: website-production-zip
           path: ${{ env.BUILD_PATH }}/dist-prod
+          include-hidden-files: true
 
   deploy:
     environment:

@@ -1,0 +1,25 @@
+# Prevent stale pages across deployments while keeping hashed assets fast.
+# Note for netcup Plesk: if "Serve static files directly by nginx" is enabled
+# for html/json, add equivalent Cache-Control rules in Plesk's nginx settings
+# (or remove html/json from nginx static handling) so these headers apply.
+
+<IfModule mod_expires.c>
+  ExpiresActive Off
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Always revalidate HTML pages and JSON data (fast 304 when unchanged, instant update on deploy)
+  <FilesMatch "\.(html|htm|json)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+
+  # Revalidate images and downloads frequently in case files are replaced with the same name
+  <FilesMatch "\.(jpg|jpeg|png|gif|webp|avif|svg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
+  </FilesMatch>
+
+  # Content-hashed Astro/Vite bundles in /_astro/ can be cached long-term safely
+  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+</IfModule>
