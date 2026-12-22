@@ -11,7 +11,6 @@ isbn13: '9783932711657'
 pageCount: 90
 binding: null
 price: 23
-amazonLink: 'https://www.amazon.fr/dp/3932711653'
 cover: /images/publications/alger-ma-blanche-42-tableaux-peinture-naive-et-aqu.jpg
 back: >-
   /images/publications/alger-ma-blanche-42-tableaux-peinture-naive-et-aqu_back.jpg

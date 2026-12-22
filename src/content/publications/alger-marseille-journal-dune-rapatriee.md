@@ -10,7 +10,6 @@ isbn13: '9783932711268'
 pageCount: 144
 binding: null
 price: 18.5
-amazonLink: 'https://www.amazon.fr/dp/3932711262'
 cover: /images/publications/alger-marseille-journal-dune-rapatriee.jpg
 back: /images/publications/alger-marseille-journal-dune-rapatriee_back.jpg
 description:

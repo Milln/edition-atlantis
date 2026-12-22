@@ -10,7 +10,6 @@ isbn13: '9783932711374'
 pageCount: 211
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711378'
 cover: /images/publications/oran-1961-1962-journal-dun-pretre-en-algerie.jpg
 back: /images/publications/oran-1961-1962-journal-dun-pretre-en-algerie_back.jpg
 description:

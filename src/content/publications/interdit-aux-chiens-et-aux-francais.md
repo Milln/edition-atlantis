@@ -10,7 +10,6 @@ isbn13: '9783932711053'
 pageCount: 168
 binding: null
 price: 18.5
-amazonLink: 'https://www.amazon.fr/dp/393271105X'
 cover: /images/publications/interdit-aux-chiens-et-aux-francais.jpg
 back: /images/publications/interdit-aux-chiens-et-aux-francais_back.jpg
 description:

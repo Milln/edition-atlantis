@@ -5,14 +5,13 @@ title: >-
 author: nicole-guiraud
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2013-01-01'
 isbn10: 393271136X
 isbn13: '9783932711367'
 pageCount: 106
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/393271136X'
 cover: /images/publications/algerie-1962-journal-de-lapocalypse-tagebuch-der-a.jpg
 back: >-
   /images/publications/algerie-1962-journal-de-lapocalypse-tagebuch-der-a_back.jpg

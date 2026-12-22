@@ -10,7 +10,6 @@ isbn13: '9783932711183'
 pageCount: 249
 binding: null
 price: 20.4
-amazonLink: 'https://www.amazon.fr/dp/3932711181'
 cover: /images/publications/cetait-lalgerie-heureuse-1915-1965.jpg
 back: /images/publications/cetait-lalgerie-heureuse-1915-1965_back.jpg
 description:

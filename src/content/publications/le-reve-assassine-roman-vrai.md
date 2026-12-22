@@ -10,7 +10,6 @@ isbn13: '9783932711480'
 pageCount: 254
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711483'
 cover: /images/publications/le-reve-assassine-roman-vrai.jpg
 back: /images/publications/le-reve-assassine-roman-vrai_back.jpg
 description:

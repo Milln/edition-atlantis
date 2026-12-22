@@ -10,7 +10,6 @@ isbn13: '9783932711220'
 pageCount: 132
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/393271122X'
 cover: /images/publications/memoire-dabsence.jpg
 back: /images/publications/memoire-dabsence_back.jpg
 description:

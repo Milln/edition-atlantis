@@ -18,6 +18,12 @@ const coAuthorIds = publication.data.coAuthors ? publication.data.coAuthors.map(
 const allAuthorIds = `${authorId} ${coAuthorIds}`;
 const allAuthorNames = `${authorName}${coAuthorNames ? ' ' + coAuthorNames : ''}`;
 
+const pubLanguages = Array.isArray(publication.data.language)
+  ? publication.data.language
+  : [publication.data.language];
+const languageData = pubLanguages.join(' ');
+const languageLabel = pubLanguages.map(l => l.toUpperCase()).join(' / ');
+
 // For translations of date
 const publicationYear = publication.data.publicationDate ? publication.data.publicationDate.getFullYear() : 'unknown';
 
@@ -30,7 +36,7 @@ const isFuture = publication.data.publicationDate ? publication.data.publication
         "publication-item group block bg-white border border-gray-100 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1",
         showFilters ? "filtered-item" : ""
     ]}
-    data-lang={showFilters ? publication.data.language : undefined}
+    data-lang={showFilters ? languageData : undefined}
     data-author={showFilters ? allAuthorIds : undefined}
     data-author-names={showFilters ? allAuthorNames : undefined}
     data-year={showFilters ? publicationYear : undefined}
@@ -78,7 +84,7 @@ const isFuture = publication.data.publicationDate ? publication.data.publication
          <p class="text-xs text-gray-400">
           {publication.data.publicationDate ? publication.data.publicationDate.getFullYear() : 'Unknown'}
         </p>
-        <span class="text-xs font-bold uppercase text-gray-300 bg-gray-50 px-1 rounded">{publication.data.language}</span>
+        <span class="text-xs font-bold uppercase text-gray-300 bg-gray-50 px-1 rounded">{languageLabel}</span>
     </div>
   </div>
 </a>

@@ -10,7 +10,6 @@ isbn13: '9783932711275'
 pageCount: 105
 binding: null
 price: 15
-amazonLink: 'https://www.amazon.fr/dp/3932711270'
 cover: /images/publications/il-etait-une-fois-ma-vie-alger-la-blanche.jpg
 back: null
 description:

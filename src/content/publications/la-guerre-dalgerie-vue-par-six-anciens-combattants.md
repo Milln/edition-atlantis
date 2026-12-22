@@ -6,13 +6,12 @@ author: wolf-albes
 coAuthors: null
 language: fr
 category: Other
-publicationDate: 2020-01-01T00:00:00.000Z
+publicationDate: '2020-01-01'
 isbn10: null
 isbn13: null
 pageCount: null
 binding: null
 price: null
-amazonLink: null
 cover: /images/publications/la-guerre-dalgerie-vue-par-six-anciens-combattants.jpg
 back: null
 description:

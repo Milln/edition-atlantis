@@ -12,7 +12,6 @@ isbn13: '9783932711787'
 pageCount: null
 binding: null
 price: 20
-amazonLink: 'https://www.amazon.de/dp/3932711785'
 cover: /images/publications/mythos-legion-etrangere-mai-avere-paura-erinnerung.jpg
 back: >-
   /images/publications/mythos-legion-etrangere-mai-avere-paura-erinnerung_back.jpg
@@ -101,43 +100,43 @@ description:
     original: false
   fr:
     text: >-
-      En 1995, Danilo Pagliaro recoit le convoite Kepi blanc et rejoint le 1er
-      Regiment etranger de cavalerie (1er REC) a Orange sous son nouveau nom,
-      Pedro Perrini. Il part bientot pour de nombreuses missions dans les
+      En 1995, Danilo Pagliaro reçoit le convoité Képi blanc et rejoint le 1er
+      Régiment étranger de cavalerie (1er REC) à Orange sous son nouveau nom,
+      Pedro Perrini. Il part bientôt pour de nombreuses missions dans les
       Balkans et surtout en Afrique subsaharienne.
 
 
       Le livre de Pagliaro est rapidement devenu un best-seller en Italie. Avec
-      le recul sur 20 annees de service, il a reussi a dresser un portrait
-      authentique et tres emotionnel de la Legion, loin des prejuges stupides ou
+      le recul sur 20 années de service, il a réussi à dresser un portrait
+      authentique et très émotionnel de la Légion, loin des préjugés stupides ou
       des fantasmes de violence tordus.
 
 
-      Des anecdotes hilarantes et profondement emouvantes plongent le lecteur
-      dans un tourbillon d'emotions.
+      Des anecdotes hilarantes et profondément émouvantes plongent le lecteur
+      dans un tourbillon d'émotions.
 
 
       "On me demande souvent si je souffre de traumatismes. En effet, j'ai vu
-      des choses d'une brutalite inimaginable dont les vrais legionnaires, les
-      vrais soldats, ne parlent jamais et que j'ai deliberement exclues de ce
+      des choses d'une brutalité inimaginable dont les vrais légionnaires, les
+      vrais soldats, ne parlent jamais et que j'ai délibérément exclues de ce
       livre.
 
 
       On ne raconte pas de telles choses. Cela ne se fait pas.
 
 
-      Apres le premier choc, on se ressaisit vite, car c'etait justement pour
-      mettre fin a cette barbarie que mes camarades et moi avions ete envoyes.
+      Après le premier choc, on se ressaisit vite, car c'était justement pour
+      mettre fin à cette barbarie que mes camarades et moi avions été envoyés.
 
 
       Je n'oublierai jamais les regards reconnaissants des hommes, des femmes et
-      des enfants lorsque nous avons ratisse les quartiers rue par rue dans le
-      chaos de Bangui en 1996, les sortant de leurs cachettes pour les mettre a
+      des enfants lorsque nous avons ratissé les quartiers rue par rue dans le
+      chaos de Bangui en 1996, les sortant de leurs cachettes pour les mettre à
       l'abri des rebelles.
 
 
-      Je crois que ce sont ces regards, la conscience que nous, legionnaires,
-      remplissions une mission si importante, qui m'ont finalement preserve des
+      Je crois que ce sont ces regards, la conscience que nous, légionnaires,
+      remplissions une mission si importante, qui m'ont finalement préservé des
       traumatismes."
     original: false
 downloads: null

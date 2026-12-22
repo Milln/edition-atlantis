@@ -16,7 +16,6 @@ isbn13: '9783932711176'
 pageCount: 140
 binding: null
 price: 14.5
-amazonLink: 'https://www.amazon.fr/dp/3932711173'
 cover: /images/publications/une-histoire-souterraine-pieds-noirs-et-musulmans-.jpg
 back: >-
   /images/publications/une-histoire-souterraine-pieds-noirs-et-musulmans-_back.jpg
@@ -30,7 +29,7 @@ description:
 
 
       Auf ihre eigene Weise beschreiben Jean Brune, Michèle Piris-Lambert,
-      Marie-Anne Lorentz, Jean Pélégri, Marie-Louise de Pena und Hélie de Saint
+      Anne-Marie Lorentz, Jean Pélégri, Marie-Louise de Pena und Hélie de Saint
       Marc diese unterirdische Geschichte, die weit über den schmerzhaften
       Exodus der Pieds-Noirs im Jahr 1962 hinausreicht.
 
@@ -47,7 +46,7 @@ description:
       and sometimes love and nostalgia. (Jean Pélégri)
 
 
-      Each in their own way, Jean Brune, Michèle Piris-Lambert, Marie-Anne
+      Each in their own way, Jean Brune, Michèle Piris-Lambert, Anne-Marie
       Lorentz, Jean Pélégri, Marie-Louise de Pena, and Hélie de Saint Marc evoke
       this underground history that extends well beyond the painful exodus of
       the Pieds-Noirs in 1962.
@@ -65,7 +64,7 @@ description:
       (Jean Pélégri)
 
 
-      Chacun à sa manière, Jean Brune, Michèle Piris-Lambert, Marie-Anne
+      Chacun à sa manière, Jean Brune, Michèle Piris-Lambert, Anne-Marie
       Lorentz, Jean Pélégri, Marie-Louise de Pena et Hélie de Saint Marc
       évoquent cette histoire souterraine qui se prolonge bien au-delà de
       l’exode douloureux des Pieds-Noirs en 1962.

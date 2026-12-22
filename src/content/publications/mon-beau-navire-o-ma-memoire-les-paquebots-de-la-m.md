@@ -8,11 +8,10 @@ language: fr
 category: null
 publicationDate: '2001-01-01'
 isbn10: '3932711211'
-isbn13: 978-3-932711-21-3
+isbn13: '9783932711213'
 pageCount: 148
 binding: null
 price: 20
-amazonLink: 'https://www.amazon.fr/dp/3932711211'
 cover: /images/publications/mon-beau-navire-o-ma-memoire-les-paquebots-de-la-m.jpg
 back: >-
   /images/publications/mon-beau-navire-o-ma-memoire-les-paquebots-de-la-m_back.jpg

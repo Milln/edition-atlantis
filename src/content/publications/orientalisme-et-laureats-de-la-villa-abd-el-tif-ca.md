@@ -12,7 +12,6 @@ isbn13: '9783932711855'
 pageCount: 82
 binding: null
 price: 23
-amazonLink: 'https://www.amazon.fr/dp/3932711858'
 cover: /images/publications/orientalisme-et-laureats-de-la-villa-abd-el-tif-ca.jpg
 back: >-
   /images/publications/orientalisme-et-laureats-de-la-villa-abd-el-tif-ca_back.jpg

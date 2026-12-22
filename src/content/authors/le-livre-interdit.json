@@ -2,16 +2,16 @@
   "name": "Le Livre interdit",
   "bio": {
     "de": {
-      "text": "",
-      "original": true
+      "text": "Sammelwerk mit den Aussagen von 151 Zeitzeugen der Schießerei in der Rue d’Isly in Algier am 26. März 1962 (ursprünglich als anonymes *Livre blanc* erschienen).",
+      "original": false
     },
     "en": {
-      "text": "",
+      "text": "Collective work gathering the statements of 151 witnesses to the Rue d’Isly shooting in Algiers on March 26, 1962 (originally published anonymously as the *Livre blanc*).",
       "original": false
     },
     "fr": {
-      "text": "",
-      "original": false
+      "text": "Ouvrage collectif rassemblant les déclarations de 151 témoins de la fusillade de la rue d’Isly à Alger le 26 mars 1962 (publié à l'origine de manière anonyme sous le titre de *Livre blanc*).",
+      "original": true
     }
   },
   "photo": "/images/authors/le-livre-interdit.jpg"

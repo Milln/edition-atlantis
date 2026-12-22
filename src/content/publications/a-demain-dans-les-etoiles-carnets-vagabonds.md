@@ -10,7 +10,6 @@ isbn13: '9783932711848'
 pageCount: null
 binding: null
 price: 15
-amazonLink: 'https://www.amazon.fr/dp/393271184X'
 cover: /images/publications/a-demain-dans-les-etoiles-carnets-vagabonds.jpg
 back: /images/publications/a-demain-dans-les-etoiles-carnets-vagabonds_back.jpg
 description:

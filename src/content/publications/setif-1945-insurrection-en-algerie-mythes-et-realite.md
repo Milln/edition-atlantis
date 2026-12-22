@@ -6,12 +6,11 @@ coAuthors:
 language: fr
 category: Collection France-Algérie
 publicationDate: '2026-04-13'
-isbn10: '393271186X'
+isbn10: '3932711866'
 isbn13: '9783932711862'
 pageCount: null
 binding: null
 price: 26.0
-amazonLink: null
 cover: /images/publications/setif-1945-insurrection-en-algerie-mythes-et-realite.jpg
 back: /images/publications/setif-1945-insurrection-en-algerie-mythes-et-realite_back.jpg
 description:

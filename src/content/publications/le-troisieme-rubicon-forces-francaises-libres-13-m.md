@@ -1,6 +1,6 @@
 ---
 title: >-
-  Le Troisième Rubicon.  Forces françaises libres. 13 mai 1958. OAS Oran. Récit
+  Le Troisième Rubicon. Forces françaises libres. 13 mai 1958. OAS Oran. Récit
   historique romancé
 author: daniel-pouilly
 coAuthors: null
@@ -12,7 +12,6 @@ isbn13: '9783932711763'
 pageCount: null
 binding: null
 price: 25
-amazonLink: 'https://www.amazon.fr/dp/3932711769'
 cover: /images/publications/le-troisieme-rubicon-forces-francaises-libres-13-m.jpg
 back: >-
   /images/publications/le-troisieme-rubicon-forces-francaises-libres-13-m_back.jpg

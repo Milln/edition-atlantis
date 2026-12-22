@@ -1,5 +1,7 @@
 import { defineCollection, reference, z } from 'astro:content';
 
+const languageEnum = z.enum(['de', 'en', 'fr']);
+
 const publicationsCollection = defineCollection({
     type: 'content',
     schema: z.object({
@@ -10,7 +12,6 @@ const publicationsCollection = defineCollection({
         isbn13: z.string().nullable().optional(),
         pageCount: z.number().nullable().optional(),
         binding: z.string().nullable().optional(),
-        amazonLink: z.string().url().nullable().optional(),
         description: z.union([
             z.string(),
             z.object({
@@ -32,7 +33,7 @@ const publicationsCollection = defineCollection({
         back: z.string().nullable().optional(),
         price: z.number().nullable().optional(),
         coAuthors: z.array(reference('authors')).nullable().optional(),
-        language: z.enum(['de', 'en', 'fr']),
+        language: z.union([languageEnum, z.array(languageEnum).min(1)]),
         category: z.string().nullable().optional(),
         downloads: z.array(z.object({
             label: z.string(),

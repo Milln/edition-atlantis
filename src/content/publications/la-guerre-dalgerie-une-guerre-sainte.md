@@ -10,7 +10,6 @@ isbn13: '9783932711688'
 pageCount: 302
 binding: null
 price: 24
-amazonLink: 'https://www.amazon.fr/dp/3932711688'
 cover: /images/publications/la-guerre-dalgerie-une-guerre-sainte.jpg
 back: /images/publications/la-guerre-dalgerie-une-guerre-sainte_back.jpg
 description:

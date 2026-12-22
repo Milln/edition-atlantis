@@ -3,14 +3,13 @@ title: Fernand Destaing. Médecin de l'histoire. Biographie
 author: benoit-gaumer
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2015-01-01'
 isbn10: '3932711459'
 isbn13: '9783932711459'
 pageCount: 130
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711459'
 cover: /images/publications/fernand-destaing-medecin-de-lhistoire-biographie.jpg
 back: /images/publications/fernand-destaing-medecin-de-lhistoire-biographie_back.jpg
 description:

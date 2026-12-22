@@ -10,7 +10,6 @@ isbn13: '9783932711206'
 pageCount: 98
 binding: null
 price: 16
-amazonLink: 'https://www.amazon.fr/dp/3932711203'
 cover: /images/publications/livre-blanc-alger-le-26-mars-1962-la-fusillade-de-.jpg
 back: >-
   /images/publications/livre-blanc-alger-le-26-mars-1962-la-fusillade-de-_back.jpg
@@ -57,7 +56,7 @@ description:
       Suddenly, without any warning or provocation, the C.R.S. lay flat on their
       stomachs in a firing position under their vehicles, and intense fire was
       directed at the crowd. At the first bursts, two women fell. I saw the
-      C.R.S. continuing to fire at these people without respite. (Luden PERRIN)
+      C.R.S. continuing to fire at these people without respite. (Lucien PERRIN)
       When it was all over, I wanted to see. France had its Oradour and had
       built its wall of shame in blood. And I was ashamed for France. I want my
       voice to be heard. I want our leaders to know that there was no
@@ -80,7 +79,7 @@ description:
       sans aucune sommation ni provocation, les C.R.S. se sont mis à plat ventre
       en position de tir sous leurs véhicules, et un feu nourri a été dirigé
       vers la foule. Aux premières rafales deux femmes sont tombées. J’ai vu les
-      C.R.S. qui continuaient à tirer sur ces gens sans répit. (Luden PERRIN)
+      C.R.S. qui continuaient à tirer sur ces gens sans répit. (Lucien PERRIN)
       Quand tout fut terminé, je voulus voir. La France avait son Oradour et
       avait édifié dans le sang son mur de honte. Et j’ai eu honte pour la
       France. Je veux qu’on entende ma voix. Je veux que nos responsables

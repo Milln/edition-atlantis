@@ -47,7 +47,7 @@ const { placeholder = "Search..." } = Astro.props;
       const response = await fetch(`${baseUrl}/search-index.json`);
       const data = await response.json();
       const options = {
-        keys: ['title', 'author', 'isbn'],
+        keys: ['title', 'author', 'isbn10', 'isbn13'],
         threshold: 0.4,  // More lenient matching (0 = exact, 1 = match anything)
         distance: 100,   // Maximum distance between characters
         minMatchCharLength: 2,

@@ -1,5 +1,5 @@
 ---
-title: 'Bab-el-Oued raconté à  Toinet. Jean Brune, le journaliste (1)'
+title: 'Bab-el-Oued raconté à Toinet. Jean Brune, le journaliste (1)'
 author: jean-brune
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711138'
 pageCount: 69
 binding: null
 price: 11
-amazonLink: 'https://www.amazon.fr/dp/3932711130'
 cover: /images/publications/bab-el-oued-raconte-a-toinet-jean-brune-le-journal.jpg
 back: null
 description:

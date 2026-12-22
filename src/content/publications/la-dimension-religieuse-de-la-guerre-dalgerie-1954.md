@@ -1,6 +1,6 @@
 ---
 title: >-
-  La dimension religieuse de la guerre d'Algérie (1954-1962).  Prémices et
+  La dimension religieuse de la guerre d'Algérie (1954-1962). Prémices et
   conséquences. Préface de Gregor Mathias
 author: roger-vetillard
 coAuthors: null
@@ -12,7 +12,6 @@ isbn13: '9783932711596'
 pageCount: 190
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711599'
 cover: /images/publications/la-dimension-religieuse-de-la-guerre-dalgerie-1954.jpg
 back: >-
   /images/publications/la-dimension-religieuse-de-la-guerre-dalgerie-1954_back.jpg

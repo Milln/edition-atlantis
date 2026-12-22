@@ -1,5 +1,5 @@
 ---
-title: Lettre à  un maudit
+title: Lettre à un maudit
 author: jean-brune
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711077'
 pageCount: 34
 binding: null
 price: 4.6
-amazonLink: 'https://www.amazon.fr/dp/3932711076'
 cover: /images/publications/lettre-a-un-maudit.jpg
 back: null
 description:
@@ -66,29 +65,29 @@ description:
     original: false
   fr:
     text: >-
-      Apres l’exode douloureux de 1962, c’est un emouvant appel a la
-      reconciliation que Jean Brune lance a ses compatriotes pieds-noirs.
+      Après l’exode douloureux de 1962, c’est un émouvant appel à la
+      réconciliation que Jean Brune lance à ses compatriotes pieds-noirs.
 
 
       Quand tout s’effondre, les valeurs formelles n’ont plus cours. Il faut
-      reinventer le devoir et non pas nouer des intrigues derisoires.
+      réinventer le devoir et non pas nouer des intrigues dérisoires.
 
 
-      Fonde-toi orgueilleusement et attends l’avenir, il naitra naturellement de
+      Fonde-toi orgueilleusement et attends l’avenir, il naîtra naturellement de
       tes silences.
 
 
-      L’avenir, ce n’est que de la ferveur a mettre en ordre. Ce vide que tu
-      decouvres autour de toi, c’est la chance que t’offre le destin. Voici une
-      France a faire. Tu etais germe en Afrique, tu seras germe en Europe.
+      L’avenir, ce n’est que de la ferveur à mettre en ordre. Ce vide que tu
+      découvres autour de toi, c’est la chance que t’offre le destin. Voici une
+      France à faire. Tu étais germe en Afrique, tu seras germe en Europe.
 
 
-      Dans la mue generale du monde, ce que tu feras avec les Francais peut
-      atteindre a une telle dimension d’exemple que la France retrouvera ce role
-      d’eclaireur qu’elle a dedaigne en Afrique.
+      Dans la mue générale du monde, ce que tu feras avec les Français peut
+      atteindre à une telle dimension d’exemple que la France retrouvera ce rôle
+      d’éclaireur qu’elle a dédaigné en Afrique.
 
 
-      Le reve recommence. (Jean Brune, 1963)
+      Le rêve recommence. (Jean Brune, 1963)
     original: true
 downloads: null
 ---

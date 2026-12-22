@@ -12,7 +12,6 @@ isbn13: '9783932711312'
 pageCount: 188
 binding: null
 price: 20
-amazonLink: 'https://www.amazon.fr/dp/3932711319'
 cover: /images/publications/algerie-histoires-a-ne-pas-dire-le-film-choc-inter.jpg
 back: >-
   /images/publications/algerie-histoires-a-ne-pas-dire-le-film-choc-inter_back.jpg
@@ -159,8 +158,8 @@ description:
     original: true
 downloads:
   - label: >-
-      Bon de commande spécial Jean Pierre Lledo : <i>Algérie, histoires à  ne
-      pas dire</i>
+      Bon de commande spécial Jean Pierre Lledo : Algérie, histoires à ne
+      pas dire
     file: /downloads/Bon-de-Commande-Lledo.pdf
   - label: La préface de Boualem Sansal (extraits)
     file: /downloads/PrefaceSansalExtraits.pdf

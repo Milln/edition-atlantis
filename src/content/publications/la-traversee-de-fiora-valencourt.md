@@ -10,7 +10,6 @@ isbn13: '9783932711299'
 pageCount: 411
 binding: null
 price: 27
-amazonLink: 'https://www.amazon.fr/dp/3932711297'
 cover: /images/publications/la-traversee-de-fiora-valencourt.jpg
 back: /images/publications/la-traversee-de-fiora-valencourt_back.jpg
 description:

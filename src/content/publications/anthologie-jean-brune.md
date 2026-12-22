@@ -10,7 +10,6 @@ isbn13: '9783932711084'
 pageCount: 208
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711084'
 cover: /images/publications/anthologie-jean-brune.jpg
 back: null
 description:

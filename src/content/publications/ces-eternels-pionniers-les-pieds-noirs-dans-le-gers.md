@@ -11,7 +11,6 @@ isbn13: '9783932711886'
 pageCount: 116
 binding: null
 price: 18
-amazonLink: null
 cover: /images/publications/ces-eternels-pionniers-les-pieds-noirs-dans-le-gers.jpg
 back: /images/publications/ces-eternels-pionniers-les-pieds-noirs-dans-le-gers_back.jpg
 description:

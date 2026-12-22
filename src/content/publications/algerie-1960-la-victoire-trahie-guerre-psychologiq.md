@@ -10,7 +10,6 @@ isbn13: '9783932711169'
 pageCount: 292
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711165'
 cover: /images/publications/algerie-1960-la-victoire-trahie-guerre-psychologiq.jpg
 back: >-
   /images/publications/algerie-1960-la-victoire-trahie-guerre-psychologiq_back.jpg

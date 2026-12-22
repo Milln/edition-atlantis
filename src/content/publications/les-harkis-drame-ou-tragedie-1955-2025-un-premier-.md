@@ -11,7 +11,6 @@ isbn13: '9783932711879'
 pageCount: 446
 binding: null
 price: 27
-amazonLink: 'https://www.amazon.fr/dp/3932711874'
 cover: /images/publications/les-harkis-drame-ou-tragedie-1955-2025-un-premier-.jpg
 back: >-
   /images/publications/les-harkis-drame-ou-tragedie-1955-2025-un-premier-_back.jpg
@@ -96,55 +95,55 @@ description:
     original: false
   fr:
     text: >-
-      Hafida Chabi et Wolf Albes presentent Les Harkis. Drame ou tragedie ?
+      **Hafida Chabi et Wolf Albes présentent Les Harkis. Drame ou tragédie ?**
 
 
-      Maurice Allais : "Serions-nous des criminels ?"
+      Maurice Allais : « Serions-nous des criminels ? »
 
 
-      L'abandon, l'exode, le massacre des harkis, auraient-ils pu etre evites
-      comme dans un drame, ou la fin est toujours incertaine ? Ou etaient-ils
-      inevitables a cause de la situation coloniale, comme dans une tragedie
-      antique, ou, des le debut, le sort est ineluctable : alea jacta est ?
+      L'abandon, l'exode, le massacre des harkis, auraient-ils pu être évités
+      comme dans un drame, où la fin est toujours incertaine ? Ou étaient-ils
+      inévitables à cause de la situation coloniale, comme dans une tragédie
+      antique, où, dès le début, le sort est inéluctable : alea jacta est ?
 
 
-      "Serions-nous des criminels ?" La presse metropolitaine en 1962
+      **« Serions-nous des criminels ? » La presse métropolitaine en 1962**
 
 
-      Cette premiere partie avec l'analyse des periodiques "Liberation",
-      "L'Express", "France Observateur" et "Les Temps modernes" d'un cote ainsi
-      que "Le Monde", "Le Figaro", "Paris Match", "L'Aurore" et "Combat", mais
-      aussi "La Nation francaise" et "L'Esprit public" de l'autre, est pleine de
-      surprises.
+      Cette première partie avec l'analyse des périodiques « Libération »,
+      « L'Express », « France Observateur » et « Les Temps modernes » d'un côté
+      ainsi que « Le Monde », « Le Figaro », « Paris Match », « L'Aurore » et
+      « Combat », mais aussi « La Nation française » et « L'Esprit public » de
+      l'autre, est pleine de surprises.
 
 
-      Comment la presse metropolitaine a-t-elle informe ses lecteurs sur les
-      harkis ? S'est-elle engagee pour eux ? Ou a-t-elle passe sous silence tout
-      ce qui les concernait – sachant que les journalistes etaient parfaitement
+      Comment la presse métropolitaine a-t-elle informé ses lecteurs sur les
+      harkis ? S'est-elle engagée pour eux ? Ou a-t-elle passé sous silence tout
+      ce qui les concernait – sachant que les journalistes étaient parfaitement
       au courant de ce qui se passait ? Seraient-ils donc aussi responsables de
-      leur malheur, un cas de non-assistance a personne en danger ?
+      leur malheur, un cas de non-assistance à personne en danger ?
 
 
-      Ou, pour citer Maurice Allais, prix Nobel 1988 et fervent defenseur des
-      harkis dans "Combat" : "Serions-nous des criminels ?"
+      Ou, pour citer Maurice Allais, prix Nobel 1988 et fervent défenseur des
+      harkis dans « Combat » : « Serions-nous des criminels ? »
 
 
-      Une centaine de notes de lecture
+      **Une centaine de notes de lecture**
 
 
-      Dans la deuxieme partie, le lecteur trouvera une centaine de notes de
-      lecture de recits, de romans, de temoignages, d'analyses, mais aussi de
-      BD, de films et de pieces de theatre qui constituent un premier bilan dans
-      ce domaine qui – bien sur – ne peut pas etre exhaustif.
+      Dans la deuxième partie, le lecteur trouvera une centaine de notes de
+      lecture de récits, de romans, de témoignages, d'analyses, mais aussi de
+      BD, de films et de pièces de théâtre qui constituent un premier bilan dans
+      ce domaine qui – bien sûr – ne peut pas être exhaustif.
 
 
-      Le "combat tranquille" continue
+      **Le « combat tranquille » continue**
 
 
-      Dans la derniere partie, dans plusieurs entretiens, Hafida Chabi et Wolf
-      Albes, tout en completant le temoignage d'"Un combat tranquille" (2022),
+      Dans la dernière partie, dans plusieurs entretiens, Hafida Chabi et Wolf
+      Albes, tout en complétant le témoignage d'« Un combat tranquille » (2022),
       essaient d'ouvrir de nouveaux horizons pour mieux comprendre et
-      transmettre l'histoire des harkis telle qu'elle se reflete dans les notes
+      transmettre l'histoire des harkis telle qu'elle se reflète dans les notes
       de lecture.
     original: true
 downloads: null

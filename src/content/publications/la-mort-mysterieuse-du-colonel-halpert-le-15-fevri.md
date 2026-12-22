@@ -12,7 +12,6 @@ isbn13: '9783932711565'
 pageCount: 92
 binding: null
 price: 15
-amazonLink: 'https://www.amazon.fr/dp/3932711564'
 cover: /images/publications/la-mort-mysterieuse-du-colonel-halpert-le-15-fevri.jpg
 back: >-
   /images/publications/la-mort-mysterieuse-du-colonel-halpert-le-15-fevri_back.jpg

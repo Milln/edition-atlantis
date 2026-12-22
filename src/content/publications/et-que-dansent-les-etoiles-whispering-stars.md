@@ -2,7 +2,9 @@
 title: Et que dansent les étoiles. Whispering Stars. Carnets vagabonds II
 author: maia-alonso
 coAuthors: null
-language: fr
+language:
+  - fr
+  - en
 category: null
 publicationDate: '2026-12-21'
 isbn10: '3932711823'
@@ -10,7 +12,6 @@ isbn13: '9783932711824'
 pageCount: 90
 binding: null
 price: 15
-amazonLink: null
 cover: /images/publications/et-que-dansent-les-etoiles-whispering-stars.jpg
 back: /images/publications/et-que-dansent-les-etoiles-whispering-stars_back.jpg
 description:

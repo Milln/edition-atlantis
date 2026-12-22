@@ -11,7 +11,6 @@ isbn13: '9783932711701'
 pageCount: 198
 binding: null
 price: null
-amazonLink: 'https://www.amazon.fr/dp/393271170X'
 cover: /images/publications/lhote-la-nouvelle-dalbert-camus-et-la-bande-dessin.jpg
 back: >-
   /images/publications/lhote-la-nouvelle-dalbert-camus-et-la-bande-dessin_back.jpg
@@ -107,38 +106,9 @@ description:
 
 
       Eine Analyse der Rolle der Lehrer und Schulbücher in Algerien, usw.
-
-
-      Erscheinungsdatum: 26. März 2014
-
-
-      Format: 20 cm x 30 cm (A4)
-
-
-      198 Seiten, davon 40 in Farbe
-
-
-      Gewicht: 840 g
-
-
-      Zur Bestellung senden Sie bitte eine E-Mail an editions.atlantis@orange.fr
-      oder commande@editionatlantis.de oder bestellung@editionatlantis.de
-
-
-      Kostenloser Versand für Bestellungen innerhalb Deutschlands. Bitte setzen
-      Sie sich vor einer Bestellung auf unserer Internetseite kurz mit uns in
-      Verbindung, oder bestellen Sie über den deutschen Buchhandel (ohne
-      Versandkosten) bzw. auf amazon.de (Versandkosten 2,99 €).
     original: false
   en:
     text: >-
-      Free shipping:
-
-
-      For orders placed on account via contact@editionatlantis.de, shipping is
-      free.
-
-
       Preface by Hubert Ripoll.
 
 
@@ -223,37 +193,9 @@ description:
 
 
       An analysis of the role of teachers and textbooks in Algeria, etc.
-
-
-      Publication date: March 26, 2014
-
-
-      Format: 20 cm x 30 cm (A4)
-
-
-      198 pages, 40 of which are in color
-
-
-      Weight: 840g
-
-
-      To order, send an email to editions.atlantis@orange.fr or
-      commande@editionatlantis.de or bestellung@editionatlantis.de
-
-
-      Free shipping for orders within Germany. Please contact us briefly before
-      ordering on our website, or order through the German book trade (no
-      shipping costs) or on amazon.de (shipping costs € 2.99).
     original: false
   fr:
     text: >-
-      Frais de port offerts :
-
-
-      Pour toute commande sur facture via contact@editionatlantis.de, les frais
-      de port sont gratuits.
-
-
       Préface d'Hubert Ripoll.
 
 
@@ -354,28 +296,6 @@ description:
 
       – Une analyse sur le rôle des instituteurs et des manuels scolaires en
       Algérie, etc.
-
-
-      Date de parution : 26 mars 2014
-
-
-      Format : 20 cm x 30 cm (A4)
-
-
-      198 pages, dont 40 en couleur
-
-
-      Poids : 840g
-
-
-      Pour commander, envoyer un courriel à editions.atlantis@orange.fr ou
-      commande@editionatlantis.de ou bestellung@editionatlantis.de
-
-
-      Kostenloser Versand für Bestellungen innerhalb Deutschlands. Bitte setzen
-      Sie sich vor einer Bestellung auf unserer Internetseite kurz mit uns in
-      Verbindung, ou commandez via le commerce du livre allemand (sans frais de
-      port) ou sur amazon.de (frais de port 2 € 99).
     original: true
 downloads: null
 ---

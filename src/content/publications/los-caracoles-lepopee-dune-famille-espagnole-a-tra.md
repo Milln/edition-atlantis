@@ -12,7 +12,6 @@ isbn13: '9783932711831'
 pageCount: 140
 binding: null
 price: 19
-amazonLink: 'https://www.amazon.fr/dp/3932711831'
 cover: /images/publications/los-caracoles-lepopee-dune-famille-espagnole-a-tra.jpg
 back: >-
   /images/publications/los-caracoles-lepopee-dune-famille-espagnole-a-tra_back.jpg

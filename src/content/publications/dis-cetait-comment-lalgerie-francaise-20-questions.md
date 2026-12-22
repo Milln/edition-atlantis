@@ -13,7 +13,6 @@ isbn13: '9783932711251'
 pageCount: 124
 binding: null
 price: 16
-amazonLink: 'https://www.amazon.fr/dp/3932711254'
 cover: /images/publications/dis-cetait-comment-lalgerie-francaise-20-questions.jpg
 back: null
 description:

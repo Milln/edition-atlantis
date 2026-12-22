@@ -10,7 +10,6 @@ isbn13: '9783932711633'
 pageCount: 140
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711637'
 cover: /images/publications/voyage-au-bout-de-leden-conte-philosophique-prefac.jpg
 back: >-
   /images/publications/voyage-au-bout-de-leden-conte-philosophique-prefac_back.jpg

@@ -10,7 +10,6 @@ isbn13: '9783932711060'
 pageCount: 30
 binding: null
 price: 4.6
-amazonLink: 'https://www.amazon.fr/dp/3932711068'
 cover: /images/publications/aventures-prodigieuses-de-georges-untel-en-algerie.jpg
 back: null
 description:

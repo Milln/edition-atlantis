@@ -3,14 +3,13 @@ title: Algériens nous sommes... qué! Histoire de l'Algérianisme
 author: maurice-calmein
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2011-01-01'
 isbn10: '3932711300'
 isbn13: '9783932711305'
 pageCount: 72
 binding: null
 price: 13
-amazonLink: 'https://www.amazon.fr/dp/3932711300'
 cover: /images/publications/algeriens-nous-sommes-que-histoire-de-lalgerianism.jpg
 back: null
 description:

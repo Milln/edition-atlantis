@@ -20,6 +20,23 @@ const t = useTranslations(lang as keyof typeof languages);
 const allPublications = await getCollection('publications');
 const allAuthors = await getCollection('authors');
 
+// Sort authors by last name (matching authors/index.astro)
+const sortedAuthors = [...allAuthors].sort((a, b) => {
+  const nameA: string = a.data.name || '';
+  const nameB: string = b.data.name || '';
+
+  const extractLast = (n: string) => {
+    if (!n) return '';
+    if (n.includes(',')) return n.split(',')[0].trim();
+    const parts = n.trim().split(/\s+/);
+    return parts.length > 1 ? parts[parts.length - 1] : parts[0];
+  };
+
+  const cmp = extractLast(nameA).localeCompare(extractLast(nameB), undefined, { sensitivity: 'base', numeric: true });
+  if (cmp !== 0) return cmp;
+  return nameA.localeCompare(nameB, undefined, { sensitivity: 'base', numeric: true });
+});
+
 // Create a map for quick author lookup
 const authorMap = new Map(allAuthors.map(a => [a.id, a.data.name]));
 
@@ -32,7 +49,7 @@ const publications = allPublications.sort((a, b) => {
 
 // Extract unique values for filters
 const years = [...new Set(publications.map(pub => pub.data.publicationDate ? pub.data.publicationDate.getFullYear() : null).filter(Boolean))].sort((a, b) => (b as number) - (a as number));
-const publicationLanguages = [...new Set(publications.map(pub => pub.data.language))];
+const publicationLanguages = [...new Set(publications.flatMap(pub => Array.isArray(pub.data.language) ? pub.data.language : [pub.data.language]))];
 const categories = [...new Set(publications.map(pub => pub.data.category).filter(Boolean))].sort();
 
 function getAuthorName(authorRef: { id: string }) {
@@ -91,7 +108,7 @@ function getAuthorName(authorRef: { id: string }) {
                     {t('filter.all_authors')}
                 </button>
             </li>
-            {allAuthors.sort((a,b) => a.data.name.localeCompare(b.data.name)).map(author => (
+            {sortedAuthors.map(author => (
               <li>
                 <button class="filter-link w-full text-left pixel-antialiased hover:text-accent hover:bg-gray-50 transition-colors block py-1 px-2 rounded" data-filter="author" data-value={author.id}>
                   {author.data.name}
@@ -326,12 +343,12 @@ function getAuthorName(authorRef: { id: string }) {
 
             currentItems.forEach(item => {
                 const el = item as HTMLElement;
-                const lang = el.dataset.lang;
+                const langs = el.dataset.lang?.split(' ').filter(Boolean) || [];
                 const authors = el.dataset.author?.split(' ') || [];
                 const year = el.dataset.year;
                 const category = el.dataset.category || '';
 
-                const matchLang = currentFilters.lang === 'all' || lang === currentFilters.lang;
+                const matchLang = currentFilters.lang === 'all' || langs.includes(currentFilters.lang);
                 const matchYear = currentFilters.year === 'all' || year === currentFilters.year;
                 const matchCategory = currentFilters.category === 'all' || category === currentFilters.category;
                 const matchAuthor = currentFilters.author === 'all' || authors.includes(currentFilters.author);
@@ -344,7 +361,7 @@ function getAuthorName(authorRef: { id: string }) {
                 }
 
                 // Calculate facets: item is valid for a facet if it matches ALL OTHER filters
-                if (matchYear && matchCategory && matchAuthor && matchSearch) facets.lang.add(lang);
+                if (matchYear && matchCategory && matchAuthor && matchSearch) langs.forEach(l => facets.lang.add(l));
                 if (matchLang && matchCategory && matchAuthor && matchSearch) facets.year.add(year);
                 if (matchLang && matchYear && matchAuthor && matchSearch) facets.category.add(category);
                 if (matchLang && matchYear && matchCategory && matchSearch) authors.forEach(a => facets.author.add(a));

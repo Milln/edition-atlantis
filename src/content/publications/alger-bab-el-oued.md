@@ -6,11 +6,10 @@ language: fr
 category: Collection France-Algérie
 publicationDate: '1999-01-01'
 isbn10: '3932711033'
-isbn13: 978-3-932711-03-9
+isbn13: '9783932711039'
 pageCount: 68
 binding: null
 price: 7.6
-amazonLink: 'https://www.amazon.fr/dp/3932711033'
 cover: /images/publications/alger-bab-el-oued.jpg
 back: /images/publications/alger-bab-el-oued_back.jpg
 description:

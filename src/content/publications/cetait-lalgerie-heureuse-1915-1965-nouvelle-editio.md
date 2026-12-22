@@ -3,14 +3,13 @@ title: C'était l'Algérie heureuse. 1915-1965. Nouvelle édition
 author: fernand-destaing
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2015-01-01'
 isbn10: '3932711440'
 isbn13: '9783932711442'
 pageCount: null
 binding: null
 price: 20.4
-amazonLink: 'https://www.amazon.fr/dp/3932711440'
 cover: /images/publications/cetait-lalgerie-heureuse-1915-1965-nouvelle-editio.jpg
 back: >-
   /images/publications/cetait-lalgerie-heureuse-1915-1965-nouvelle-editio_back.jpg

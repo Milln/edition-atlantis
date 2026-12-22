@@ -10,7 +10,6 @@ isbn13: '9783932711671'
 pageCount: null
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/393271167X'
 cover: /images/publications/alger-ma-blanche-calendrier-2020-et-2021-25-tablea.jpg
 back: null
 description:

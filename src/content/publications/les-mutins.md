@@ -10,7 +10,6 @@ isbn13: '9783932711015'
 pageCount: 108
 binding: null
 price: 10
-amazonLink: 'https://www.amazon.fr/dp/3932711017'
 cover: /images/publications/les-mutins.jpg
 back: null
 description:

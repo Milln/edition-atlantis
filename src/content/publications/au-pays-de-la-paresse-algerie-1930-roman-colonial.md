@@ -10,7 +10,6 @@ isbn13: '9783932711749'
 pageCount: 184
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711742'
 cover: /images/publications/au-pays-de-la-paresse-algerie-1930-roman-colonial.jpg
 back: >-
   /images/publications/au-pays-de-la-paresse-algerie-1930-roman-colonial_back.jpg

@@ -10,7 +10,6 @@ isbn13: '9783932711282'
 pageCount: 213
 binding: null
 price: 20
-amazonLink: 'https://www.amazon.fr/dp/3932711289'
 cover: /images/publications/le-sel-des-andalouses.jpg
 back: /images/publications/le-sel-des-andalouses_back.jpg
 description:

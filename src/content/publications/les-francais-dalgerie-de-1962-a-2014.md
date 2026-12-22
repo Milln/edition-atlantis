@@ -1,5 +1,5 @@
 ---
-title: Les Français d'Algérie. De 1962 à  2014
+title: Les Français d'Algérie. De 1962 à 2014
 author: maurice-calmein
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711381'
 pageCount: 431
 binding: null
 price: 25
-amazonLink: 'https://www.amazon.fr/dp/3932711386'
 cover: /images/publications/les-francais-dalgerie-de-1962-a-2014.jpg
 back: /images/publications/les-francais-dalgerie-de-1962-a-2014_back.jpg
 description:

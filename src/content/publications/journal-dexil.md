@@ -10,7 +10,6 @@ isbn13: '9783932711091'
 pageCount: 138
 binding: null
 price: 13
-amazonLink: 'https://www.amazon.fr/dp/3932711092'
 cover: /images/publications/journal-dexil.jpg
 back: /images/publications/journal-dexil_back.jpg
 description:

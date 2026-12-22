@@ -1,5 +1,5 @@
 ---
-title: Cette haine qui ressemble à  l’amour
+title: Cette haine qui ressemble à l’amour
 author: jean-brune
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711046'
 pageCount: 446
 binding: null
 price: 36
-amazonLink: 'https://www.amazon.fr/dp/3932711041'
 cover: /images/publications/cette-haine-qui-ressemble-a-lamour.jpg
 back: /images/publications/cette-haine-qui-ressemble-a-lamour_back.jpg
 description:

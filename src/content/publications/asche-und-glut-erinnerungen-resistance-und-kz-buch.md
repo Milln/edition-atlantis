@@ -12,7 +12,6 @@ isbn13: '9783932711503'
 pageCount: 282
 binding: null
 price: 25.9
-amazonLink: 'https://www.amazon.de/dp/3932711505'
 cover: /images/publications/asche-und-glut-erinnerungen-resistance-und-kz-buch.jpg
 back: >-
   /images/publications/asche-und-glut-erinnerungen-resistance-und-kz-buch_back.jpg
@@ -160,8 +159,8 @@ description:
     original: false
 downloads:
   - label: >-
-      Die Rezension von Rudolph Chimelli <i>Soldat mit vier Leben</i> in der
-      <i>Süddeutschen Zeitung</i> vom 12. Juli 1998
+      Die Rezension von Rudolph Chimelli „Soldat mit vier Leben“ in der
+      Süddeutschen Zeitung vom 12. Juli 1998
     file: /downloads/Chimelli.pdf
   - label: La justification vivante du métier de soldat - Weinstein
     file: /downloads/FAZ-Weinstein-Franzsisch.pdf

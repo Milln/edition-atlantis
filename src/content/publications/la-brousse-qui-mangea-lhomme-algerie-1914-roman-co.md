@@ -10,7 +10,6 @@ isbn13: '9783932711695'
 pageCount: null
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711696'
 cover: /images/publications/la-brousse-qui-mangea-lhomme-algerie-1914-roman-co.jpg
 back: >-
   /images/publications/la-brousse-qui-mangea-lhomme-algerie-1914-roman-co_back.jpg

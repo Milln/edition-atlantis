@@ -1,7 +1,7 @@
 ---
 title: >-
   Jean Brune et Albert Camus. Deux écrivains pieds-noirs face au drame de
-  l’Algérie  française
+  l’Algérie française
 author: wolf-albes
 coAuthors: null
 language: fr
@@ -12,7 +12,6 @@ isbn13: '9783932711121'
 pageCount: 102
 binding: null
 price: 14
-amazonLink: 'https://www.amazon.fr/dp/3932711122'
 cover: /images/publications/jean-brune-et-albert-camus-deux-ecrivains-pieds-no.jpg
 back: >-
   /images/publications/jean-brune-et-albert-camus-deux-ecrivains-pieds-no_back.jpg

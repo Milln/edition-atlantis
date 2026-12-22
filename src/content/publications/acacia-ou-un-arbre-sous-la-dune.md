@@ -10,7 +10,6 @@ isbn13: '9783932711152'
 pageCount: 150
 binding: null
 price: 16
-amazonLink: 'https://www.amazon.fr/dp/3932711157'
 cover: /images/publications/acacia-ou-un-arbre-sous-la-dune.jpg
 back: /images/publications/acacia-ou-un-arbre-sous-la-dune_back.jpg
 description:

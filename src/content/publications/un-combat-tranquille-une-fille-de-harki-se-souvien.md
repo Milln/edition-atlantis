@@ -10,7 +10,6 @@ isbn13: '9783932711794'
 pageCount: null
 binding: null
 price: 16
-amazonLink: 'https://www.amazon.fr/dp/3932711793'
 cover: /images/publications/un-combat-tranquille-une-fille-de-harki-se-souvien.jpg
 back: /images/publications/un-combat-tranquille-une-fille-de-harki-se-souvien_back.jpg
 description:

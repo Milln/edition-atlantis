@@ -4,13 +4,12 @@ author: maurice-calmein
 coAuthors: null
 language: fr
 category: Other
-publicationDate: 2012-01-01T00:00:00.000Z
+publicationDate: '2012-01-01'
 isbn10: null
 isbn13: null
 pageCount: 8
 binding: null
 price: 3
-amazonLink: null
 cover: /images/publications/exode.jpg
 back: null
 description:
@@ -54,7 +53,7 @@ description:
       gratuit.
     original: true
 downloads:
-  - label: Découvrez la dernière page d’<i>Exode</i> en cliquant ici
+  - label: Découvrez la dernière page d’Exode en cliquant ici
     file: /downloads/Exode7.jpg
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'L''Hôte. Albert Camus'' Novelle. Jacques Ferrandez'' '
+title: "L'Hôte. Albert Camus' Novelle. Jacques Ferrandez' bande dessinée. Lehrerhandreichung"
 author: wolf-albes
 coAuthors:
   - eva-albes
@@ -10,8 +10,7 @@ isbn10: '3932711718'
 isbn13: '9783932711718'
 pageCount: 120
 binding: null
-price: null
-amazonLink: 'https://www.amazon.de/dp/3932711718'
+price: 22
 cover: /images/publications/lhote-albert-camus-novelle-jacques-ferrandez.jpg
 back: /images/publications/lhote-albert-camus-novelle-jacques-ferrandez_back.jpg
 description:

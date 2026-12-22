@@ -11,7 +11,6 @@ isbn13: '9783932711817'
 pageCount: 140
 binding: null
 price: 19
-amazonLink: 'https://www.amazon.fr/dp/3932711815'
 cover: /images/publications/tradition-et-revolution-larmee-prussienne-en-1870.jpg
 back: >-
   /images/publications/tradition-et-revolution-larmee-prussienne-en-1870_back.jpg

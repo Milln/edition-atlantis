@@ -10,7 +10,6 @@ isbn13: '9783932711497'
 pageCount: 230
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711491'
 cover: /images/publications/le-papillon-ensable-roman.jpg
 back: /images/publications/le-papillon-ensable-roman_back.jpg
 description:

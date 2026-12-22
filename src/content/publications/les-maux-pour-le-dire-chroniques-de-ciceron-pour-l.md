@@ -1,5 +1,5 @@
 ---
-title: 'Les maux pour le dire. Chroniques de Cicéron pour la défense du français. '
+title: Les maux pour le dire. Chroniques de Cicéron pour la défense du français.
 author: maurice-calmein
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711602'
 pageCount: 186
 binding: null
 price: 12
-amazonLink: 'https://www.amazon.fr/dp/3932711602'
 cover: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l.jpg
 back: >-
   /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l_back.jpg
@@ -39,19 +38,19 @@ description:
     original: false
   fr:
     text: >-
-      Sous le pseudonyme du grand rhetoricien Ciceron, Maurice Calmein a publie
+      Sous le pseudonyme du grand rhétoricien Cicéron, Maurice Calmein a publié
       pendant deux ans dans la Voix du Midi-Lauragais la chronique "Les maux
       pour le dire".
 
 
-      Dans ses billets incisifs et humoristiques, il s'en prend aux derives
-      actuelles de la langue francaise, a l'invasion des anglicismes et a une
-      certaine pedanterie du langage prejudiciable a une simple et bonne
+      Dans ses billets incisifs et humoristiques, il s'en prend aux dérives
+      actuelles de la langue française, à l'invasion des anglicismes et à une
+      certaine pédanterie du langage préjudiciable à une simple et bonne
       communication.
 
 
-      Le succes remporte par cette chronique aupres des lecteurs du journal a
-      fait naitre l'idee de regrouper 90 de ces billets dans le present recueil.
+      Le succès remporté par cette chronique auprès des lecteurs du journal a
+      fait naître l'idée de regrouper 90 de ces billets dans le présent recueil.
     original: true
 downloads:
   - label: 'Pour lire le billet N° 4 : "Et voilà " veuillez cliquer ici'

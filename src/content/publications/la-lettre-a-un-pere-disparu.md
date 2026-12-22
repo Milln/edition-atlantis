@@ -1,5 +1,5 @@
 ---
-title: La lettre à  un père disparu
+title: La lettre à un père disparu
 author: maurice-calmein
 coAuthors: null
 language: fr
@@ -10,7 +10,6 @@ isbn13: '9783932711541'
 pageCount: 10
 binding: null
 price: 6
-amazonLink: 'https://www.amazon.fr/dp/3932711548'
 cover: /images/publications/la-lettre-a-un-pere-disparu.jpg
 back: null
 description:

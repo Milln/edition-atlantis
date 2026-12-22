@@ -10,7 +10,6 @@ isbn13: '9783932711404'
 pageCount: 248
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711408'
 cover: /images/publications/le-soleil-colonial-au-royaume-des-cailloux.jpg
 back: /images/publications/le-soleil-colonial-au-royaume-des-cailloux_back.jpg
 description:

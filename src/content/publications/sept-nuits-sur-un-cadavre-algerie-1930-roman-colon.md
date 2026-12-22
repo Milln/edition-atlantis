@@ -10,7 +10,6 @@ isbn13: '9783932711756'
 pageCount: null
 binding: null
 price: 19
-amazonLink: 'https://www.amazon.fr/dp/3932711750'
 cover: /images/publications/sept-nuits-sur-un-cadavre-algerie-1930-roman-colon.jpg
 back: >-
   /images/publications/sept-nuits-sur-un-cadavre-algerie-1930-roman-colon_back.jpg

@@ -10,7 +10,6 @@ isbn13: '9783932711114'
 pageCount: 150
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711114'
 cover: /images/publications/les-oliviers-de-la-justice.jpg
 back: null
 description:

@@ -10,7 +10,6 @@ isbn13: '9783932711732'
 pageCount: null
 binding: null
 price: 20
-amazonLink: 'https://www.amazon.fr/dp/3932711734'
 cover: /images/publications/du-sang-sur-la-dune-algerie-1920-roman-colonial.jpg
 back: /images/publications/du-sang-sur-la-dune-algerie-1920-roman-colonial_back.jpg
 description:

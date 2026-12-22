@@ -10,7 +10,6 @@ isbn13: '9783932711145'
 pageCount: 80
 binding: null
 price: 12
-amazonLink: 'https://www.amazon.fr/dp/3932711149'
 cover: /images/publications/algerie-1955-la-bataille-de-la-peur-jean-brune-le-.jpg
 back: null
 description:

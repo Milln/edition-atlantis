@@ -10,7 +10,6 @@ isbn13: '9783932711329'
 pageCount: 102
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711327'
 cover: /images/publications/les-oranges-ameres-de-blida.jpg
 back: /images/publications/les-oranges-ameres-de-blida_back.jpg
 description:

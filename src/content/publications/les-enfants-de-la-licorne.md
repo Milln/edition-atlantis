@@ -10,7 +10,6 @@ isbn13: '9783932711800'
 pageCount: 250
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711807'
 cover: /images/publications/les-enfants-de-la-licorne.jpg
 back: /images/publications/les-enfants-de-la-licorne_back.jpg
 description:
@@ -87,37 +86,37 @@ description:
     original: false
   fr:
     text: >-
-      Dans l'Herault des annees 1970, une demeure ancestrale abritant un secret
-      est vendue aux encheres a une mysterieuse Bresilienne. La famille
-      expropriee s'installe dans le village. Chacun de ses membres va reagir a
-      sa facon. Certains sont meurtris, voire aneantis, d'autres se rebellent.
-      D'autres encore entrevoient une liberation du joug des traditions.
+      Dans l'Hérault des années 1970, une demeure ancestrale abritant un secret
+      est vendue aux enchères à une mystérieuse Brésilienne. La famille
+      expropriée s'installe dans le village. Chacun de ses membres va réagir à
+      sa façon. Certains sont meurtris, voire anéantis, d'autres se rebellent.
+      D'autres encore entrevoient une libération du joug des traditions.
 
 
       La plus belliqueuse est Tiane, une adolescente de 15 ans, qui, pour
-      recuperer le domaine, reve de chevaucher la Licorne des contes de son
-      aieule et de pourfendre la Bresilienne, en qui elle voit la reincarnation
-      de la Buse, reference a Simon de Montfort, ennemi mortel de ses ancetres.
+      récupérer le domaine, rêve de chevaucher la Licorne des contes de son
+      aïeule et de pourfendre la Brésilienne, en qui elle voit la réincarnation
+      de la Buse, référence à Simon de Montfort, ennemi mortel de ses ancêtres.
 
 
       Mais des liens inattendus se tissent entre les protagonistes et vont
-      bouleverser leurs destinees.
+      bouleverser leurs destinées.
 
 
-      Un roman ou l'enfance, l'amour, la mort, l'histoire et les legendes se
-      declinent sur une terre souveraine.
+      Un roman où l'enfance, l'amour, la mort, l'histoire et les légendes se
+      déclinent sur une terre souveraine.
 
 
-      Et ou le reel et le fantastique deviennent indescriptibles...
+      Et où le réel et le fantastique deviennent indescriptibles...
 
 
-      Maia Alonso vit en Gascogne apres une jeunesse nomade entre Mascara,
+      Maïa Alonso vit en Gascogne après une jeunesse nomade entre Mascara,
       Toulouse, Londres et Paris.
 
 
-      Elle a publie deux romans: L'odyssee de Grain de Bled en terre d'Ifriqiya
+      Elle a publié deux romans : L'odyssée de Grain de Bled en terre d'Ifriqiya
       (L'Harmattan, 2013) et Le soleil colonial - Au Royaume des cailloux
-      (Editions Atlantis, 2014; Prix Terre d'Eghriss 2014).
+      (Éditions Atlantis, 2014 ; Prix Terre d'Eghriss 2014).
     original: true
 downloads: null
 ---

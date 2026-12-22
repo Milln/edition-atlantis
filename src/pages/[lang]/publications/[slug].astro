@@ -32,8 +32,23 @@ const author = await getEntry(publication.data.author); // Helper to get referen
 const { lang: pageLang } = Astro.params;
 const t = useTranslations(pageLang as keyof typeof languages);
 
+const pubLanguages = Array.isArray(publication.data.language)
+  ? publication.data.language
+  : [publication.data.language];
+const languageLabel = pubLanguages.map(l => l.toUpperCase()).join(' / ');
+
 const isFuture = publication.data.publicationDate ? publication.data.publicationDate > new Date() : false;
 const formattedReleaseDate = publication.data.publicationDate ? publication.data.publicationDate.toLocaleDateString(pageLang, { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+
+const amazonBaseUrls: Record<string, string> = {
+  de: 'https://www.amazon.de/dp/',
+  fr: 'https://www.amazon.fr/dp/',
+  en: 'https://www.amazon.com/dp/',
+};
+const cleanIsbn10 = publication.data.isbn10 ? String(publication.data.isbn10).replace(/[-\s]/g, '') : null;
+const amazonUrl = cleanIsbn10
+  ? `${amazonBaseUrls[pageLang as string] ?? amazonBaseUrls.de}${cleanIsbn10}`
+  : null;
 
 // Get co-authors if present
 let coAuthors = [];
@@ -117,7 +132,7 @@ const metaDescription = fullDescription.substring(0, 160) + (fullDescription.len
       <!-- Content -->
       <div class="md:col-span-8 lg:col-span-9">
         <div class="mb-4 text-sm text-accent font-bold uppercase tracking-wider flex items-center gap-2">
-           <span>{publication.data.language.toUpperCase()}</span>
+           <span>{languageLabel}</span>
            {publication.data.publicationDate && <span>• {publication.data.publicationDate.getFullYear()}</span>}
            {isFuture && (
              <span class="bg-accent text-white text-xs px-2 py-0.5 rounded-sm coming-soon-tag font-bold uppercase">
@@ -214,7 +229,7 @@ const metaDescription = fullDescription.substring(0, 160) + (fullDescription.len
                    </div>
                    <div>
                      <span class="block text-[10px] uppercase font-bold text-gray-400 leading-none mb-1">{t('filter.languages')}</span>
-                     <span class="text-sm font-medium text-gray-900 uppercase">{publication.data.language}</span>
+                     <span class="text-sm font-medium text-gray-900 uppercase">{languageLabel}</span>
                    </div>
                  </li>
                  {publication.data.isbn10 && (
@@ -351,16 +366,21 @@ const metaDescription = fullDescription.substring(0, 160) + (fullDescription.len
                 )}
               </div>
               
-              <div class="flex flex-wrap gap-4 justify-center md:justify-end flex-grow">
+              <div class="flex flex-wrap items-start gap-4 justify-center md:justify-end flex-grow">
                  <a href={`mailto:contact@editionatlantis.de?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`} class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-sm font-bold uppercase tracking-widest rounded-sm text-white bg-primary hover:bg-primary/90 transition-all hover:shadow-lg active:transform active:scale-95 min-w-[200px]">
                     <Icon name="lucide:mail" class="h-5 w-5 mr-3 transition-colors group-hover:text-white" />
                     {t('publication.request_info')}
                  </a>
-                 {publication.data.amazonLink && (
-                   <a href={publication.data.amazonLink} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 border-2 border-gray-900 text-sm font-bold uppercase tracking-widest rounded-sm text-gray-900 bg-transparent hover:bg-gray-900 hover:text-white transition-all hover:shadow-lg active:transform active:scale-95 min-w-[200px] group">
-                     <Icon name="lucide:shopping-cart" class="h-5 w-5 mr-3 transition-colors group-hover:text-white" />
-                     {t('publication.buy_on_amazon')}
-                   </a>
+                 {amazonUrl && (
+                   <div class="flex flex-col items-center">
+                     <a href={amazonUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 border-2 border-gray-900 text-sm font-bold uppercase tracking-widest rounded-sm text-gray-900 bg-transparent hover:bg-gray-900 hover:text-white transition-all hover:shadow-lg active:transform active:scale-95 min-w-[200px] group">
+                       <Icon name="lucide:shopping-cart" class="h-5 w-5 mr-3 transition-colors group-hover:text-white" />
+                       {t('publication.buy_on_amazon')}*
+                     </a>
+                     <span class="text-[11px] text-gray-500 mt-1.5">
+                       {t('publication.amazon_availability_hint')}
+                     </span>
+                   </div>
                  )}
               </div>
            </div>

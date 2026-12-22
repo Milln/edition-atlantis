@@ -10,7 +10,6 @@ isbn13: '9783932711640'
 pageCount: null
 binding: null
 price: 22
-amazonLink: 'https://www.amazon.fr/dp/3932711645'
 cover: /images/publications/cafe-maure-algerie-1934-roman-colonial.jpg
 back: /images/publications/cafe-maure-algerie-1934-roman-colonial_back.jpg
 description:
@@ -94,35 +93,35 @@ description:
     original: false
   fr:
     text: >-
-      Cafe maure, l'avertissement reste lettre morte
+      Café maure, l'avertissement resté lettre morte
 
 
-      Entre 1929 et 1946, Charles Courtin, ne a Blida en 1884, a publie six
-      romans coloniaux, dits aussi algerianistes, dont Cafe maure (1939).
+      Entre 1929 et 1946, Charles Courtin, né à Blida en 1884, a publié six
+      romans coloniaux, dits aussi algérianistes, dont Café maure (1939).
 
 
-      Fort de ses 30 ans d'experience comme administrateur des communes mixtes
-      dans le Sud-Est algerien, Courtin connait parfaitement la mentalite et les
+      Fort de ses 30 ans d'expérience comme administrateur des communes mixtes
+      dans le Sud-Est algérien, Courtin connaît parfaitement la mentalité et les
       aspirations de la population musulmane tout comme celles de ses
-      compatriotes pieds-noirs et metropolitains qu'il nous decrit avec une
-      precision et une objectivite impressionnantes.
+      compatriotes pieds-noirs et métropolitains qu'il nous décrit avec une
+      précision et une objectivité impressionnantes.
 
 
-      Son bilan de la situation politique en Algerie dans les annees 30 est
-      alarmant: dans Cafe maure, le lecteur se retrouve face aux affrontements
-      des differents mouvements religieux et nationalistes musulmans a Alger. Et
-      tous les elements sont deja reunis qui meneront inexorablement a
-      l'insurrection de mai 1945, dans le Nord-Constantinois, et celle du 1er
+      Son bilan de la situation politique en Algérie dans les années 30 est
+      alarmant : dans Café maure, le lecteur se retrouve face aux affrontements
+      des différents mouvements religieux et nationalistes musulmans à Alger. Et
+      tous les éléments sont déjà réunis qui mèneront inexorablement à
+      l'insurrection de mai 1945, dans le Nord-Constantinois, et à celle du 1er
       novembre 1954.
 
 
-      Pourquoi cet avertissement foudroyant de Charles Courtin n'a-t-il pas ete
-      entendu?
+      Pourquoi cet avertissement foudroyant de Charles Courtin n'a-t-il pas été
+      entendu ?
 
 
       Si nous entrons bien dans un monde romanesque, il faut souligner que
-      l'auteur se base sur ses propres experiences et que plusieurs de ses
-      protagonistes renvoient a des acteurs politiques de l'epoque tres reels.
+      l'auteur se base sur ses propres expériences et que plusieurs de ses
+      protagonistes renvoient à des acteurs politiques de l'époque très réels.
 
 
       Avec l'avant-propos au roman Du sang sur la dune (1942) de Charles

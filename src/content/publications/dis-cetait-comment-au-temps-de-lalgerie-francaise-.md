@@ -1,19 +1,18 @@
 ---
 title: >-
   Dis, c'était comment, au temps de l'Algérie française ? 20 questions et
-  réponses à  l'intention des jeunes Pieds-Noirs. Avec des illustrations de Jean
+  réponses à l'intention des jeunes Pieds-Noirs. Avec des illustrations de Jean
   Brune
 author: maurice-calmein
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2014-01-01'
 isbn10: '3932711416'
 isbn13: '9783932711411'
 pageCount: 134
 binding: null
-price: null
-amazonLink: 'https://www.amazon.fr/dp/3932711416'
+price: 17
 cover: /images/publications/dis-cetait-comment-au-temps-de-lalgerie-francaise.jpg
 back: >-
   /images/publications/dis-cetait-comment-au-temps-de-lalgerie-francaise_back.jpg

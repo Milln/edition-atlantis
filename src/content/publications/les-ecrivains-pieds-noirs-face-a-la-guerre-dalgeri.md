@@ -6,14 +6,13 @@ title: >-
 author: wolf-albes
 coAuthors: null
 language: fr
-category: null
+category: Collection France-Algérie
 publicationDate: '2012-01-01'
 isbn10: 393271119X
 isbn13: '9783932711190'
 pageCount: 404
 binding: null
 price: 27
-amazonLink: 'https://www.amazon.fr/dp/393271119X'
 cover: /images/publications/les-ecrivains-pieds-noirs-face-a-la-guerre-dalgeri.jpg
 back: >-
   /images/publications/les-ecrivains-pieds-noirs-face-a-la-guerre-dalgeri_back.jpg

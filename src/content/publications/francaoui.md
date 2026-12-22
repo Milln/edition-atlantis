@@ -10,7 +10,6 @@ isbn13: '9783932711428'
 pageCount: 310
 binding: null
 price: 24
-amazonLink: 'https://www.amazon.fr/dp/3932711424'
 cover: /images/publications/francaoui.jpg
 back: /images/publications/francaoui_back.jpg
 description:

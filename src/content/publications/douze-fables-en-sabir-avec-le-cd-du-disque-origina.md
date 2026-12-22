@@ -10,7 +10,6 @@ isbn13: '9783932711398'
 pageCount: 60
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711394'
 cover: /images/publications/douze-fables-en-sabir-avec-le-cd-du-disque-origina.jpg
 back: >-
   /images/publications/douze-fables-en-sabir-avec-le-cd-du-disque-origina_back.jpg

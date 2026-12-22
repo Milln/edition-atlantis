@@ -10,7 +10,6 @@ isbn13: '9782907862424'
 pageCount: 270
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/2907862421'
 cover: /images/publications/jean-brune-francais-dalgerie-biographie.jpg
 back: null
 description:

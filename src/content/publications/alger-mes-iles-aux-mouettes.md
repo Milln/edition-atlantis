@@ -10,7 +10,6 @@ isbn13: '9783932711466'
 pageCount: 82
 binding: null
 price: 24
-amazonLink: 'https://www.amazon.fr/dp/3932711467'
 cover: /images/publications/alger-mes-iles-aux-mouettes.jpg
 back: /images/publications/alger-mes-iles-aux-mouettes_back.jpg
 description:

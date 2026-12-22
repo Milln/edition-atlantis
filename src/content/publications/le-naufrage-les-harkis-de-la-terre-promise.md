@@ -10,7 +10,6 @@ isbn13: '9783932711893'
 pageCount: 116
 binding: null
 price: 18
-amazonLink: null
 cover: /images/publications/le-naufrage-les-harkis-de-la-terre-promise.jpg
 back: /images/publications/le-naufrage-les-harkis-de-la-terre-promise_back.jpg
 description:

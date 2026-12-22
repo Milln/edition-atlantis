@@ -10,7 +10,6 @@ isbn13: '9783932711435'
 pageCount: 88
 binding: null
 price: 7.6
-amazonLink: 'https://www.amazon.fr/dp/3932711432'
 cover: /images/publications/bab-el-oued.jpg
 back: /images/publications/bab-el-oued_back.jpg
 description:

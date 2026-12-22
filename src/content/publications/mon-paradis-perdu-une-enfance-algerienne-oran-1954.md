@@ -12,7 +12,6 @@ isbn13: '9783932711350'
 pageCount: 97
 binding: null
 price: 17
-amazonLink: 'https://www.amazon.fr/dp/3932711351'
 cover: /images/publications/mon-paradis-perdu-une-enfance-algerienne-oran-1954.jpg
 back: >-
   /images/publications/mon-paradis-perdu-une-enfance-algerienne-oran-1954_back.jpg

@@ -10,7 +10,6 @@ isbn13: '9783932711473'
 pageCount: 368
 binding: null
 price: 25
-amazonLink: 'https://www.amazon.fr/dp/3932711475'
 cover: /images/publications/dictionnaire-amoureux-gourmand-et-nostalgique-de-l.jpg
 back: >-
   /images/publications/dictionnaire-amoureux-gourmand-et-nostalgique-de-l_back.jpg
