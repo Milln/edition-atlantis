@@ -59,7 +59,10 @@ const amazonBaseUrls: Record<string, string> = {
   fr: 'https://www.amazon.fr/dp/',
   en: 'https://www.amazon.com/dp/',
 };
-const cleanIsbn10 = publication.data.isbn10 ? String(publication.data.isbn10).replace(/[-\s]/g, '') : null;
+const cleanIsbn10 = publication.data.isbn10 ? String(publication.data.isbn10).replace(/[-\s]/g, '').toUpperCase() : null;
+const cleanIsbn13 = publication.data.isbn13 ? String(publication.data.isbn13).replace(/[-\s]/g, '').toUpperCase() : null;
+const shortIsbn = cleanIsbn13 || cleanIsbn10;
+const shortLinkPath = shortIsbn ? getPath(`/isbn/${shortIsbn}`) : null;
 const amazonUrl = cleanIsbn10
   ? `${amazonBaseUrls[pageLang as string] ?? amazonBaseUrls.de}${cleanIsbn10}`
   : null;
@@ -522,6 +525,31 @@ const mailtoHref = `mailto:contact@editionatlantis.de?subject=${encodeURICompone
                 </div>
               </div>
             )}
+
+            {shortLinkPath && shortIsbn && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:link-2" class="h-4 w-4" />
+                </div>
+                <div class="min-w-0">
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.short_link')}</dt>
+                  <dd class="flex items-center gap-2 mt-0.5">
+                    <span class="text-sm font-mono font-medium text-gray-900 truncate">/isbn/{shortIsbn}</span>
+                    <button
+                      type="button"
+                      class="copy-btn inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[11px] font-semibold text-primary/70 hover:text-primary hover:bg-primary/5 transition-colors shrink-0"
+                      data-copy-path={shortLinkPath}
+                      data-label-copy={t('common.copy')}
+                      data-label-copied={t('common.copied')}
+                      title={t('common.copy')}
+                    >
+                      <Icon name="lucide:copy" class="h-3 w-3" />
+                      <span class="copy-text sr-only">{t('common.copy')}</span>
+                    </button>
+                  </dd>
+                </div>
+              </div>
+            )}
           </dl>
 
           <!-- Downloads -->
@@ -745,13 +773,15 @@ const mailtoHref = `mailto:contact@editionatlantis.de?subject=${encodeURICompone
     };
     document.addEventListener('keydown', handleKeydown);
 
-    // Copy buttons (ISBN)
+    // Copy buttons (ISBN & Short Link)
     document.querySelectorAll('.copy-btn').forEach((btnEl) => {
       const btn = btnEl as HTMLButtonElement;
       if (btn.dataset.bound) return;
       btn.dataset.bound = 'true';
       btn.addEventListener('click', async () => {
-        const text = btn.dataset.copy || '';
+        const text = btn.dataset.copyPath
+          ? `${window.location.origin}${btn.dataset.copyPath}`
+          : btn.dataset.copy || '';
         if (!text) return;
         try {
           await navigator.clipboard.writeText(text);

@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+import { getPath } from '../../i18n/utils';
+
+export async function getStaticPaths() {
+  const publications = await getCollection('publications');
+  const seen = new Set<string>();
+  const paths: { params: { isbn: string }; props: { slug: string; title: string; defaultLang: string } }[] = [];
+
+  for (const pub of publications) {
+    const pubLangs = Array.isArray(pub.data.language) ? pub.data.language : [pub.data.language];
+    const fallbackLang = pubLangs.includes('de') ? 'de' : pubLangs[0] || 'de';
+
+    for (const raw of [pub.data.isbn13, pub.data.isbn10]) {
+      if (!raw) continue;
+      const clean = String(raw).replace(/[-\s]/g, '').trim().toUpperCase();
+      if (!clean || seen.has(clean)) continue;
+      seen.add(clean);
+      paths.push({
+        params: { isbn: clean },
+        props: {
+          slug: pub.slug,
+          title: pub.data.title,
+          defaultLang: fallbackLang,
+        },
+      });
+    }
+  }
+
+  return paths;
+}
+
+const { slug, title, defaultLang } = Astro.props;
+
+const targets = {
+  de: getPath(`/de/publications/${slug}`),
+  fr: getPath(`/fr/publications/${slug}`),
+  en: getPath(`/en/publications/${slug}`),
+};
+
+const fallbackTarget = targets[defaultLang as keyof typeof targets] || targets.de;
+const canonicalUrl = Astro.site ? new URL(fallbackTarget, Astro.site).toString() : fallbackTarget;
+---
+
+<!doctype html>
+<html lang={defaultLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={canonicalUrl} />
+    <title>{title} | Edition Atlantis</title>
+    <script is:inline define:vars={{ targets, fallbackTarget }}>
+      (function () {
+        var langs =
+          navigator.languages && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || ''];
+
+        for (var i = 0; i < langs.length; i++) {
+          var code = String(langs[i] || '').toLowerCase().split('-')[0];
+          if (code === 'de' || code === 'fr' || code === 'en') {
+            window.location.replace(targets[code]);
+            return;
+          }
+        }
+        window.location.replace(fallbackTarget);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content={`0;url=${fallbackTarget}`} />
+    </noscript>
+  </head>
+  <body style="font-family: system-ui, -apple-system, sans-serif; background: #F8F9FA; color: #002366; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; padding: 1rem; text-align: center;">
+    <p>
+      <a href={fallbackTarget} style="color: #002366; font-weight: 600;">{title}</a>
+    </p>
+  </body>
+</html>
