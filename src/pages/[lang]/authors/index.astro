@@ -233,7 +233,7 @@ const toPlainExcerpt = (md: string) =>
                     {authorPubs.slice(0, 2).map((pub) => (
                       <li>
                         <a
-                          href={getPath(`/${lang}/publications/${pub.slug}`)}
+                          href={getPath(`/${lang}/publications/${pub.id}`)}
                           class="flex items-start gap-1.5 text-xs sm:text-sm text-gray-700 hover:text-accent transition-colors leading-snug"
                         >
                           <span class="text-accent mt-0.5 shrink-0">›</span>

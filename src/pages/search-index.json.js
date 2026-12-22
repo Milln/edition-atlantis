@@ -28,7 +28,7 @@ export async function GET() {
             isbn10: publication.data.isbn10 || '',
             isbn13: publication.data.isbn13 || '',
             author: fullAuthor,
-            slug: publication.slug,
+            slug: publication.id,
             lang: pubLanguages.join(' / '),
             year: publication.data.publicationDate ? publication.data.publicationDate.getFullYear() : 'unknown',
             cover: publication.data.cover,

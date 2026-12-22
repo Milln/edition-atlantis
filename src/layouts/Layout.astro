@@ -1,9 +1,10 @@
 ---
-import { ViewTransitions } from 'astro:transitions';
+import { ClientRouter } from 'astro:transitions';
 import Header from '../components/Header.astro';
 import { getLangFromUrl, useTranslations, getPath } from '../i18n/utils';
-import { getGitHash } from '../utils/git';
+import { getBuildVersion } from '../utils/git';
 import { Icon } from 'astro-icon/components';
+import '../styles/global.css';
 
 // Crisp editorial font weights (Latin & Latin-Ext for DE/FR/EN)
 import '@fontsource/playfair-display/latin-400.css';
@@ -31,7 +32,7 @@ interface Props {
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const { title, description = 'Edition Atlantis - Premium Book Publisher' } = Astro.props;
-const gitHash = getGitHash();
+const buildVersion = getBuildVersion();
 ---
 
 <!doctype html>
@@ -45,7 +46,7 @@ const gitHash = getGitHash();
     <meta name="generator" content={Astro.generator} />
     <title>{title} | Edition Atlantis</title>
     <slot name="head" />
-    <ViewTransitions />
+    <ClientRouter />
   </head>
   <body class="bg-background text-gray-900 font-sans antialiased min-h-screen flex flex-col overflow-x-clip selection:bg-primary/15 selection:text-primary">
     <Header />
@@ -115,7 +116,7 @@ const gitHash = getGitHash();
 
         <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
           <p>&copy; {new Date().getFullYear()} Edition Atlantis. {t('footer.rights')}</p>
-          <span class="text-[9px] opacity-0 hover:opacity-40 transition-opacity cursor-default select-all" aria-hidden="true" title="Git Hash">{gitHash}</span>
+          <span class="font-mono text-[11px] text-gray-400/75 hover:text-gray-500 transition-colors select-all" title="Build version">{buildVersion}</span>
         </div>
       </div>
     </footer>

@@ -1,6 +1,5 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
-import react from '@astrojs/react';
+import tailwindcss from '@tailwindcss/vite';
 import icon from 'astro-icon';
 
 // https://astro.build/config
@@ -8,9 +7,11 @@ export default defineConfig({
   site: 'https://edition-atlantis.github.io',
   base: '/edition-atlantis',
   output: 'static',
+  compressHTML: true,
+  vite: {
+    plugins: [tailwindcss()],
+  },
   integrations: [
-    tailwind(),
-    react(),
     icon(),
   ],
   i18n: {

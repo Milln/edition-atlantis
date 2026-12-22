@@ -18,7 +18,7 @@ export async function getStaticPaths() {
       paths.push({
         params: {
           lang,
-          slug: publication.slug,
+          slug: publication.id,
         },
         props: { publication, allPublications: publications, allAuthors },
       });
@@ -109,7 +109,7 @@ const metaDescription = fullDescription.substring(0, 160) + (fullDescription.len
 
 // Compute up to 3 related publications (same author -> same category -> same language)
 const relatedPublications = allPublications
-  .filter((p) => p.slug !== publication.slug)
+  .filter((p) => p.id !== publication.id)
   .map((p) => {
     let score = 0;
     if (p.data.author.id === publication.data.author.id) score += 10;

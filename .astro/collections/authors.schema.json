@@ -1,84 +1,74 @@
 {
-  "$ref": "#/definitions/authors",
-  "definitions": {
-    "authors": {
-      "type": "object",
-      "properties": {
-        "name": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "bio": {
+      "anyOf": [
+        {
           "type": "string"
         },
-        "bio": {
-          "anyOf": [
-            {
-              "type": "string"
-            },
-            {
+        {
+          "type": "object",
+          "properties": {
+            "de": {
               "type": "object",
               "properties": {
-                "de": {
-                  "type": "object",
-                  "properties": {
-                    "text": {
-                      "type": "string"
-                    },
-                    "original": {
-                      "type": "boolean"
-                    }
-                  },
-                  "required": [
-                    "text"
-                  ],
-                  "additionalProperties": false
+                "text": {
+                  "type": "string"
                 },
-                "en": {
-                  "type": "object",
-                  "properties": {
-                    "text": {
-                      "type": "string"
-                    },
-                    "original": {
-                      "type": "boolean"
-                    }
-                  },
-                  "required": [
-                    "text"
-                  ],
-                  "additionalProperties": false
-                },
-                "fr": {
-                  "type": "object",
-                  "properties": {
-                    "text": {
-                      "type": "string"
-                    },
-                    "original": {
-                      "type": "boolean"
-                    }
-                  },
-                  "required": [
-                    "text"
-                  ],
-                  "additionalProperties": false
+                "original": {
+                  "type": "boolean"
                 }
               },
-              "additionalProperties": false
+              "required": [
+                "text"
+              ]
+            },
+            "en": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "original": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "text"
+              ]
+            },
+            "fr": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "original": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "text"
+              ]
             }
-          ]
-        },
-        "photo": {
-          "type": "string"
-        },
-        "$schema": {
-          "type": "string"
+          }
         }
-      },
-      "required": [
-        "name",
-        "bio",
-        "photo"
-      ],
-      "additionalProperties": false
+      ]
+    },
+    "photo": {
+      "type": "string"
+    },
+    "$schema": {
+      "type": "string"
     }
   },
-  "$schema": "http://json-schema.org/draft-07/schema#"
+  "required": [
+    "name",
+    "bio",
+    "photo"
+  ]
 }

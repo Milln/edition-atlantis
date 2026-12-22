@@ -86,7 +86,7 @@ const langCounts = {
           <div class="relative w-full max-w-md h-[23rem] flex items-center justify-center">
             <!-- Left Book -->
             <a
-              href={getPath(`/${lang}/publications/${heroBooks[1].slug}`)}
+              href={getPath(`/${lang}/publications/${heroBooks[1].id}`)}
               class="group absolute left-2 top-10 w-40 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/40 border border-white/20 -rotate-6 hover:-rotate-3 hover:-translate-y-2 hover:z-30 transition-all duration-300 bg-primary"
               title={heroBooks[1].data.title}
             >
@@ -102,7 +102,7 @@ const langCounts = {
 
             <!-- Right Book -->
             <a
-              href={getPath(`/${lang}/publications/${heroBooks[2].slug}`)}
+              href={getPath(`/${lang}/publications/${heroBooks[2].id}`)}
               class="group absolute right-2 top-10 w-40 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/40 border border-white/20 rotate-6 hover:rotate-3 hover:-translate-y-2 hover:z-30 transition-all duration-300 bg-primary"
               title={heroBooks[2].data.title}
             >
@@ -118,7 +118,7 @@ const langCounts = {
 
             <!-- Featured Center Book -->
             <a
-              href={getPath(`/${lang}/publications/${heroBooks[0].slug}`)}
+              href={getPath(`/${lang}/publications/${heroBooks[0].id}`)}
               class="group relative z-20 w-48 aspect-[2/3] rounded-md overflow-hidden shadow-2xl shadow-black/50 ring-2 ring-white/30 hover:-translate-y-2.5 transition-all duration-300 bg-primary"
               title={heroBooks[0].data.title}
             >
