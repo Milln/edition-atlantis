@@ -1,0 +1,18 @@
+{
+  "name": "Jacques Allaman",
+  "bio": {
+    "de": {
+      "text": "Der Buchhändler und Journalist Jacques Allaman ist ein Freund des jüdischen Volkes. In seinem historischen Roman *Le Naufrage – Les Harkis de la terre promise* erweist der Autor Jacques Soustelle sowie dem Volk der Harkis eine bewegende Hommage und stellt dieses, nach dem Vorbild Israels, als Träger des Zeichens der Auserwählung dar.",
+      "original": false
+    },
+    "en": {
+      "text": "A bookseller and journalist, Jacques Allaman is a friend of the Jewish people. Through his historical novel *Le Naufrage – Les Harkis de la terre promise*, the author pays a vibrant tribute to Jacques Soustelle as well as to the Harki people, whom he portrays, in the image of Israel, as bearing the sign of Election.",
+      "original": false
+    },
+    "fr": {
+      "text": "Libraire et journaliste, Jacques Allaman est un ami du peuple juif. À travers son roman historique *Le Naufrage – Les Harkis de la terre promise*, l'auteur rend un vibrant hommage à Jacques Soustelle ainsi qu’au Peuple Harki qu’il présente, à l’image d'Israël, comme porteur du signe de l’Élection.",
+      "original": true
+    }
+  },
+  "photo": "/images/authors/jacques-allaman.jpg"
+}

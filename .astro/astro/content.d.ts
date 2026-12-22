@@ -288,6 +288,13 @@ declare module 'astro:content' {
   collection: "publications";
   data: InferEntrySchema<"publications">
 } & { render(): Render[".md"] };
+"ces-eternels-pionniers-les-pieds-noirs-dans-le-gers.md": {
+	id: "ces-eternels-pionniers-les-pieds-noirs-dans-le-gers.md";
+  slug: "ces-eternels-pionniers-les-pieds-noirs-dans-le-gers";
+  body: string;
+  collection: "publications";
+  data: InferEntrySchema<"publications">
+} & { render(): Render[".md"] };
 "cetait-lalgerie-heureuse-1915-1965-nouvelle-editio.md": {
 	id: "cetait-lalgerie-heureuse-1915-1965-nouvelle-editio.md";
   slug: "cetait-lalgerie-heureuse-1915-1965-nouvelle-editio";
@@ -375,6 +382,13 @@ declare module 'astro:content' {
 "du-sang-sur-la-dune-algerie-1920-roman-colonial.md": {
 	id: "du-sang-sur-la-dune-algerie-1920-roman-colonial.md";
   slug: "du-sang-sur-la-dune-algerie-1920-roman-colonial";
+  body: string;
+  collection: "publications";
+  data: InferEntrySchema<"publications">
+} & { render(): Render[".md"] };
+"et-que-dansent-les-etoiles-whispering-stars.md": {
+	id: "et-que-dansent-les-etoiles-whispering-stars.md";
+  slug: "et-que-dansent-les-etoiles-whispering-stars";
   body: string;
   collection: "publications";
   data: InferEntrySchema<"publications">
@@ -529,6 +543,13 @@ declare module 'astro:content' {
 "lautre-rivage.md": {
 	id: "lautre-rivage.md";
   slug: "lautre-rivage";
+  body: string;
+  collection: "publications";
+  data: InferEntrySchema<"publications">
+} & { render(): Render[".md"] };
+"le-naufrage-les-harkis-de-la-terre-promise.md": {
+	id: "le-naufrage-les-harkis-de-la-terre-promise.md";
+  slug: "le-naufrage-les-harkis-de-la-terre-promise";
   body: string;
   collection: "publications";
   data: InferEntrySchema<"publications">
@@ -798,6 +819,11 @@ declare module 'astro:content' {
   collection: "authors";
   data: InferEntrySchema<"authors">
 };
+"claudie-fieux-gratian": {
+	id: "claudie-fieux-gratian";
+  collection: "authors";
+  data: InferEntrySchema<"authors">
+};
 "daniel-pouilly": {
 	id: "daniel-pouilly";
   collection: "authors";
@@ -855,6 +881,11 @@ declare module 'astro:content' {
 };
 "herbert-wittmann": {
 	id: "herbert-wittmann";
+  collection: "authors";
+  data: InferEntrySchema<"authors">
+};
+"jacques-allaman": {
+	id: "jacques-allaman";
   collection: "authors";
   data: InferEntrySchema<"authors">
 };
@@ -925,6 +956,11 @@ declare module 'astro:content' {
 };
 "marie-louise-de-pena": {
 	id: "marie-louise-de-pena";
+  collection: "authors";
+  data: InferEntrySchema<"authors">
+};
+"marie-paule-garcia": {
+	id: "marie-paule-garcia";
   collection: "authors";
   data: InferEntrySchema<"authors">
 };
