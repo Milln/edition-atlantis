@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Home from '../../components/Home.astro';
 import { languages } from '../../i18n/ui';
-import { useTranslations } from '../../i18n/utils';
+import { useTranslations, getPath } from '../../i18n/utils';
 
 export function getStaticPaths() {
   return [
@@ -14,8 +14,35 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const t = useTranslations(lang as keyof typeof languages);
+const siteOrigin = Astro.site ? Astro.site.toString().replace(/\/$/, '') : Astro.url.origin;
+const homeUrl = `${siteOrigin}${getPath(`/${lang}/`)}`;
+
+const orgJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Edition Atlantis',
+  url: homeUrl,
+  logo: `${siteOrigin}${getPath('/images/logo.jpg')}`,
+  email: 'contact@editionatlantis.de',
+  address: [
+    {
+      '@type': 'PostalAddress',
+      streetAddress: 'Geltendorfer Straße 17',
+      postalCode: '86316',
+      addressLocality: 'Friedberg',
+      addressCountry: 'DE',
+    },
+    {
+      '@type': 'PostalAddress',
+      streetAddress: '3, rue des Syrah',
+      postalCode: '26790',
+      addressLocality: 'Bouchet',
+      addressCountry: 'FR',
+    },
+  ],
+};
 ---
 
-<Layout title={t('nav.home')}>
+<Layout title={t('nav.home')} description={t('meta.default_description')} jsonLd={orgJsonLd}>
   <Home lang={lang as keyof typeof languages} />
 </Layout>

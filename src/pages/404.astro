@@ -1,0 +1,119 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { useTranslations, getPath } from '../i18n/utils';
+import { Icon } from 'astro-icon/components';
+
+const tDe = useTranslations('de');
+const tEn = useTranslations('en');
+const tFr = useTranslations('fr');
+
+const translations = {
+  de: {
+    title: tDe('notfound.title'),
+    description: tDe('notfound.description'),
+    homeCta: tDe('notfound.home_cta'),
+    catalogCta: tDe('notfound.catalog_cta'),
+    homeHref: getPath('/de/'),
+    catalogHref: getPath('/de/publications'),
+  },
+  en: {
+    title: tEn('notfound.title'),
+    description: tEn('notfound.description'),
+    homeCta: tEn('notfound.home_cta'),
+    catalogCta: tEn('notfound.catalog_cta'),
+    homeHref: getPath('/en/'),
+    catalogHref: getPath('/en/publications'),
+  },
+  fr: {
+    title: tFr('notfound.title'),
+    description: tFr('notfound.description'),
+    homeCta: tFr('notfound.home_cta'),
+    catalogCta: tFr('notfound.catalog_cta'),
+    homeHref: getPath('/fr/'),
+    catalogHref: getPath('/fr/publications'),
+  },
+};
+---
+
+<Layout title={`404 – ${tDe('notfound.title')}`} description={tDe('notfound.description')} noindex={true}>
+  <section
+    id="notfound-section"
+    data-i18n={JSON.stringify(translations)}
+    class="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 flex flex-col items-center text-center"
+  >
+    <div class="w-16 h-16 rounded-full bg-primary/5 text-primary flex items-center justify-center mb-6">
+      <Icon name="lucide:book-x" class="h-8 w-8" />
+    </div>
+
+    <span class="text-xs font-bold uppercase tracking-widest text-accent mb-2">404</span>
+
+    <h1 id="nf-title" class="font-serif text-3xl sm:text-4xl font-bold text-primary mb-3">
+      {tDe('notfound.title')}
+    </h1>
+
+    <p id="nf-desc" class="text-sm sm:text-base text-gray-600 max-w-md mb-8 leading-relaxed">
+      {tDe('notfound.description')}
+    </p>
+
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <a
+        id="nf-home-link"
+        href={getPath('/de/')}
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors shadow-sm"
+      >
+        <Icon name="lucide:home" class="h-4 w-4" />
+        <span id="nf-home-label">{tDe('notfound.home_cta')}</span>
+      </a>
+
+      <a
+        id="nf-catalog-link"
+        href={getPath('/de/publications')}
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-gray-300 bg-white text-gray-800 text-sm font-semibold hover:border-primary hover:text-primary transition-colors"
+      >
+        <Icon name="lucide:book-open" class="h-4 w-4" />
+        <span id="nf-catalog-label">{tDe('notfound.catalog_cta')}</span>
+      </a>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  function localizeNotFound() {
+    const section = document.getElementById('notfound-section');
+    if (!section) return;
+    let dict: Record<string, Record<string, string>>;
+    try {
+      dict = JSON.parse(section.dataset.i18n || '{}');
+    } catch {
+      return;
+    }
+
+    const path = window.location.pathname;
+    let lang = 'de';
+    if (/\/fr(\/|$)/.test(path)) lang = 'fr';
+    else if (/\/en(\/|$)/.test(path)) lang = 'en';
+    else if (!/\/de(\/|$)/.test(path)) {
+      const navLang = (navigator.language || '').toLowerCase().split('-')[0];
+      if (navLang === 'fr' || navLang === 'en') lang = navLang;
+    }
+
+    const copy = dict[lang] || dict.de;
+    if (!copy) return;
+
+    const titleEl = document.getElementById('nf-title');
+    const descEl = document.getElementById('nf-desc');
+    const homeLink = document.getElementById('nf-home-link') as HTMLAnchorElement | null;
+    const homeLabel = document.getElementById('nf-home-label');
+    const catalogLink = document.getElementById('nf-catalog-link') as HTMLAnchorElement | null;
+    const catalogLabel = document.getElementById('nf-catalog-label');
+
+    if (titleEl) titleEl.textContent = copy.title;
+    if (descEl) descEl.textContent = copy.description;
+    if (homeLink) homeLink.href = copy.homeHref;
+    if (homeLabel) homeLabel.textContent = copy.homeCta;
+    if (catalogLink) catalogLink.href = copy.catalogHref;
+    if (catalogLabel) catalogLabel.textContent = copy.catalogCta;
+  }
+
+  document.addEventListener('astro:page-load', localizeNotFound);
+</script>

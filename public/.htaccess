@@ -1,3 +1,6 @@
+# Custom 404 page
+ErrorDocument 404 /404.html
+
 # Prevent stale pages across deployments while keeping hashed assets fast.
 # Note for netcup Plesk: if "Serve static files directly by nginx" is enabled
 # for html/json, add equivalent Cache-Control rules in Plesk's nginx settings

@@ -18,7 +18,7 @@ const t = useTranslations(lang as keyof typeof languages);
 const isFrench = lang === 'fr';
 ---
 
-<Layout title={t('nav.about')}>
+<Layout title={t('nav.about')} description={t('meta.about_description')}>
   <!-- Page Banner -->
   <section class="bg-primary text-white py-10 md:py-12 relative overflow-hidden">
     <div class="absolute inset-0 pointer-events-none" aria-hidden="true">

@@ -28,12 +28,69 @@ import '@fontsource/inter/latin-ext-700.css';
 interface Props {
   title: string;
   description?: string;
+  image?: string;
+  ogType?: 'website' | 'book';
+  canonicalPath?: string;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
-const { title, description = 'Edition Atlantis - Premium Book Publisher' } = Astro.props;
+const {
+  title,
+  description = t('meta.default_description'),
+  image,
+  ogType = 'website',
+  canonicalPath,
+  noindex = false,
+  jsonLd,
+} = Astro.props;
 const buildVersion = getBuildVersion();
+
+const siteOrigin = Astro.site ? Astro.site.toString().replace(/\/$/, '') : Astro.url.origin;
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const toAbsoluteUrl = (path: string) => {
+  if (/^https?:\/\//i.test(path)) return path;
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  return `${siteOrigin}${clean}`;
+};
+
+// Normalize current path without base prefix to compute hreflang & canonical cleanly
+let relativePathname = Astro.url.pathname;
+if (basePath && relativePathname.startsWith(basePath)) {
+  relativePathname = relativePathname.substring(basePath.length) || '/';
+}
+const hasLangPrefix = /^\/(de|en|fr)(\/|$)/.test(relativePathname);
+const pathWithoutLang = hasLangPrefix
+  ? relativePathname.replace(/^\/(de|en|fr)/, '') || '/'
+  : relativePathname;
+
+const resolvedCanonicalPath = canonicalPath ? getPath(canonicalPath) : Astro.url.pathname;
+const canonicalUrl = toAbsoluteUrl(resolvedCanonicalPath);
+
+const showHreflang = !noindex && (hasLangPrefix || relativePathname === '/');
+const hreflangLocales = ['de', 'en', 'fr'] as const;
+const hreflangLinks = showHreflang
+  ? hreflangLocales.map((code) => ({
+      code,
+      href: toAbsoluteUrl(getPath(`/${code}${pathWithoutLang === '/' ? '/' : pathWithoutLang}`)),
+    }))
+  : [];
+const xDefaultHref = showHreflang
+  ? toAbsoluteUrl(getPath(`/de${pathWithoutLang === '/' ? '/' : pathWithoutLang}`))
+  : null;
+
+const ogLocaleMap: Record<string, string> = {
+  de: 'de_DE',
+  en: 'en_US',
+  fr: 'fr_FR',
+};
+const ogLocale = ogLocaleMap[lang] || 'de_DE';
+const ogImageUrl = toAbsoluteUrl(image || getPath('/images/logo.jpg'));
+const fullTitle = `${title} | Edition Atlantis`;
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 
 <!doctype html>
@@ -43,9 +100,33 @@ const buildVersion = getBuildVersion();
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#002366" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={canonicalUrl} />
+    {hreflangLinks.map((alt) => (
+      <link rel="alternate" hreflang={alt.code} href={alt.href} />
+    ))}
+    {xDefaultHref && <link rel="alternate" hreflang="x-default" href={xDefaultHref} />}
     <link rel="icon" type="image/jpeg" href={getPath('/images/favicon.jpg')} />
     <meta name="generator" content={Astro.generator} />
-    <title>{title} | Edition Atlantis</title>
+    <title>{fullTitle}</title>
+
+    <!-- Open Graph & Social Sharing -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="Edition Atlantis" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {jsonLdList.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+
     <slot name="head" />
     <ClientRouter />
   </head>

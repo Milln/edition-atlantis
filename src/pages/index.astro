@@ -9,7 +9,7 @@ const frPath = getPath('/fr/');
 const enPath = getPath('/en/');
 ---
 
-<Layout title={t('nav.home')}>
+<Layout title={t('nav.home')} description={t('meta.default_description')} canonicalPath="/de/">
   <script slot="head" is:inline define:vars={{ frPath, enPath }}>
     (function () {
       if (document.referrer) {
