@@ -175,7 +175,8 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       <slot />
     </main>
 
-    <footer class="bg-white border-t border-gray-200/80 mt-20">
+    <footer class="relative bg-white border-t border-gray-200/80 mt-20">
+      <div class="h-px w-full bg-gradient-to-r from-transparent via-primary/25 to-transparent" aria-hidden="true"></div>
       <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-gray-100">
           <!-- Brand Column -->

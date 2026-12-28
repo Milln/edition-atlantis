@@ -4,7 +4,7 @@
 @theme {
   --color-primary: #002366;
   --color-accent: #E63946;
-  --color-background: #F8F9FA;
+  --color-background: #F9F8F5;
   --font-serif: "Playfair Display", Georgia, serif;
   --font-sans: Inter, system-ui, -apple-system, sans-serif;
 }
@@ -14,6 +14,30 @@
   [role="button"]:not(:disabled) {
     cursor: pointer;
   }
+}
+
+/* Subtle editorial hero background & architectural dot texture */
+.hero-editorial-bg {
+  background: linear-gradient(135deg, #001642 0%, #002366 52%, #0A2E7A 100%);
+}
+.hero-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Subtle tactile spine highlight for physical book covers */
+.book-spine-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.06) 3.5%,
+    rgba(0, 0, 0, 0.08) 6%,
+    transparent 12%
+  );
+  pointer-events: none;
 }
 
 /* Editorial book description typography */
@@ -229,8 +253,9 @@ html.dark .focus\:border-primary:focus {
 }
 
 /* Primary buttons & hero/page banners */
-html.dark section.bg-primary {
-  background-color: #081533;
+html.dark section.bg-primary,
+html.dark .hero-editorial-bg {
+  background: linear-gradient(135deg, #060D21 0%, #0A1838 55%, #0F234D 100%);
   border-bottom: 1px solid #1B2D52;
 }
 
