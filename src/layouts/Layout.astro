@@ -49,6 +49,8 @@ const {
 const buildVersion = getBuildVersion();
 
 const siteOrigin = Astro.site ? Astro.site.toString().replace(/\/$/, '') : Astro.url.origin;
+const isPreviewHost = siteOrigin.includes('github.io');
+const effectiveNoindex = noindex || isPreviewHost;
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const toAbsoluteUrl = (path: string) => {
@@ -131,7 +133,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         }
       })();
     </script>
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    {effectiveNoindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
     {hreflangLinks.map((alt) => (
       <link rel="alternate" hreflang={alt.code} href={alt.href} />

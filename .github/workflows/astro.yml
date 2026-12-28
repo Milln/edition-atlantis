@@ -9,8 +9,14 @@ on:
   push:
     branches: ["main"]
 
-  # Allows you to run this workflow manually from the Actions tab
+  # Allows you to run this workflow manually from the Actions tab (including Production deploy to netcup)
   workflow_dispatch:
+    inputs:
+      deploy_production:
+        description: "Deploy directly to editionatlantis.de (netcup FTPS)"
+        type: boolean
+        required: false
+        default: true
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
@@ -104,8 +110,34 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     needs: build
     runs-on: ubuntu-latest
-    name: Deploy
+    name: Deploy to GitHub Pages (Preview)
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy-netcup:
+    environment:
+      name: production
+      url: https://editionatlantis.de
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy_production == true
+    runs-on: ubuntu-latest
+    name: Deploy to netcup (editionatlantis.de)
+    steps:
+      - name: Download Production artifact
+        uses: actions/download-artifact@v7
+        with:
+          name: website-production-zip
+          path: ./dist-prod
+
+      - name: Sync files to netcup via FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.NETCUP_FTP_SERVER }}
+          username: ${{ secrets.NETCUP_FTP_USERNAME }}
+          password: ${{ secrets.NETCUP_FTP_PASSWORD }}
+          protocol: ftps
+          security: loose
+          local-dir: ./dist-prod/
+          server-dir: /
