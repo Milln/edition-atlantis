@@ -14,7 +14,6 @@ export type WatchlistAddInput = Omit<WatchlistItem, 'quantity'>;
 
 const STORAGE_KEY = 'edition_atlantis_watchlist_v1';
 const BOOKSTORE_STORAGE_KEY = 'edition_atlantis_watchlist_bookstore_v1';
-export const STANDARD_SHIPPING_EUR = 3;
 export const WATCHLIST_EVENT = 'atlantis:watchlist-change';
 export const WATCHLIST_OPEN_EVENT = 'atlantis:watchlist-open';
 

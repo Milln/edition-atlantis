@@ -129,8 +129,7 @@ const displayAuthorName = [
   ...coAuthors.map((ca) => ca?.data?.name).filter(Boolean),
 ].join(', ');
 const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
-const mailtoRecipient = pageLang === 'fr' ? 'editions.atlantis@orange.fr' : 'contact@editionatlantis.de';
-const mailtoHref = `mailto:${mailtoRecipient}?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`;
+const mailtoHref = `mailto:contact@editionatlantis.de?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`;
 ---
 
 <Layout title={publication.data.title} description={metaDescription}>

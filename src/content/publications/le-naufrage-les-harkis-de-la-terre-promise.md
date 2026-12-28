@@ -15,9 +15,9 @@ back: /images/publications/le-naufrage-les-harkis-de-la-terre-promise_back.jpg
 description:
   de:
     text: |-
-      ### Pieds-Noirs und Harkis – zwei Katastrophen
+      ### Pieds-Noirs und Harkis – zwei Schicksalsbrüchen
 
-      Sie ist die Tochter eines Harkis, der am Tag der Unabhängigkeit Algeriens ermordet wurde. Er ist der Sohn von Pieds-Noirs. Zwei Kinder. Zwei Welten. Zwei Katastrophen. Eine einzige, niemals gebrochene Freundschaft.
+      Sie ist die Tochter eines Harkis, der am Tag der Unabhängigkeit Algeriens ermordet wurde. Er ist der Sohn von Pieds-Noirs. Zwei Kinder. Zwei Welten. Zwei Schicksalsbrüchen. Eine einzige, niemals gebrochene Freundschaft.
 
       Im Erwachsenenalter zwei Arten, einander zu lieben, die Erfahrung der Drogen zu durchleben und schließlich jene der Erlösung. Auf den Wegen Mexikos, den Spuren von Antonin Artaud folgend, dem Dichter und Theoretiker des „Theaters der Grausamkeit“, sowie jenen von Jacques Soustelle, dem Ethnologen und späteren Generalgouverneur von Algerien. Unter dem Blick von Quetzalcóatl und Huitzilopochtli, zwei Gottheiten des aztekischen Pantheons aus der Zeit vor den Konquistadoren.
 
@@ -29,9 +29,9 @@ description:
     machineTranslated: true
   en:
     text: |-
-      ### Pieds-Noirs and Harkis – Two Catastrophes
+      ### Pieds-Noirs and Harkis – Two strokes of fate
 
-      She is the daughter of a Harki assassinated on the day of Algerian independence. He is the son of Pieds-Noirs. Two children. Two worlds. Two catastrophes. One single friendship that never faltered.
+      She is the daughter of a Harki assassinated on the day of Algerian independence. He is the son of Pieds-Noirs. Two children. Two worlds. Two strokes of fate. One single friendship that never faltered.
 
       In adulthood, two ways of loving each other. Of going through the experience of drugs, and then that of redemption. Along the roads of Mexico, following in the footsteps of Antonin Artaud, poet and theorist of the "Theatre of Cruelty," and of Jacques Soustelle, ethnologist and future Governor-General of Algeria. Under the gaze of Quetzalcóatl and Huitzilopochtli, two deities of the Aztec pantheon from before the conquistadors.
 
