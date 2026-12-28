@@ -1,6 +1,7 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import Header from '../components/Header.astro';
+import WatchlistDrawer from '../components/WatchlistDrawer.astro';
 import { getLangFromUrl, useTranslations, getPath } from '../i18n/utils';
 import { getBuildVersion } from '../utils/git';
 import { Icon } from 'astro-icon/components';
@@ -120,6 +121,8 @@ const buildVersion = getBuildVersion();
         </div>
       </div>
     </footer>
+
+    <WatchlistDrawer />
 
     <!-- Floating Back-to-Top Button -->
     <button

@@ -86,6 +86,22 @@ const navItems = [
           <Icon name="lucide:search" class="h-5 w-5" />
         </button>
 
+        <!-- Watchlist / Inquiry List Button -->
+        <button
+          id="header-watchlist-btn"
+          type="button"
+          class="relative inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md text-primary hover:bg-primary/5 transition-colors"
+          aria-label={t('watchlist.open')}
+          title={t('watchlist.open')}
+        >
+          <Icon name="lucide:bookmark" class="h-5 w-5 shrink-0" />
+          <span class="hidden xl:inline text-sm font-semibold">{t('watchlist.title')}</span>
+          <span
+            id="header-watchlist-badge"
+            class="hidden absolute -top-0.5 -right-0.5 xl:static xl:ml-0.5 min-w-[1.15rem] h-[1.15rem] px-1 rounded-full bg-accent text-white text-[10px] font-bold leading-none items-center justify-center tabular-nums shadow-xs"
+          >0</span>
+        </button>
+
         <LanguagePicker />
 
         <!-- Mobile Menu Button -->
@@ -140,6 +156,17 @@ const navItems = [
 <div id="mobile-menu-backdrop" class="hidden md:hidden fixed inset-0 bg-primary/25 backdrop-blur-[1px] z-30"></div>
 
 <script>
+  import { getWatchlistCount, openWatchlistDrawer, WATCHLIST_EVENT } from '../utils/watchlist';
+
+  function updateHeaderWatchlistBadge() {
+    const badge = document.getElementById('header-watchlist-badge');
+    if (!badge) return;
+    const count = getWatchlistCount();
+    badge.textContent = count > 99 ? '99+' : String(count);
+    badge.classList.toggle('hidden', count === 0);
+    badge.classList.toggle('inline-flex', count > 0);
+  }
+
   function initHeader() {
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -149,6 +176,7 @@ const navItems = [
 
     const mobileSearchBtn = document.getElementById('mobile-search-btn');
     const mobileSearchPanel = document.getElementById('mobile-search-panel');
+    const watchlistBtn = document.getElementById('header-watchlist-btn');
 
     const closeMenu = () => {
       mobileMenu?.classList.add('hidden');
@@ -194,6 +222,24 @@ const navItems = [
           closeSearch();
         }
       });
+    }
+
+    if (watchlistBtn && !watchlistBtn.dataset.bound) {
+      watchlistBtn.dataset.bound = 'true';
+      watchlistBtn.addEventListener('click', () => {
+        closeMenu();
+        closeSearch();
+        openWatchlistDrawer();
+      });
+    }
+
+    updateHeaderWatchlistBadge();
+
+    const w = window as unknown as { __atlantisHeaderWatchlistBound?: boolean };
+    if (!w.__atlantisHeaderWatchlistBound) {
+      w.__atlantisHeaderWatchlistBound = true;
+      window.addEventListener(WATCHLIST_EVENT, updateHeaderWatchlistBadge);
+      window.addEventListener('storage', updateHeaderWatchlistBadge);
     }
 
     if (backdrop && !backdrop.dataset.bound) {

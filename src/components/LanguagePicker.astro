@@ -46,6 +46,7 @@ currentPath = currentPath.replace(new RegExp(`^/${lang}`), '') || '/';
         return (
           <a
             href={newPath}
+            data-astro-reload
             role="menuitem"
             aria-current={isCurrent ? 'true' : undefined}
             class:list={[

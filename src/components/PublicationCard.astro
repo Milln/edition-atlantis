@@ -1,6 +1,7 @@
 ---
 import { getPath, useTranslations } from '../i18n/utils';
 import type { CollectionEntry } from 'astro:content';
+import { Icon } from 'astro-icon/components';
 
 interface Props {
   publication: CollectionEntry<'publications'>;
@@ -31,12 +32,15 @@ const publicationYear = publication.data.publicationDate
 
 const isFuture = publication.data.publicationDate ? publication.data.publicationDate > new Date() : false;
 const formattedPrice = publication.data.price ? `${Number(publication.data.price).toFixed(2).replace('.', ',')} €` : null;
+const detailHref = getPath(`/${lang}/publications/${publication.id}`);
+const coverSrc = getPath(publication.data.cover);
+const displayAuthor = coAuthorNames ? `${authorName}, ${coAuthorNames}` : authorName;
+const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
 ---
 
-<a
-  href={getPath(`/${lang}/publications/${publication.id}`)}
+<article
   class:list={[
-    'publication-item group flex flex-col h-full bg-white border border-gray-200/80 rounded-md shadow-sm hover:shadow-xl hover:shadow-primary/10 hover:border-primary/25 transition-all duration-300 hover:-translate-y-1 overflow-hidden',
+    'publication-item group relative flex flex-col h-full bg-white border border-gray-200/80 rounded-md shadow-sm hover:shadow-xl hover:shadow-primary/10 hover:border-primary/25 transition-all duration-300 hover:-translate-y-1 overflow-hidden',
     showFilters ? 'filtered-item' : '',
   ]}
   data-lang={showFilters ? languageData : undefined}
@@ -49,60 +53,151 @@ const formattedPrice = publication.data.price ? `${Number(publication.data.price
   data-isbn10={showFilters ? (publication.data.isbn10 || '') : undefined}
   data-isbn13={showFilters ? (publication.data.isbn13 || '') : undefined}
 >
-  <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative border-b border-gray-100">
-    <img
-      src={getPath(publication.data.cover)}
-      alt={publication.data.title}
-      class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
-      loading={eager ? 'eager' : 'lazy'}
-      decoding="async"
-      onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
-    />
-    <div class="absolute inset-0 bg-gradient-to-t from-primary/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+  <button
+    type="button"
+    class="watchlist-card-btn absolute top-2.5 right-2.5 z-20 p-2 rounded-full bg-white/92 hover:bg-white text-gray-600 hover:text-primary shadow-md border border-gray-200/80 backdrop-blur-xs transition-all duration-200 active:scale-95"
+    data-id={publication.id}
+    data-title={publication.data.title}
+    data-author={displayAuthor}
+    data-isbn={displayIsbn}
+    data-price={publication.data.price != null ? String(publication.data.price) : ''}
+    data-cover={coverSrc}
+    data-url={detailHref}
+    data-release-date={publication.data.publicationDate ? publication.data.publicationDate.toISOString() : ''}
+    data-label-add={t('watchlist.card_add_label')}
+    data-label-remove={t('watchlist.card_remove_label')}
+    aria-label={t('watchlist.card_add_label')}
+    aria-pressed="false"
+    title={t('watchlist.card_add_label')}
+  >
+    <Icon name="lucide:bookmark" class="wl-icon-empty h-4 w-4" />
+    <Icon name="lucide:bookmark-check" class="wl-icon-saved h-4 w-4 hidden" />
+  </button>
 
-    {isFuture && (
-      <div
-        class="absolute top-3 left-3 bg-accent text-white text-[11px] uppercase font-bold tracking-wider px-2.5 py-1 rounded shadow-md z-10 coming-soon-badge opacity-0 transition-opacity duration-300"
-        data-date={publication.data.publicationDate?.toISOString()}
-      >
-        {t('publication.coming_soon')}
-      </div>
-    )}
-  </div>
+  <a href={detailHref} class="flex flex-col flex-grow h-full">
+    <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative border-b border-gray-100">
+      <img
+        src={coverSrc}
+        alt={publication.data.title}
+        class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-primary/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
 
-  <div class="p-4 sm:p-5 flex flex-col flex-grow">
-    {publication.data.category && (
-      <span class="text-[11px] font-semibold text-primary/70 uppercase tracking-wider line-clamp-1 mb-1">
-        {publication.data.category}
-      </span>
-    )}
-
-    <h3
-      class="font-serif text-base sm:text-lg font-bold text-gray-900 group-hover:text-primary line-clamp-2 leading-snug mb-1.5 transition-colors"
-      title={publication.data.title}
-    >
-      {publication.data.title}
-    </h3>
-
-    <p class="text-xs sm:text-sm text-accent font-medium line-clamp-1 mb-4">
-      {authorName}{coAuthorNames && <span>, {coAuthorNames}</span>}
-    </p>
-
-    <div class="mt-auto pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2 text-xs text-gray-500">
-        {publication.data.publicationDate && (
-          <span class="font-medium">{publication.data.publicationDate.getFullYear()}</span>
-        )}
-        <span class="text-[10px] font-bold uppercase tracking-wider text-primary/80 bg-primary/5 border border-primary/15 px-1.5 py-0.5 rounded">
-          {languageLabel}
-        </span>
-      </div>
-
-      {formattedPrice && (
-        <span class="text-sm font-bold text-primary whitespace-nowrap">
-          {formattedPrice}
-        </span>
+      {isFuture && (
+        <div
+          class="absolute top-3 left-3 bg-accent text-white text-[11px] uppercase font-bold tracking-wider px-2.5 py-1 rounded shadow-md z-10 coming-soon-badge opacity-0 transition-opacity duration-300"
+          data-date={publication.data.publicationDate?.toISOString()}
+        >
+          {t('publication.coming_soon')}
+        </div>
       )}
     </div>
-  </div>
-</a>
+
+    <div class="p-4 sm:p-5 flex flex-col flex-grow">
+      {publication.data.category && (
+        <span class="text-[11px] font-semibold text-primary/70 uppercase tracking-wider line-clamp-1 mb-1">
+          {publication.data.category}
+        </span>
+      )}
+
+      <h3
+        class="font-serif text-base sm:text-lg font-bold text-gray-900 group-hover:text-primary line-clamp-2 leading-snug mb-1.5 transition-colors"
+        title={publication.data.title}
+      >
+        {publication.data.title}
+      </h3>
+
+      <p class="text-xs sm:text-sm text-accent font-medium line-clamp-1 mb-4">
+        {authorName}{coAuthorNames && <span>, {coAuthorNames}</span>}
+      </p>
+
+      <div class="mt-auto pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 text-xs text-gray-500">
+          {publication.data.publicationDate && (
+            <span class="font-medium">{publication.data.publicationDate.getFullYear()}</span>
+          )}
+          <span class="text-[10px] font-bold uppercase tracking-wider text-primary/80 bg-primary/5 border border-primary/15 px-1.5 py-0.5 rounded">
+            {languageLabel}
+          </span>
+        </div>
+
+        {formattedPrice && (
+          <span class="text-sm font-bold text-primary whitespace-nowrap">
+            {formattedPrice}
+          </span>
+        )}
+      </div>
+    </div>
+  </a>
+</article>
+
+<script>
+  import { getWatchlist, toggleWatchlistItem, WATCHLIST_EVENT } from '../utils/watchlist';
+
+  function syncCardWatchlistButtons() {
+    const savedIds = new Set(getWatchlist().map((item) => item.id));
+    document.querySelectorAll('.watchlist-card-btn').forEach((el) => {
+      const btn = el as HTMLButtonElement;
+      const id = btn.dataset.id || '';
+      const isSaved = savedIds.has(id);
+      const label = isSaved ? btn.dataset.labelRemove || '' : btn.dataset.labelAdd || '';
+      btn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+      if (label) {
+        btn.setAttribute('aria-label', label);
+        btn.setAttribute('title', label);
+      }
+      btn.classList.toggle('bg-primary', isSaved);
+      btn.classList.toggle('text-white', isSaved);
+      btn.classList.toggle('border-primary', isSaved);
+      btn.classList.toggle('hover:bg-primary/90', isSaved);
+      btn.classList.toggle('hover:text-white', isSaved);
+
+      btn.classList.toggle('bg-white/92', !isSaved);
+      btn.classList.toggle('text-gray-600', !isSaved);
+      btn.classList.toggle('border-gray-200/80', !isSaved);
+      btn.classList.toggle('hover:bg-white', !isSaved);
+      btn.classList.toggle('hover:text-primary', !isSaved);
+
+      btn.querySelector('.wl-icon-empty')?.classList.toggle('hidden', isSaved);
+      btn.querySelector('.wl-icon-saved')?.classList.toggle('hidden', !isSaved);
+    });
+  }
+
+  function initCardWatchlistButtons() {
+    document.querySelectorAll('.watchlist-card-btn').forEach((el) => {
+      const btn = el as HTMLButtonElement;
+      if (btn.dataset.bound === 'true') return;
+      btn.dataset.bound = 'true';
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const priceRaw = btn.dataset.price || '';
+        const parsedPrice = priceRaw !== '' ? Number(priceRaw) : null;
+        toggleWatchlistItem({
+          id: btn.dataset.id || '',
+          title: btn.dataset.title || '',
+          author: btn.dataset.author || '',
+          isbn: btn.dataset.isbn || '',
+          price: parsedPrice !== null && Number.isFinite(parsedPrice) ? parsedPrice : null,
+          cover: btn.dataset.cover || '',
+          url: btn.dataset.url || '',
+          releaseDate: btn.dataset.releaseDate || undefined,
+        });
+      });
+    });
+
+    syncCardWatchlistButtons();
+
+    const w = window as unknown as { __atlantisCardWatchlistBound?: boolean };
+    if (!w.__atlantisCardWatchlistBound) {
+      w.__atlantisCardWatchlistBound = true;
+      window.addEventListener(WATCHLIST_EVENT, syncCardWatchlistButtons);
+      window.addEventListener('storage', syncCardWatchlistButtons);
+    }
+  }
+
+  document.addEventListener('astro:page-load', initCardWatchlistButtons);
+</script>

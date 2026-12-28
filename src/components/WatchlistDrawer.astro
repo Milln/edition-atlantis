@@ -1,0 +1,1050 @@
+---
+import { getLangFromUrl, useTranslations, getPath } from '../i18n/utils';
+import { Icon } from 'astro-icon/components';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const recipientEmail = lang === 'fr' ? 'editions.atlantis@orange.fr' : 'contact@editionatlantis.de';
+const placeholderCover = getPath('/images/placeholder-publication.png');
+const catalogUrl = getPath(`/${lang}/publications`);
+const paymentInfoUrl = getPath(`/${lang}/about#payment`);
+
+const i18nData = {
+  lang,
+  recipientEmail,
+  placeholderCover,
+  remove: t('watchlist.remove'),
+  clear: t('watchlist.clear'),
+  clearConfirm: t('watchlist.clear_confirm'),
+  preorderBadge: t('watchlist.preorder_badge'),
+  preorderEmailTag: t('watchlist.preorder_email_tag'),
+  previewToggleShow: t('watchlist.preview_toggle_show'),
+  previewToggleHide: t('watchlist.preview_toggle_hide'),
+  priceOnRequest: t('watchlist.price_on_request'),
+  itemsSingular: t('watchlist.items_singular'),
+  itemsPlural: t('watchlist.items_plural'),
+  qtyDecrease: t('watchlist.qty_decrease'),
+  qtyIncrease: t('watchlist.qty_increase'),
+  addedToast: t('watchlist.added_toast'),
+  copy: t('common.copy'),
+  copied: t('common.copied'),
+  copyInquiry: t('watchlist.copy_inquiry'),
+  copiedInquiry: t('watchlist.copied_inquiry'),
+  sentFeedbackEmail: t('watchlist.sent_feedback_email'),
+  sentFeedbackCopy: t('watchlist.sent_feedback_copy'),
+  paymentNone: t('watchlist.payment_none'),
+  emailSubject: t('watchlist.email_subject'),
+  emailGreeting: t('watchlist.email_greeting'),
+  emailIntro: t('watchlist.email_intro'),
+  emailQty: t('watchlist.email_qty'),
+  emailUnitPrice: t('watchlist.email_unit_price'),
+  emailEstimatedSubtotal: t('watchlist.email_estimated_subtotal'),
+  emailShipping: t('watchlist.email_shipping'),
+  emailShippingBookstore: t('watchlist.email_shipping_bookstore'),
+  emailGrandTotal: t('watchlist.email_grand_total'),
+  emailBookstoreLabel: t('watchlist.email_bookstore_label'),
+  emailBookstoreValue: t('watchlist.email_bookstore_value'),
+  emailBookstoreNameLabel: t('watchlist.email_bookstore_name_label'),
+  shippingLabel: t('watchlist.shipping_label'),
+  shippingFree: t('watchlist.shipping_free'),
+  emailDetailsHeading: t('watchlist.email_details_heading'),
+  emailNameLabel: t('watchlist.email_name_label'),
+  emailAddressLabel: t('watchlist.email_address_label'),
+  emailPaymentLabel: t('watchlist.email_payment_label'),
+  emailMessageLabel: t('watchlist.email_message_label'),
+  emailNonBindingFooter: t('watchlist.email_non_binding_footer'),
+  emailClosing: t('watchlist.email_closing'),
+};
+---
+
+<!-- Watchlist Backdrop -->
+<div
+  id="watchlist-backdrop"
+  class="fixed inset-0 z-50 bg-primary/35 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-250"
+  aria-hidden="true"
+></div>
+
+<!-- Watchlist Slide-Over Drawer -->
+<aside
+  id="watchlist-drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="watchlist-drawer-title"
+  data-i18n={JSON.stringify(i18nData)}
+  class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-white shadow-2xl border-l border-gray-200/80 flex flex-col translate-x-full transition-transform duration-300 ease-out"
+>
+  <!-- Drawer Header -->
+  <div class="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-gray-200/80 bg-white shrink-0">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <span class="p-1.5 rounded-md bg-primary/5 text-primary shrink-0">
+        <Icon name="lucide:bookmark" class="h-4 w-4" />
+      </span>
+      <div class="flex items-baseline gap-2 min-w-0">
+        <h2 id="watchlist-drawer-title" class="font-serif text-lg font-bold text-primary leading-tight">
+          {t('watchlist.title')}
+        </h2>
+        <p id="watchlist-header-count" class="text-xs text-gray-500 font-medium"></p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1 shrink-0">
+      <button
+        id="watchlist-clear-btn"
+        type="button"
+        class="hidden px-2 py-1 rounded text-xs font-semibold text-gray-500 hover:text-accent hover:bg-gray-100 transition-colors"
+      >
+        {t('watchlist.clear')}
+      </button>
+      <button
+        id="watchlist-close-btn"
+        type="button"
+        aria-label={t('common.close')}
+        class="p-1.5 rounded-md text-gray-400 hover:text-gray-800 hover:bg-gray-100 transition-colors"
+      >
+        <Icon name="lucide:x" class="h-5 w-5" />
+      </button>
+    </div>
+  </div>
+
+  <!-- VIEW 1: Empty State -->
+  <div id="watchlist-empty-view" class="hidden flex-1 flex flex-col items-center justify-center text-center px-7 py-12">
+    <div class="w-16 h-16 rounded-full bg-primary/5 text-primary/70 flex items-center justify-center mb-5">
+      <Icon name="lucide:bookmark" class="h-7 w-7" />
+    </div>
+    <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">{t('watchlist.empty_title')}</h3>
+    <p class="text-sm text-gray-500 leading-relaxed max-w-xs mb-6">{t('watchlist.empty_desc')}</p>
+    <a
+      href={catalogUrl}
+      id="watchlist-browse-link"
+      class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors shadow-sm"
+    >
+      <Icon name="lucide:book-open" class="h-4 w-4" />
+      <span>{t('watchlist.browse_catalog')}</span>
+    </a>
+  </div>
+
+  <!-- VIEW 2: List Overview -->
+  <div id="watchlist-list-view" class="hidden flex-1 flex flex-col min-h-0">
+    <!-- Slim Non-Binding Notice Strip -->
+    <div class="px-5 py-2 bg-amber-50/90 border-b border-amber-200/70 text-amber-950 text-xs flex items-center gap-2 shrink-0">
+      <Icon name="lucide:info" class="h-3.5 w-3.5 text-amber-700 shrink-0" />
+      <span class="font-medium leading-snug">{t('watchlist.non_binding_short')}</span>
+    </div>
+
+    <!-- Scrollable Items -->
+    <ul id="watchlist-items-container" class="flex-1 overflow-y-auto custom-scrollbar px-5 py-2 divide-y divide-gray-100"></ul>
+
+    <!-- Compact List Footer -->
+    <div class="border-t border-gray-200/80 bg-gray-50/90 px-5 py-3.5 space-y-2.5 shrink-0">
+      <div class="space-y-1 text-xs">
+        <div class="flex items-baseline justify-between gap-2 text-gray-600">
+          <span>{t('watchlist.subtotal_books')}</span>
+          <span id="watchlist-books-subtotal" class="font-semibold text-gray-800 tabular-nums"></span>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 text-gray-600">
+          <label class="inline-flex items-center gap-1.5 cursor-pointer select-none hover:text-primary transition-colors">
+            <input
+              id="watchlist-bookstore-checkbox"
+              type="checkbox"
+              class="h-3.5 w-3.5 rounded border-gray-300 text-primary focus:ring-primary/30 cursor-pointer shrink-0"
+            />
+            <span class="font-medium text-gray-700">{t('watchlist.bookstore_checkbox')}</span>
+          </label>
+          <span id="watchlist-shipping-amount" class="font-semibold tabular-nums shrink-0"></span>
+        </div>
+
+        <div class="pt-1.5 mt-1 border-t border-gray-200/80 flex items-baseline justify-between gap-2">
+          <span class="text-sm font-semibold text-gray-800">{t('watchlist.estimated_total')}</span>
+          <span id="watchlist-subtotal" class="text-lg font-bold text-primary tabular-nums"></span>
+        </div>
+
+        <p class="text-[11px] text-gray-500 leading-snug">{t('watchlist.shipping_note')}</p>
+        <p id="watchlist-partial-price-note" class="hidden text-[11px] text-amber-800 bg-amber-50 border border-amber-200/70 rounded px-2 py-1 leading-snug">
+          {t('watchlist.partial_price_note')}
+        </p>
+      </div>
+
+      <button
+        id="watchlist-prepare-btn"
+        type="button"
+        class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-all shadow-sm hover:shadow-md active:scale-[0.99]"
+      >
+        <Icon name="lucide:mail" class="h-4 w-4" />
+        <span>{t('watchlist.prepare_inquiry')}</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- VIEW 3: Inquiry Form & Send -->
+  <div id="watchlist-inquiry-view" class="hidden flex-1 flex flex-col min-h-0">
+    <!-- Subheader with Back -->
+    <div class="px-5 py-3 border-b border-gray-100 bg-gray-50/60 flex items-center justify-between gap-2 shrink-0">
+      <button
+        id="watchlist-back-btn"
+        type="button"
+        class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:text-accent transition-colors"
+      >
+        <Icon name="lucide:arrow-left" class="h-3.5 w-3.5" />
+        <span>{t('watchlist.back_to_list')}</span>
+      </button>
+      <span id="watchlist-inquiry-summary-badge" class="text-xs font-semibold text-gray-500"></span>
+    </div>
+
+    <!-- Scrollable Form -->
+    <div class="flex-1 overflow-y-auto custom-scrollbar px-5 py-4 space-y-4">
+      <div>
+        <h3 class="font-serif text-lg font-bold text-primary mb-1">{t('watchlist.inquiry_heading')}</h3>
+        <p class="text-xs text-gray-600 leading-relaxed">{t('watchlist.inquiry_intro')}</p>
+      </div>
+
+      <!-- Recipient Display -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-md bg-gray-50 border border-gray-200/80 text-xs">
+        <div class="min-w-0">
+          <span class="text-gray-500 block text-[11px]">{t('watchlist.recipient_label')}</span>
+          <span class="font-mono font-semibold text-primary break-all select-all">{recipientEmail}</span>
+        </div>
+        <button
+          id="watchlist-copy-recipient-btn"
+          type="button"
+          class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white border border-gray-200 text-[11px] font-semibold text-gray-700 hover:text-primary hover:border-primary/40 transition-colors shrink-0"
+        >
+          <Icon name="lucide:copy" class="h-3 w-3" />
+          <span id="watchlist-copy-recipient-label">{t('common.copy')}</span>
+        </button>
+      </div>
+
+      <!-- Optional Fields -->
+      <form id="watchlist-inquiry-form" class="space-y-3.5" onsubmit="return false;">
+        <div class="space-y-2.5">
+          <label class="flex items-center gap-2.5 p-2.5 rounded-md bg-gray-50 border border-gray-200/90 hover:border-primary/40 cursor-pointer transition-colors select-none">
+            <input
+              id="watchlist-inquiry-bookstore-checkbox"
+              type="checkbox"
+              class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary/30 cursor-pointer shrink-0"
+            />
+            <span class="text-xs font-semibold text-gray-800 leading-snug">
+              {t('watchlist.bookstore_checkbox')}
+            </span>
+          </label>
+
+          <div id="watchlist-bookstore-name-wrap" class="hidden">
+            <label for="watchlist-bookstore-name" class="block text-xs font-semibold text-gray-700 mb-1">
+              {t('watchlist.field_bookstore_name')}
+            </label>
+            <input
+              id="watchlist-bookstore-name"
+              type="text"
+              autocomplete="organization"
+              placeholder={t('watchlist.field_bookstore_name_placeholder')}
+              class="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15 transition-colors"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="watchlist-name" class="block text-xs font-semibold text-gray-700 mb-1">
+            {t('watchlist.field_name')}
+          </label>
+          <input
+            id="watchlist-name"
+            type="text"
+            autocomplete="name"
+            placeholder={t('watchlist.field_name_placeholder')}
+            class="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15 transition-colors"
+          />
+        </div>
+
+        <div>
+          <label for="watchlist-address" class="block text-xs font-semibold text-gray-700 mb-1">
+            {t('watchlist.field_address')}
+          </label>
+          <textarea
+            id="watchlist-address"
+            rows="2"
+            placeholder={t('watchlist.field_address_placeholder')}
+            class="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15 transition-colors resize-none"
+          ></textarea>
+        </div>
+
+        <div>
+          <label for="watchlist-payment" class="block text-xs font-semibold text-gray-700 mb-1">
+            {t('watchlist.field_payment')}
+          </label>
+          <select
+            id="watchlist-payment"
+            class="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15 transition-colors"
+          >
+            <option value="">{t('watchlist.payment_none')}</option>
+            <option value={t('watchlist.payment_bank')}>{t('watchlist.payment_bank')}</option>
+            <option value={t('watchlist.payment_paypal')}>{t('watchlist.payment_paypal')}</option>
+            {lang === 'fr' && (
+              <option value={t('watchlist.payment_cheque')}>{t('watchlist.payment_cheque')}</option>
+            )}
+          </select>
+          <a
+            href={paymentInfoUrl}
+            class="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-primary/80 hover:text-accent transition-colors"
+          >
+            <Icon name="lucide:credit-card" class="h-3 w-3 shrink-0" />
+            <span>{t('watchlist.payment_info_link')}</span>
+            <Icon name="lucide:arrow-right" class="h-3 w-3 shrink-0" />
+          </a>
+        </div>
+
+        <div>
+          <label for="watchlist-message" class="block text-xs font-semibold text-gray-700 mb-1">
+            {t('watchlist.field_message')}
+          </label>
+          <textarea
+            id="watchlist-message"
+            rows="3"
+            placeholder={t('watchlist.field_message_placeholder')}
+            class="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15 transition-colors resize-y"
+          ></textarea>
+        </div>
+      </form>
+
+      <!-- Collapsible Live Email Preview -->
+      <div class="rounded-md border border-gray-200/90 bg-gray-50/70 overflow-hidden">
+        <button
+          id="watchlist-preview-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="watchlist-preview-panel"
+          class="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 text-xs font-semibold text-primary hover:bg-gray-100/70 transition-colors"
+        >
+          <span class="inline-flex items-center gap-1.5">
+            <Icon name="lucide:eye" class="h-3.5 w-3.5 shrink-0" />
+            <span id="watchlist-preview-toggle-label">{t('watchlist.preview_toggle_show')}</span>
+          </span>
+          <Icon name="lucide:chevron-down" id="watchlist-preview-chevron" class="h-3.5 w-3.5 transition-transform duration-200" />
+        </button>
+        <div id="watchlist-preview-panel" class="hidden border-t border-gray-200/80 bg-white px-3.5 py-3 space-y-2">
+          <p class="text-[11px] text-gray-500">
+            <strong class="text-gray-700">{t('watchlist.preview_subject_label')}</strong>{' '}
+            <span>{t('watchlist.email_subject')}</span>
+          </p>
+          <pre
+            id="watchlist-preview-body"
+            class="text-[11px] leading-relaxed text-gray-700 whitespace-pre-wrap break-words font-mono bg-gray-50 border border-gray-200/70 rounded p-2.5 max-h-52 overflow-y-auto custom-scrollbar select-all"
+          ></pre>
+        </div>
+      </div>
+
+      <!-- Long mailto warning -->
+      <div
+        id="watchlist-mailto-warning"
+        class="hidden items-start gap-2 p-3 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-snug"
+      >
+        <Icon name="lucide:alert-circle" class="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+        <span>{t('watchlist.mailto_too_long')}</span>
+      </div>
+
+      <!-- Sent / Copied Feedback Box -->
+      <div
+        id="watchlist-sent-feedback"
+        class="hidden p-4 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-950 text-xs space-y-3"
+      >
+        <div class="flex items-start gap-2.5">
+          <Icon name="lucide:check-circle-2" class="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
+          <div>
+            <p class="font-bold text-emerald-950 mb-0.5">{t('watchlist.sent_feedback_title')}</p>
+            <p id="watchlist-sent-feedback-text" class="text-emerald-900 leading-relaxed"></p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button
+            id="watchlist-feedback-keep"
+            type="button"
+            class="px-3 py-1.5 rounded-md bg-white border border-emerald-300 text-emerald-900 font-semibold hover:bg-emerald-100/60 transition-colors"
+          >
+            {t('watchlist.keep_list')}
+          </button>
+          <button
+            id="watchlist-feedback-clear"
+            type="button"
+            class="px-3 py-1.5 rounded-md bg-emerald-700 text-white font-semibold hover:bg-emerald-800 transition-colors"
+          >
+            {t('watchlist.clear_after_send')}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Inquiry Footer with Legal Confirmation Notice -->
+    <div class="border-t border-gray-200/80 bg-gray-50/90 px-5 py-4 space-y-3 shrink-0">
+      <div class="flex items-start gap-2 text-[11px] text-gray-600 leading-snug bg-white border border-gray-200/80 rounded-md p-2.5">
+        <Icon name="lucide:shield-check" class="h-4 w-4 text-primary shrink-0 mt-0.5" />
+        <span>{t('watchlist.confirm_notice')}</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-2">
+        <button
+          id="watchlist-send-email-btn"
+          type="button"
+          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-all shadow-sm hover:shadow-md active:scale-[0.99]"
+        >
+          <Icon name="lucide:send" class="h-4 w-4" />
+          <span>{t('watchlist.send_email')}</span>
+        </button>
+
+        <button
+          id="watchlist-copy-inquiry-btn"
+          type="button"
+          class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-white border border-gray-300 text-gray-800 text-xs sm:text-sm font-semibold hover:border-primary hover:text-primary transition-colors"
+        >
+          <Icon name="lucide:copy" class="h-4 w-4" />
+          <span id="watchlist-copy-inquiry-label">{t('watchlist.copy_inquiry')}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- Toast Notification -->
+<div
+  id="watchlist-toast"
+  role="status"
+  aria-live="polite"
+  class="fixed bottom-6 left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 z-40 max-w-[calc(100vw-2rem)] sm:max-w-sm bg-primary text-white px-4 py-3 rounded-lg shadow-xl shadow-primary/25 border border-white/10 flex items-center gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-250"
+>
+  <Icon name="lucide:bookmark-check" class="h-4 w-4 text-accent shrink-0" />
+  <span id="watchlist-toast-text" class="text-xs sm:text-sm font-medium leading-snug line-clamp-2"></span>
+  <button
+    id="watchlist-toast-open"
+    type="button"
+    class="ml-auto shrink-0 px-2.5 py-1 rounded bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition-colors whitespace-nowrap"
+  >
+    {t('watchlist.view_list')}
+  </button>
+</div>
+
+<script>
+  import {
+    getWatchlist,
+    updateWatchlistQuantity,
+    removeFromWatchlist,
+    clearWatchlist,
+    getWatchlistCount,
+    getWatchlistTotals,
+    getIsBookstore,
+    setIsBookstore,
+    STANDARD_SHIPPING_EUR,
+    formatEuro,
+    WATCHLIST_EVENT,
+    WATCHLIST_OPEN_EVENT,
+    type WatchlistItem,
+  } from '../utils/watchlist';
+
+  interface DrawerI18n {
+    lang: string;
+    recipientEmail: string;
+    placeholderCover: string;
+    remove: string;
+    clear: string;
+    clearConfirm: string;
+    preorderBadge: string;
+    preorderEmailTag: string;
+    previewToggleShow: string;
+    previewToggleHide: string;
+    priceOnRequest: string;
+    itemsSingular: string;
+    itemsPlural: string;
+    qtyDecrease: string;
+    qtyIncrease: string;
+    addedToast: string;
+    copy: string;
+    copied: string;
+    copyInquiry: string;
+    copiedInquiry: string;
+    sentFeedbackEmail: string;
+    sentFeedbackCopy: string;
+    paymentNone: string;
+    emailSubject: string;
+    emailGreeting: string;
+    emailIntro: string;
+    emailQty: string;
+    emailUnitPrice: string;
+    emailEstimatedSubtotal: string;
+    emailShipping: string;
+    emailShippingBookstore: string;
+    emailGrandTotal: string;
+    emailBookstoreLabel: string;
+    emailBookstoreValue: string;
+    emailBookstoreNameLabel: string;
+    shippingLabel: string;
+    shippingFree: string;
+    emailDetailsHeading: string;
+    emailNameLabel: string;
+    emailAddressLabel: string;
+    emailPaymentLabel: string;
+    emailMessageLabel: string;
+    emailNonBindingFooter: string;
+    emailClosing: string;
+  }
+
+  function escapeHtml(value: string): string {
+    return value
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function initWatchlistDrawer() {
+    const drawer = document.getElementById('watchlist-drawer') as HTMLElement | null;
+    const backdrop = document.getElementById('watchlist-backdrop') as HTMLElement | null;
+    if (!drawer || !backdrop || drawer.dataset.bound === 'true') return;
+    drawer.dataset.bound = 'true';
+
+    let i18n: DrawerI18n;
+    try {
+      i18n = JSON.parse(drawer.dataset.i18n || '{}');
+    } catch {
+      return;
+    }
+
+    const closeBtn = document.getElementById('watchlist-close-btn');
+    const headerCount = document.getElementById('watchlist-header-count');
+    const emptyView = document.getElementById('watchlist-empty-view');
+    const listView = document.getElementById('watchlist-list-view');
+    const inquiryView = document.getElementById('watchlist-inquiry-view');
+    const itemsContainer = document.getElementById('watchlist-items-container');
+    const booksSubtotalEl = document.getElementById('watchlist-books-subtotal');
+    const shippingAmountEl = document.getElementById('watchlist-shipping-amount');
+    const subtotalEl = document.getElementById('watchlist-subtotal');
+    const partialPriceNote = document.getElementById('watchlist-partial-price-note');
+    const bookstoreCheckbox = document.getElementById('watchlist-bookstore-checkbox') as HTMLInputElement | null;
+    const inquiryBookstoreCheckbox = document.getElementById('watchlist-inquiry-bookstore-checkbox') as HTMLInputElement | null;
+    const bookstoreNameWrap = document.getElementById('watchlist-bookstore-name-wrap');
+    const bookstoreNameInput = document.getElementById('watchlist-bookstore-name') as HTMLInputElement | null;
+    const prepareBtn = document.getElementById('watchlist-prepare-btn');
+    const clearBtn = document.getElementById('watchlist-clear-btn') as HTMLButtonElement | null;
+    const backBtn = document.getElementById('watchlist-back-btn');
+    const inquirySummaryBadge = document.getElementById('watchlist-inquiry-summary-badge');
+
+    const nameInput = document.getElementById('watchlist-name') as HTMLInputElement | null;
+    const addressInput = document.getElementById('watchlist-address') as HTMLTextAreaElement | null;
+    const paymentSelect = document.getElementById('watchlist-payment') as HTMLSelectElement | null;
+    const messageInput = document.getElementById('watchlist-message') as HTMLTextAreaElement | null;
+
+    const previewToggleBtn = document.getElementById('watchlist-preview-toggle');
+    const previewToggleLabel = document.getElementById('watchlist-preview-toggle-label');
+    const previewChevron = document.getElementById('watchlist-preview-chevron');
+    const previewPanel = document.getElementById('watchlist-preview-panel');
+    const previewBody = document.getElementById('watchlist-preview-body');
+
+    const sendEmailBtn = document.getElementById('watchlist-send-email-btn');
+    const copyInquiryBtn = document.getElementById('watchlist-copy-inquiry-btn');
+    const copyInquiryLabel = document.getElementById('watchlist-copy-inquiry-label');
+    const copyRecipientBtn = document.getElementById('watchlist-copy-recipient-btn');
+    const copyRecipientLabel = document.getElementById('watchlist-copy-recipient-label');
+    const mailtoWarning = document.getElementById('watchlist-mailto-warning');
+
+    const sentFeedback = document.getElementById('watchlist-sent-feedback');
+    const sentFeedbackText = document.getElementById('watchlist-sent-feedback-text');
+    const feedbackKeepBtn = document.getElementById('watchlist-feedback-keep');
+    const feedbackClearBtn = document.getElementById('watchlist-feedback-clear');
+
+    const toast = document.getElementById('watchlist-toast');
+    const toastText = document.getElementById('watchlist-toast-text');
+    const toastOpenBtn = document.getElementById('watchlist-toast-open');
+
+    let isOpen = false;
+    let activeStep: 'list' | 'inquiry' = 'list';
+    let toastTimer: number | null = null;
+    let clearConfirmTimer: number | null = null;
+    let clearConfirmArmed = false;
+
+    const resetClearConfirm = () => {
+      clearConfirmArmed = false;
+      if (clearConfirmTimer) {
+        window.clearTimeout(clearConfirmTimer);
+        clearConfirmTimer = null;
+      }
+      if (clearBtn) {
+        clearBtn.textContent = i18n.clear;
+        clearBtn.classList.remove('text-accent', 'font-bold');
+        clearBtn.classList.add('text-gray-500');
+      }
+    };
+
+    const isFutureRelease = (releaseDate?: string): Date | null => {
+      if (!releaseDate) return null;
+      const d = new Date(releaseDate);
+      if (Number.isNaN(d.valueOf())) return null;
+      return d > new Date() ? d : null;
+    };
+
+    const formatReleaseDate = (date: Date): string =>
+      date.toLocaleDateString(i18n.lang, {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+      });
+
+    const formatCountLabel = (count: number) =>
+      `${count} ${count === 1 ? i18n.itemsSingular : i18n.itemsPlural}`;
+
+    const hideToast = () => {
+      if (!toast) return;
+      toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+    };
+
+    const showToast = (title: string) => {
+      if (!toast || !toastText || isOpen) return;
+      toastText.textContent = i18n.addedToast.replace('{title}', title);
+      toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+      if (toastTimer) window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(hideToast, 4200);
+    };
+
+    const buildInquiryBody = (items: WatchlistItem[]): string => {
+      const lines: string[] = [];
+      lines.push(i18n.emailGreeting);
+      lines.push('');
+      lines.push(i18n.emailIntro);
+      lines.push('');
+
+      items.forEach((item, index) => {
+        const pricePart =
+          typeof item.price === 'number' ? formatEuro(item.price) : i18n.priceOnRequest;
+        const futureDate = isFutureRelease(item.releaseDate);
+        const preorderSuffix = futureDate
+          ? ` [${i18n.preorderEmailTag.replace('{date}', formatReleaseDate(futureDate))}]`
+          : '';
+        lines.push(`${index + 1}. ${item.title}${preorderSuffix}`);
+        const meta: string[] = [];
+        if (item.author) meta.push(item.author);
+        if (item.isbn) meta.push(`ISBN ${item.isbn}`);
+        if (meta.length > 0) lines.push(`   ${meta.join(' · ')}`);
+        lines.push(`   ${i18n.emailQty}: ${item.quantity} × ${pricePart}`);
+      });
+
+      const totals = getWatchlistTotals(items);
+      const isBookstore = getIsBookstore();
+      const shippingCost = isBookstore ? 0 : STANDARD_SHIPPING_EUR;
+
+      lines.push('');
+      if (!totals.allUnpriced) {
+        lines.push(
+          `${i18n.emailEstimatedSubtotal}: ${formatEuro(totals.subtotal)}${totals.hasUnpriced ? ' (+)' : ''}`
+        );
+      }
+      lines.push(
+        `${i18n.emailShipping}: ${isBookstore ? i18n.emailShippingBookstore : formatEuro(shippingCost)}`
+      );
+      if (!totals.allUnpriced) {
+        lines.push(
+          `${i18n.emailGrandTotal}: ${formatEuro(totals.subtotal + shippingCost)}${totals.hasUnpriced ? ' (+)' : ''}`
+        );
+      }
+
+      const bookstoreName = isBookstore ? bookstoreNameInput?.value.trim() || '' : '';
+      const name = nameInput?.value.trim() || '';
+      const address = addressInput?.value.trim() || '';
+      const payment = paymentSelect?.value.trim() || '';
+      const message = messageInput?.value.trim() || '';
+
+      if (isBookstore || name || address || payment || message) {
+        lines.push('');
+        lines.push(i18n.emailDetailsHeading);
+        if (isBookstore) lines.push(`- ${i18n.emailBookstoreLabel}: ${i18n.emailBookstoreValue}`);
+        if (bookstoreName) lines.push(`- ${i18n.emailBookstoreNameLabel}: ${bookstoreName}`);
+        if (name) lines.push(`- ${i18n.emailNameLabel}: ${name}`);
+        if (address) lines.push(`- ${i18n.emailAddressLabel}: ${address.replace(/\n/g, ', ')}`);
+        if (payment) lines.push(`- ${i18n.emailPaymentLabel}: ${payment}`);
+        if (message) {
+          lines.push(`- ${i18n.emailMessageLabel}:`);
+          lines.push(`  ${message.replace(/\n/g, '\n  ')}`);
+        }
+      }
+
+      lines.push('');
+      lines.push(i18n.emailNonBindingFooter);
+      lines.push('');
+      lines.push(i18n.emailClosing);
+      if (name) lines.push(name);
+
+      return lines.join('\n');
+    };
+
+    const buildMailtoHref = (items: WatchlistItem[]): { href: string; isLong: boolean } => {
+      const body = buildInquiryBody(items);
+      const href = `mailto:${i18n.recipientEmail}?subject=${encodeURIComponent(i18n.emailSubject)}&body=${encodeURIComponent(body)}`;
+      return { href, isLong: href.length > 1800 };
+    };
+
+    const refreshPreview = () => {
+      const items = getWatchlist();
+      if (previewBody) {
+        previewBody.textContent = buildInquiryBody(items);
+      }
+      if (mailtoWarning) {
+        const { isLong } = buildMailtoHref(items);
+        mailtoWarning.classList.toggle('hidden', !isLong);
+        mailtoWarning.classList.toggle('flex', isLong);
+      }
+    };
+
+    const setPreviewOpen = (open: boolean) => {
+      if (!previewPanel || !previewToggleBtn) return;
+      previewPanel.classList.toggle('hidden', !open);
+      previewToggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (previewToggleLabel) {
+        previewToggleLabel.textContent = open ? i18n.previewToggleHide : i18n.previewToggleShow;
+      }
+      if (previewChevron) {
+        previewChevron.style.transform = open ? 'rotate(180deg)' : '';
+      }
+      if (open) refreshPreview();
+    };
+
+    const updateViews = () => {
+      const items = getWatchlist();
+      const count = getWatchlistCount(items);
+      const isBookstore = getIsBookstore();
+
+      if (bookstoreCheckbox) bookstoreCheckbox.checked = isBookstore;
+      if (inquiryBookstoreCheckbox) inquiryBookstoreCheckbox.checked = isBookstore;
+      bookstoreNameWrap?.classList.toggle('hidden', !isBookstore);
+
+      if (headerCount) {
+        headerCount.textContent = count > 0 ? formatCountLabel(count) : '';
+      }
+
+      if (items.length === 0) {
+        activeStep = 'list';
+        resetClearConfirm();
+        clearBtn?.classList.add('hidden');
+        emptyView?.classList.remove('hidden');
+        listView?.classList.add('hidden');
+        inquiryView?.classList.add('hidden');
+        sentFeedback?.classList.add('hidden');
+        return;
+      }
+
+      emptyView?.classList.add('hidden');
+      clearBtn?.classList.toggle('hidden', activeStep !== 'list');
+
+      if (activeStep === 'inquiry') {
+        listView?.classList.add('hidden');
+        inquiryView?.classList.remove('hidden');
+        if (inquirySummaryBadge) {
+          inquirySummaryBadge.textContent = formatCountLabel(count);
+        }
+        refreshPreview();
+        return;
+      }
+
+      listView?.classList.remove('hidden');
+      inquiryView?.classList.add('hidden');
+
+      // Render items
+      if (itemsContainer) {
+        itemsContainer.innerHTML = items
+          .map((item) => {
+            const safeTitle = escapeHtml(item.title);
+            const safeAuthor = escapeHtml(item.author);
+            const safeIsbn = escapeHtml(item.isbn);
+            const safeCover = escapeHtml(item.cover || i18n.placeholderCover);
+            const safeUrl = escapeHtml(item.url || '#');
+            const safeId = escapeHtml(item.id);
+            const unitPrice =
+              typeof item.price === 'number' ? formatEuro(item.price) : i18n.priceOnRequest;
+            const lineTotal =
+              typeof item.price === 'number' && item.quantity > 1
+                ? formatEuro(item.price * item.quantity)
+                : '';
+            const futureDate = isFutureRelease(item.releaseDate);
+            const preorderBadgeHtml = futureDate
+              ? `<span class="inline-flex items-center mt-1 px-1.5 py-0.5 rounded bg-accent/10 text-accent text-[10px] font-bold uppercase tracking-wider">${escapeHtml(i18n.preorderBadge)}</span>`
+              : '';
+
+            return `
+              <li class="py-3.5 flex items-start gap-3.5" data-item-id="${safeId}">
+                <a href="${safeUrl}" class="w-14 h-20 rounded border border-gray-200/80 bg-gray-50 overflow-hidden shrink-0 block shadow-xs hover:border-primary/40 transition-colors">
+                  <img
+                    src="${safeCover}"
+                    alt="${safeTitle}"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                    onerror="this.onerror=null;this.src='${escapeHtml(i18n.placeholderCover)}';"
+                  />
+                </a>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-start justify-between gap-2">
+                    <a href="${safeUrl}" class="font-serif text-sm font-bold text-gray-900 hover:text-primary leading-snug line-clamp-2 transition-colors">
+                      ${safeTitle}
+                    </a>
+                    <button
+                      type="button"
+                      class="wl-remove-btn p-1 -mr-1 text-gray-400 hover:text-accent transition-colors shrink-0"
+                      data-id="${safeId}"
+                      aria-label="${escapeHtml(i18n.remove)}"
+                      title="${escapeHtml(i18n.remove)}"
+                    >
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                    </button>
+                  </div>
+                  ${safeAuthor ? `<p class="text-xs text-accent font-medium truncate mt-0.5">${safeAuthor}</p>` : ''}
+                  ${safeIsbn ? `<p class="text-[11px] font-mono text-gray-400 mt-0.5">ISBN ${safeIsbn}</p>` : ''}
+                  ${preorderBadgeHtml}
+
+                  <div class="flex items-center justify-between gap-2 mt-2.5">
+                    <div class="inline-flex items-center rounded-md border border-gray-200 bg-white">
+                      <button
+                        type="button"
+                        class="wl-qty-btn px-2 py-1 text-gray-600 hover:text-primary hover:bg-gray-50 transition-colors text-xs font-bold"
+                        data-id="${safeId}"
+                        data-delta="-1"
+                        aria-label="${escapeHtml(i18n.qtyDecrease)}"
+                      >−</button>
+                      <span class="px-2.5 py-1 text-xs font-bold text-gray-900 tabular-nums border-x border-gray-100">${item.quantity}</span>
+                      <button
+                        type="button"
+                        class="wl-qty-btn px-2 py-1 text-gray-600 hover:text-primary hover:bg-gray-50 transition-colors text-xs font-bold"
+                        data-id="${safeId}"
+                        data-delta="1"
+                        aria-label="${escapeHtml(i18n.qtyIncrease)}"
+                      >+</button>
+                    </div>
+
+                    <div class="text-right">
+                      <span class="text-sm font-bold text-primary tabular-nums">${escapeHtml(lineTotal || unitPrice)}</span>
+                      ${lineTotal ? `<span class="block text-[10px] text-gray-400 tabular-nums">${item.quantity} × ${escapeHtml(unitPrice)}</span>` : ''}
+                    </div>
+                  </div>
+                </div>
+              </li>
+            `;
+          })
+          .join('');
+      }
+
+      const totals = getWatchlistTotals(items);
+      const shippingCost = isBookstore ? 0 : STANDARD_SHIPPING_EUR;
+
+      if (booksSubtotalEl) {
+        booksSubtotalEl.textContent = totals.allUnpriced
+          ? i18n.priceOnRequest
+          : `${formatEuro(totals.subtotal)}${totals.hasUnpriced ? ' +' : ''}`;
+      }
+      if (shippingAmountEl) {
+        shippingAmountEl.textContent = isBookstore
+          ? i18n.shippingFree
+          : `${i18n.shippingLabel}: ${formatEuro(shippingCost)}`;
+        shippingAmountEl.classList.toggle('text-emerald-700', isBookstore);
+        shippingAmountEl.classList.toggle('text-gray-800', !isBookstore);
+      }
+      if (subtotalEl) {
+        subtotalEl.textContent = totals.allUnpriced
+          ? i18n.priceOnRequest
+          : `${formatEuro(totals.subtotal + shippingCost)}${totals.hasUnpriced ? ' +' : ''}`;
+      }
+      if (partialPriceNote) {
+        partialPriceNote.classList.toggle('hidden', !totals.hasUnpriced);
+      }
+    };
+
+    const openDrawer = (step: 'list' | 'inquiry' = 'list') => {
+      activeStep = step;
+      isOpen = true;
+      hideToast();
+      updateViews();
+      backdrop.classList.remove('opacity-0', 'pointer-events-none');
+      drawer.classList.remove('translate-x-full');
+      document.body.style.overflow = 'hidden';
+      window.setTimeout(() => closeBtn?.focus(), 60);
+    };
+
+    const closeDrawer = () => {
+      if (!isOpen) return;
+      isOpen = false;
+      resetClearConfirm();
+      backdrop.classList.add('opacity-0', 'pointer-events-none');
+      drawer.classList.add('translate-x-full');
+      document.body.style.overflow = '';
+    };
+
+    // Event delegation for item quantity & remove buttons
+    itemsContainer?.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+
+      const qtyBtn = target.closest('.wl-qty-btn') as HTMLButtonElement | null;
+      if (qtyBtn) {
+        const id = qtyBtn.dataset.id || '';
+        const delta = parseInt(qtyBtn.dataset.delta || '0', 10);
+        const current = getWatchlist().find((item) => item.id === id);
+        if (current) {
+          updateWatchlistQuantity(id, current.quantity + delta);
+        }
+        return;
+      }
+
+      const removeBtn = target.closest('.wl-remove-btn') as HTMLButtonElement | null;
+      if (removeBtn) {
+        const id = removeBtn.dataset.id || '';
+        if (id) removeFromWatchlist(id);
+      }
+    });
+
+    closeBtn?.addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+    toastOpenBtn?.addEventListener('click', () => openDrawer('list'));
+
+    prepareBtn?.addEventListener('click', () => {
+      activeStep = 'inquiry';
+      sentFeedback?.classList.add('hidden');
+      updateViews();
+    });
+
+    backBtn?.addEventListener('click', () => {
+      activeStep = 'list';
+      updateViews();
+    });
+
+    clearBtn?.addEventListener('click', () => {
+      if (!clearConfirmArmed) {
+        clearConfirmArmed = true;
+        if (clearBtn) {
+          clearBtn.textContent = i18n.clearConfirm;
+          clearBtn.classList.remove('text-gray-500');
+          clearBtn.classList.add('text-accent', 'font-bold');
+        }
+        clearConfirmTimer = window.setTimeout(resetClearConfirm, 3500);
+        return;
+      }
+      resetClearConfirm();
+      clearWatchlist();
+    });
+
+    bookstoreCheckbox?.addEventListener('change', () => {
+      setIsBookstore(bookstoreCheckbox.checked);
+    });
+
+    inquiryBookstoreCheckbox?.addEventListener('change', () => {
+      setIsBookstore(inquiryBookstoreCheckbox.checked);
+    });
+
+    previewToggleBtn?.addEventListener('click', () => {
+      const willOpen = previewPanel?.classList.contains('hidden') ?? false;
+      setPreviewOpen(willOpen);
+    });
+
+    [bookstoreNameInput, nameInput, addressInput, paymentSelect, messageInput].forEach((field) => {
+      field?.addEventListener('input', refreshPreview);
+      field?.addEventListener('change', refreshPreview);
+    });
+
+    sendEmailBtn?.addEventListener('click', () => {
+      const items = getWatchlist();
+      if (items.length === 0) return;
+      const { href } = buildMailtoHref(items);
+      window.location.href = href;
+      if (sentFeedback && sentFeedbackText) {
+        sentFeedbackText.textContent = i18n.sentFeedbackEmail;
+        sentFeedback.classList.remove('hidden');
+        sentFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+
+    copyInquiryBtn?.addEventListener('click', async () => {
+      const items = getWatchlist();
+      if (items.length === 0) return;
+      const text = `${i18n.emailSubject}\n\n${buildInquiryBody(items)}`;
+      try {
+        await navigator.clipboard.writeText(text);
+        if (copyInquiryLabel) {
+          copyInquiryLabel.textContent = i18n.copiedInquiry;
+          window.setTimeout(() => {
+            copyInquiryLabel.textContent = i18n.copyInquiry;
+          }, 2200);
+        }
+        if (sentFeedback && sentFeedbackText) {
+          sentFeedbackText.textContent = i18n.sentFeedbackCopy;
+          sentFeedback.classList.remove('hidden');
+          sentFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      } catch {
+        // Fallback if clipboard API is unavailable: open live preview for easy manual selection
+        setPreviewOpen(true);
+        previewPanel?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+
+    copyRecipientBtn?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(i18n.recipientEmail);
+        if (copyRecipientLabel) {
+          copyRecipientLabel.textContent = i18n.copied;
+          window.setTimeout(() => {
+            copyRecipientLabel.textContent = i18n.copy;
+          }, 1800);
+        }
+      } catch {
+        // Ignore clipboard errors
+      }
+    });
+
+    feedbackKeepBtn?.addEventListener('click', () => {
+      sentFeedback?.classList.add('hidden');
+      closeDrawer();
+    });
+
+    feedbackClearBtn?.addEventListener('click', () => {
+      clearWatchlist();
+      sentFeedback?.classList.add('hidden');
+    });
+
+    // Register active drawer handlers on window so global listeners never duplicate across ViewTransitions
+    const w = window as unknown as {
+      __atlantisWatchlistHandlers?: {
+        onChange: (detail?: { addedTitle?: string; action?: string }) => void;
+        onOpen: () => void;
+        onKeydown: (e: KeyboardEvent) => void;
+      };
+      __atlantisWatchlistGlobalBound?: boolean;
+    };
+
+    w.__atlantisWatchlistHandlers = {
+      onChange: (detail) => {
+        updateViews();
+        if (detail?.action === 'add' && detail.addedTitle) {
+          showToast(detail.addedTitle);
+        }
+      },
+      onOpen: () => openDrawer('list'),
+      onKeydown: (e: KeyboardEvent) => {
+        if (e.key === 'Escape') closeDrawer();
+      },
+    };
+
+    if (!w.__atlantisWatchlistGlobalBound) {
+      w.__atlantisWatchlistGlobalBound = true;
+      window.addEventListener(WATCHLIST_EVENT, (e) => {
+        const customEvent = e as CustomEvent<{ addedTitle?: string; action?: string }>;
+        w.__atlantisWatchlistHandlers?.onChange(customEvent.detail);
+      });
+      window.addEventListener(WATCHLIST_OPEN_EVENT, () => {
+        w.__atlantisWatchlistHandlers?.onOpen();
+      });
+      window.addEventListener('storage', () => {
+        w.__atlantisWatchlistHandlers?.onChange();
+      });
+      document.addEventListener('keydown', (e) => {
+        w.__atlantisWatchlistHandlers?.onKeydown(e);
+      });
+      document.addEventListener('astro:before-swap', () => {
+        document.body.style.overflow = '';
+      });
+    }
+
+    updateViews();
+  }
+
+  document.addEventListener('astro:page-load', initWatchlistDrawer);
+</script>
