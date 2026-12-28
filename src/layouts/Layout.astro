@@ -100,6 +100,37 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#002366" />
+    <script is:inline>
+      (function () {
+        var key = 'edition_atlantis_theme';
+        function applyTheme() {
+          var stored = null;
+          try {
+            stored = window.localStorage.getItem(key);
+          } catch {}
+          var prefersDark =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored === 'dark' || (stored !== 'light' && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#0B1120' : '#002366');
+        }
+        applyTheme();
+        if (!window.__atlantisThemeBound) {
+          window.__atlantisThemeBound = true;
+          document.addEventListener('astro:after-swap', applyTheme);
+          if (window.matchMedia) {
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+              var stored = null;
+              try {
+                stored = window.localStorage.getItem(key);
+              } catch {}
+              if (!stored) applyTheme();
+            });
+          }
+        }
+      })();
+    </script>
     {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
     {hreflangLinks.map((alt) => (
@@ -205,7 +236,21 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
         <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
           <p>&copy; {new Date().getFullYear()} Edition Atlantis. {t('footer.rights')}</p>
-          <span class="font-mono text-[11px] text-gray-400/75 hover:text-gray-500 transition-colors select-all" title="Build version">{buildVersion}</span>
+          <div class="flex items-center gap-4">
+            <button
+              id="footer-theme-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-gray-200/80 bg-gray-50/80 hover:border-primary/40 hover:text-primary text-gray-600 text-xs font-medium transition-colors"
+              data-label-to-dark={t('theme.to_dark')}
+              data-label-to-light={t('theme.to_light')}
+              aria-label={t('theme.to_dark')}
+            >
+              <Icon name="lucide:moon" class="theme-icon-moon h-3.5 w-3.5" />
+              <Icon name="lucide:sun" class="theme-icon-sun h-3.5 w-3.5 hidden" />
+              <span class="theme-toggle-label">{t('theme.to_dark')}</span>
+            </button>
+            <span class="font-mono text-[11px] text-gray-400/75 hover:text-gray-500 transition-colors select-all" title="Build version">{buildVersion}</span>
+          </div>
         </div>
       </div>
     </footer>
@@ -242,7 +287,36 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           }
         });
 
-        // 2. Floating Back-to-Top button
+        // 2. Footer Theme Toggle
+        const themeBtn = document.getElementById('footer-theme-btn') as HTMLButtonElement | null;
+        const syncThemeBtn = () => {
+          if (!themeBtn) return;
+          const isDark = document.documentElement.classList.contains('dark');
+          themeBtn.querySelector('.theme-icon-moon')?.classList.toggle('hidden', isDark);
+          themeBtn.querySelector('.theme-icon-sun')?.classList.toggle('hidden', !isDark);
+          const label = isDark ? themeBtn.dataset.labelToLight || '' : themeBtn.dataset.labelToDark || '';
+          const labelEl = themeBtn.querySelector('.theme-toggle-label');
+          if (labelEl && label) labelEl.textContent = label;
+          if (label) themeBtn.setAttribute('aria-label', label);
+        };
+        if (themeBtn && !themeBtn.dataset.bound) {
+          themeBtn.dataset.bound = 'true';
+          themeBtn.addEventListener('click', () => {
+            const nextDark = !document.documentElement.classList.contains('dark');
+            document.documentElement.classList.toggle('dark', nextDark);
+            try {
+              window.localStorage.setItem('edition_atlantis_theme', nextDark ? 'dark' : 'light');
+            } catch {
+              // Ignore storage errors
+            }
+            const meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', nextDark ? '#0B1120' : '#002366');
+            syncThemeBtn();
+          });
+        }
+        syncThemeBtn();
+
+        // 3. Floating Back-to-Top button
         const btn = document.getElementById('back-to-top');
         if (btn && !btn.dataset.bound) {
           btn.dataset.bound = 'true';

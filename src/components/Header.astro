@@ -90,15 +90,14 @@ const navItems = [
         <button
           id="header-watchlist-btn"
           type="button"
-          class="relative inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md text-primary hover:bg-primary/5 transition-colors"
+          class="relative p-2 rounded-md text-primary hover:bg-primary/5 transition-colors"
           aria-label={t('watchlist.open')}
           title={t('watchlist.open')}
         >
           <Icon name="lucide:bookmark" class="h-5 w-5 shrink-0" />
-          <span class="hidden xl:inline text-sm font-semibold">{t('watchlist.title')}</span>
           <span
             id="header-watchlist-badge"
-            class="hidden absolute -top-0.5 -right-0.5 xl:static xl:ml-0.5 min-w-[1.15rem] h-[1.15rem] px-1 rounded-full bg-accent text-white text-[10px] font-bold leading-none items-center justify-center tabular-nums shadow-xs"
+            class="hidden absolute -top-0.5 -right-0.5 min-w-[1.15rem] h-[1.15rem] px-1 rounded-full bg-accent text-white text-[10px] font-bold leading-none items-center justify-center tabular-nums shadow-xs"
           >0</span>
         </button>
 
