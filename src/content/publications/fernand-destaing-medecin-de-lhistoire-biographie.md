@@ -15,24 +15,24 @@ back: /images/publications/fernand-destaing-medecin-de-lhistoire-biographie_back
 description:
   de:
     text: |-
-      Diese Biografie von Fernand Destaing (1915-2014), einem Medizinhistoriker, wie er sich selbst gerne nannte, ist das Ergebnis zahlreicher Interviews, die Benoît Gaumer während der letzten zwei Lebensjahre seines Kollegen geführt hat, ergänzt durch dessen Memoiren C'était l'Algérie heureuse (Ed. Atlantis 2000, 2015).
+      Diese Biografie über Fernand Destaing (1915-2014) – „Arzt der Geschichte“, wie er sich selbst gerne nannte – ist das Ergebnis zahlreicher Gespräche, die Benoît Gaumer in den letzten beiden Lebensjahren seines ärztlichen Kollegen mit ihm führte, bereichert durch dessen Memoiren C'était l'Algérie heureuse (Éd. Atlantis 2000, 2015).
 
-      Sie zeichnet den beispielhaften Weg eines französischen Arztes aus Algerien nach, der an der Medizinischen Fakultät von Algier ausgebildet wurde und dort später als Professor tätig war, bevor er seinen beruflichen Werdegang an der Medizinischen Fakultät von Dijon fortsetzte und vor allem seiner schöpferischen Fantasie sowie seinem Talent als Medizinhistoriker freien Lauf ließ.
+      Sie zeichnet den beispielhaften Lebensweg eines französischen Arztes aus Algerien nach, der aus der Medizinischen Fakultät von Algier hervorging und dort später als Professor lehrte, bevor er seinen beruflichen Werdegang an der Medizinischen Fakultät von Dijon fortsetzte und vor allem seiner schöpferischen Vorstellungskraft sowie seinem Talent als Arzt-Historiker freien Lauf ließ.
 
-      Der zweite Teil des Buches beschreibt den Werdegang von René Bourgeon (1912-1996), einem weiteren französischen Arzt aus Algerien, der am Aufbau der Medizinischen Fakultät von Nizza mitwirkte.
+      Der zweite Teil des Buches beschreibt den Werdegang von René Bourgeon (1912-1996), einem weiteren französischen Arzt aus Algerien, der an der Gründung der Medizinischen Fakultät von Nizza mitwirkte.
 
-      In einem dritten Teil wird das gesamte Werk von Fernand Destaing vorgestellt und analysiert, was den Leser dazu einlädt, seine wichtigsten Titel zu erkunden und deren literarische sowie historische Qualitäten (wieder) zu entdecken.
-    original: false
+      In einem dritten Teil wird das Gesamtwerk von Fernand Destaing vorgestellt und analysiert – eine Einladung an den Leser, seine wichtigsten Titel zu erkunden und deren literarische wie historische Qualitäten (wieder) zu entdecken.
+    machineTranslated: true
   en:
     text: |-
-      This biography of Fernand Destaing (1915-2014), a doctor of history as he liked to call himself, is the result of numerous interviews conducted by Benoît Gaumer during the last two years of his colleague's life, enriched by his memoirs C'était l'Algérie heureuse (Ed. Atlantis 2000, 2015).
+      This biography of Fernand Destaing (1915-2014)—a "physician of history," as he liked to call himself—is the fruit of numerous conversations conducted by Benoît Gaumer during the last two years of his fellow physician's life, enriched by the latter's memoirs C'était l'Algérie heureuse (Éd. Atlantis 2000, 2015).
 
-      It retraces the exemplary path of a French doctor from Algeria, who graduated from the Faculty of Medicine of Algiers and later became a professor there, before continuing his professional career at the Faculty of Medicine of Dijon and, above all, giving free rein to his creative imagination and his talent as a medical historian.
+      It retraces the exemplary career of a French physician from Algeria who trained at the Faculty of Medicine of Algiers and later served as a professor there, before continuing his professional path at the Faculty of Medicine of Dijon and, above all, giving free rein to his creative imagination and his gift as a physician-historian.
 
-      The second part of the book describes the path of René Bourgeon (1912-1996), another French doctor from Algeria who contributed to the creation of the Faculty of Medicine of Nice.
+      The second part of the book describes the career of René Bourgeon (1912-1996), another French physician from Algeria, who helped found the Faculty of Medicine of Nice.
 
-      In a third part, the entire work of Fernand Destaing is presented and analyzed, inviting the reader to explore his main titles and to (re)discover their literary and historical qualities.
-    original: false
+      In a third part, the entire body of work of Fernand Destaing is presented and analyzed, inviting the reader to explore his principal titles and to (re)discover their literary and historical qualities.
+    machineTranslated: true
   fr:
     text: |-
       Cette biographie de Fernand Destaing (1915-2014), médecin de l'histoire comme il aimait se qualifier, est le résultat de nombreux entretiens menés par Benoît Gaumer au cours des deux dernières années de vie de son confrère, enrichie de ses mémoires C'était l'Algérie heureuse (éd. Atlantis 2000, 2015).
@@ -42,6 +42,6 @@ description:
       La seconde partie du livre décrit le parcours de René Bourgeon (1912-1996), autre médecin français d'Algérie qui contribua à créer la Faculté de médecine de Nice.
 
       Dans une troisième partie, toute l'œuvre de Fernand Destaing est présentée et analysée, invitant le lecteur à une exploration de ses principaux titres et à en (re)découvrir les qualités littéraires et historiques.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -21,72 +21,72 @@ description:
 
       ### Der Gast: Lehrer Daru zwischen zwei Fronten
 
-      Algerien, 1946: Seit einem Jahr lebt der Lehrer Daru allein in seiner Schule auf den Hochplateaus, wo er muslimische Kinder aus den umliegenden Dörfern unterrichtet.
+      Algerien, 1946: Seit einem Jahr lebt der Grundschullehrer Daru allein in seiner abgelegenen Schule auf den Hochebenen, wo er muslimische Kinder aus den umliegenden Dörfern unterrichtet.
 
-      Mitte Oktober erscheint der Gendarme Balducci mit einem arabischen Gefangenen bei ihm. Daru nimmt sie als Gäste auf. Später erfährt er, dass der Araber seinen Cousin getötet hat und zum Gefängnis von Tinguit gebracht werden muss, da der Gendarme wegen eines Aufstandes an seinen Posten zurückkehren muss. Daru weigert sich jedoch, seinen Gast auszuliefern, weil dies gegen die Ehre verstößt.
+      Mitte Oktober erscheint der Gendarm Balducci mit einem arabischen Gefangenen bei ihm. Daru nimmt beide als Gäste auf. Kurz darauf erfährt er, dass der Araber seinen Cousin getötet hat und dass er selbst ihn ins Gefängnis von Tinguit bringen soll, da der Gendarm wegen eines Aufstands auf seinen Posten zurückkehren muss. Daru weigert sich jedoch, seinen Gast auszuliefern, weil „dies gegen die Ehre verstößt“.
 
-      Der Gendarme geht: Er ist zwar verärgert, wird seinen Freund jedoch nicht verraten. Daru sieht sich gezwungen, den Araber zu beherbergen, ihm eine Mahlzeit zuzubereiten und sogar die Nacht neben ihm zu verbringen. Wird sein Gefangener die Gelegenheit zur Flucht nutzen? Nein, am nächsten Morgen ist er immer noch da.
+      Der Gendarm bricht wieder auf: Er ist gekränkt, wird seinen Freund aber nicht anzeigen. Daru sieht sich also gezwungen, den Araber zu beherbergen, ihm das Essen zuzubereiten und sogar die Nacht neben ihm zu verbringen. Wird sein Gefangener die Gelegenheit zur Flucht nutzen? Nein, am nächsten Morgen ist er noch immer da.
 
-      Daru bringt ihn schließlich zu einer Weggabelung, wo er wählen kann, sich den Behörden zu stellen oder bei den Nomaden Zuflucht zu suchen. Daru kehrt nach Hause zurück, bleibt aber besorgt und sieht den Araber, wie er langsam den Weg zum Gefängnis entlanggeht. Bei seiner Rückkehr zur Schule entdeckt er Rachedrohungen auf der Tafel. Verfolgt von den Angehörigen des Arabers, die glauben, er habe einen der Ihren ausgeliefert, und von seinen Landsleuten im Stich gelassen, die ihm Verrat angesichts des Aufstands vorwerfen, ist Daru nun allein.
+      Daru führt ihn schließlich zu einer Weggabelung, wo er selbst wählen muss, ob er sich den Behörden stellt oder bei den Nomaden Zuflucht sucht. Daru macht sich auf den Heimweg, kehrt jedoch beunruhigt noch einmal um und erblickt „den Araber, der langsam auf der Straße zum Gefängnis dahinschritt“. Als er in seine Schule zurückkehrt, entdeckt er auf die Tafel geschriebene Rachedrohungen. Verfolgt von den Angehörigen des Arabers, die glauben, er habe einen der Ihren ausgeliefert, und verstoßen von seinen Landsleuten, die ihm vorwerfen werden, sie angesichts des Aufstands verraten zu haben, ist Daru fortan allein.
 
-      ### Analyse der Erzählung
+      ### Die Analyse der Novelle
 
-      - Wer ist dieser Araber mit dem tierischen Mund, der seinen Cousin wegen Getreides oder Familienangelegenheiten getötet hat?
-      - Wie stellt sich der Mord im Lichte des Korans dar?
-      - Warum sucht der Araber nicht bei den Nomaden Zuflucht, wie Daru es ihm vorschlägt?
-      - Was sind die Botschaft und die politische Reichweite der Erzählung im Kontext des Algerienkrieges?
-      - Warum wurden die Hochplateaus und „Tinguit“ – im Manuskript Trézel – als Handlungsort gewählt?
-      - Was ist dieser Aufstand von 1946?
+      - Wer ist dieser Araber „mit dem tierischen Mund“, der seinen Cousin „wegen Getreide“ oder wegen „Familienangelegenheiten“ getötet hat?
+      - Wie stellt sich seine Tat im Lichte des Korans dar?
+      - Warum sucht der Araber nicht bei den Nomaden Zuflucht, wie Daru es ihm nahelegt?
+      - Was sind die „Botschaft“ und die politische Tragweite der Novelle im Kontext des Algerienkrieges?
+      - Warum wurden die Hochebenen und „Tinguit“ – im Manuskript Trézel – als Schauplatz der Handlung gewählt?
+      - Was hat es mit diesem „Aufstand“ von 1946 auf sich?
 
-      Der Autor versucht, Antworten auf all diese Fragen und viele weitere zu geben, indem er eine eingehende Analyse der Erzählung und ihrer Entstehung im kolonialen Kontext durchführt, bereichert durch einen sorgfältigen Vergleich mit dem Comic von Jacques Ferrandez.
+      Auf all diese Fragen und viele weitere sucht der Autor Antworten zu geben, indem er eine eingehende Analyse der Novelle und ihrer Entstehungsgeschichte im kolonialen Kontext vorlegt, bereichert durch einen sorgfältigen Vergleich der Novelle mit der Comic-Adaption von Jacques Ferrandez.
 
-      Der Leser findet in diesem Werk einen 140-seitigen Teil Analysen und Dokumente, der unter anderem enthält:
+      Der Leser findet in diesem Werk einen 140-seitigen Teil „Analysen und Dokumente“, der unter anderem Folgendes umfasst:
 
-      - Eine wichtige Chronologie Algeriens und des Algerienkrieges (1954-1962) (54 Seiten).
+      - Eine umfassende Chronologie Algeriens und des Algerienkrieges (1954-1962) (54 Seiten).
       - Kommentierte Auszüge aus den Werken von Mouloud Feraoun, Jean Brune, Georges Hirtz, Guy de Maupassant, Victor Hugo und vielen anderen.
-      - Analysen von Roger Vétillard zum Aufstand vom Mai 1945 in Sétif, zum Aufstand vom 20. August 1955 in der Region Constantinois und zum Massaker von Palestro.
-      - Eine Kritik der Apostel der Entkolonialisierung Frantz Fanon, Jean-Paul Sartre, Simone de Beauvoir und Albert Memmi.
-      - Zusätzliche Skizzen von Jacques Ferrandez, verschiedene Tabellen, Karten und Entwürfe sowie zahlreiche Zeugnisse über das Leben in Algerien.
-      - Informationen über die Hochplateaus und Trézel.
-      - Eine Analyse der Rolle der Lehrer und Schulbücher in Algerien, usw.
-    original: false
+      - Analysen von Roger Vétillard zum Aufstand vom Mai 1945 in Sétif, zu jenem vom 20. August 1955 im Constantinois sowie zum Massaker von Palestro.
+      - Eine Kritik der „Apostel der Entkolonialisierung“ Frantz Fanon, Jean-Paul Sartre, Simone de Beauvoir und Albert Memmi.
+      - Zusätzliche Skizzen von Jacques Ferrandez, verschiedene Tabellen, Karten und Entwürfe sowie zahlreiche Zeitzeugenberichte über das Leben in Algerien.
+      - Informationen über die Hochebenen und Trézel.
+      - Eine Analyse zur Rolle der Grundschullehrer und Schulbücher in Algerien usw.
+    machineTranslated: true
   en:
     text: |-
       Preface by Hubert Ripoll.
 
-      With the participation of Maurice Calmein, Roger Vétillard, Luc Verlinde, Georges Hirtz, Odette Caparros, Jean Monneret and Jean-Jacques Jordi.
+      With contributions from Maurice Calmein, Roger Vétillard, Luc Verlinde, Georges Hirtz, Odette Caparros, Jean Monneret, and Jean-Jacques Jordi.
 
-      ### The Guest: Schoolteacher Daru between two fires
+      ### The Guest: Schoolteacher Daru caught between two fires
 
-      Algeria, 1946: For a year, schoolteacher Daru has lived alone in his school lost on the High Plateaus, where he welcomes Muslim children from the neighboring villages.
+      Algeria, 1946: For a year, schoolteacher Daru has lived alone in his remote schoolhouse on the High Plateaus, where he teaches Muslim children from the neighboring villages.
 
-      In mid-October, the gendarme Balducci arrives at his home with an Arab prisoner. Daru welcomes them as guests. He subsequently learns that the Arab killed his cousin and must be taken to the Tinguit prison because the gendarme must return to his post due to an uprising. However, Daru refuses to hand over his guest because "it is contrary to honor."
+      In mid-October, the gendarme Balducci arrives at his door with an Arab prisoner. Daru welcomes them as guests. He then learns that the Arab has killed his cousin and that Daru himself is expected to escort him to the prison in Tinguit, since the gendarme must return to his post because of an uprising. Yet Daru refuses to hand over his guest because "it goes against honor."
 
-      The gendarme leaves: he is annoyed but will not denounce his friend. Daru is therefore forced to host the Arab, prepare his meal, and even spend the night next to him. Will his prisoner take the opportunity to flee? No, the next morning, he is still there.
+      The gendarme leaves: his pride is stung, yet he will not report his friend. Daru is thus obliged to shelter the Arab, prepare his meal, and even spend the night beside him. Will his prisoner seize the chance to flee? No—the next morning, he is still there.
 
-      Daru finally leads him to a fork in the road where he must choose to go surrender to the authorities or take refuge with the nomads. Daru returns home but, worried, retraces his steps and sees "the Arab walking slowly on the road to the prison." Returning to his school, he discovers threats of vengeance written on the blackboard. Pursued by the relatives of the Arab, who believe he handed over one of their own, and disowned by his compatriots who accuse him of betraying them in the face of the insurrection, Daru is now alone.
+      Daru eventually leads him to a fork in the trail where he must choose between turning himself in to the authorities or seeking refuge among the nomads. Daru sets off back home, but, uneasy, retraces his steps and catches sight of "the Arab walking slowly along the road to the prison." Upon returning to his schoolhouse, he discovers threats of vengeance scrawled across the blackboard. Hunted by the Arab's kinsmen, who believe he handed over one of their own, and disowned by his compatriots, who will accuse him of betraying them in the face of the insurrection, Daru is henceforth alone.
 
       ### Analysis of the short story
 
-      - Who is this Arab "with the animal mouth" who killed his cousin "for grain" or for "family matters"?
-      - How does his murder appear in the light of the Quran?
-      - Why does the Arab not take refuge with the nomads as Daru suggests?
-      - What are the "message" and political significance of the short story in the context of the Algerian War?
-      - Why choose the High Plateaus and "Tinguit" – in the manuscript Trézel – as the location for the action?
+      - Who is this Arab "with the animal mouth" who killed his cousin "over grain" or over "family matters"?
+      - How does his killing appear in the light of the Quran?
+      - Why does the Arab not seek refuge with the nomads as Daru suggests?
+      - What are the "message" and the political reach of the short story in the context of the Algerian War?
+      - Why choose the High Plateaus and "Tinguit" – Trézel in the manuscript – as the setting of the story?
       - What is this "uprising" of 1946?
 
-      The author tries to provide answers to all these questions and many others by conducting an in-depth analysis of the short story and its genesis in the colonial context, enriched by a meticulous comparison of the story with the comic book by Jacques Ferrandez.
+      The author seeks to answer all these questions and many more through an in-depth analysis of the short story and its genesis in the colonial context, enriched by a meticulous comparison of the story with Jacques Ferrandez's graphic novel adaptation.
 
-      The reader will find in this work a section "Analyses and documents" of 140 pages containing among other things:
+      The reader will also find a 140-page "Analyses and Documents" section containing, among other items:
 
-      - An important chronology of Algeria and the Algerian War (1954-1962) (54 pages).
-      - Commented excerpts from the works of Mouloud Feraoun, Jean Brune, Georges Hirtz, Guy de Maupassant, Victor Hugo and many others.
-      - Analyses by Roger Vétillard on the uprising of May 1945 in Sétif, on that of August 20, 1955, in the Constantinois, and on the Palestro massacre.
-      - A critique of the "apostles of decolonization" Frantz Fanon, Jean-Paul Sartre, Simone de Beauvoir and Albert Memmi.
-      - Additional sketches by Jacques Ferrandez, various tables, maps, and diagrams, and numerous testimonies about life in Algeria.
-      - Information on the High Plateaus and Trézel.
-      - An analysis of the role of teachers and textbooks in Algeria, etc.
-    original: false
+      - A major chronology of Algeria and the Algerian War (1954-1962) (54 pages).
+      - Annotated excerpts from the works of Mouloud Feraoun, Jean Brune, Georges Hirtz, Guy de Maupassant, Victor Hugo, and many others.
+      - Analyses by Roger Vétillard on the May 1945 uprising in Sétif, the August 20, 1955 uprising in the Constantinois, and the Palestro massacre.
+      - A critique of the "apostles of decolonization" Frantz Fanon, Jean-Paul Sartre, Simone de Beauvoir, and Albert Memmi.
+      - Additional sketches by Jacques Ferrandez, various tables, maps, and drafts, and numerous eyewitness accounts of life in Algeria.
+      - Background information on the High Plateaus and Trézel.
+      - An analysis of the role of schoolteachers and school textbooks in Algeria, etc.
+    machineTranslated: true
   fr:
     text: |-
       Préface d'Hubert Ripoll.
@@ -123,6 +123,6 @@ description:
       - Des croquis supplémentaires de Jacques Ferrandez, différents tableaux, cartes et esquisses et de nombreux témoignages sur la vie en Algérie.
       - Des informations sur les Hauts-Plateaux et Trézel.
       - Une analyse sur le rôle des instituteurs et des manuels scolaires en Algérie, etc.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -15,28 +15,28 @@ back: /images/publications/mon-beau-navire-o-ma-memoire-les-paquebots-de-la-m_ba
 description:
   de:
     text: |-
-      Die Geschichte der Postschiffe nach Algerien zu schreiben, bedeutet auch, die Geschichte ihrer Passagiere und für die Mehrheit von ihnen die des verlorenen Landes zu schreiben.
+      Die Geschichte der Postdampfer der Algerien-Linie zu schreiben, bedeutet zugleich, die Geschichte ihrer Passagiere und – für die meisten unter ihnen – die Geschichte des verlorenen Landes zu schreiben.
 
-      Sich gemeinsam an die parallelen Entwicklungen von Wissenschaft, Handel und Sitten anzupassen, dieselben historischen Ereignisse zu teilen, unter derselben Flagge bis an die äußersten Grenzen zu dienen – all diese Herausforderungen ließen die Herzen der Menschen und die Kolben der Maschinen im Einklang schlagen.
+      Sich gemeinsam den parallelen Entwicklungen von Wissenschaft, Handel und Sitten anzupassen, dieselben historischen Ereignisse zu durchleben, derselben Flagge bis zum Äußersten zu dienen – all diese Herausforderungen ließen die Herzen der Menschen und die Kolben der Maschinen im Einklang schlagen.
 
-      An Bord dieser Schiffe zu gehen, bedeutet durch diesen Essay, ihre Saga in Erinnerung zu rufen, während sich im Hintergrund die Geschichte ihrer Psychologie entfaltet, wie sie aus ihren Gesprächen auf den Decks, Überfahrt um Überfahrt, hervorgeht. Sie ist das Produkt ihrer Träume, Enttäuschungen, Zweifel, Ängste, Vorurteile, ihres Stolzes und ihrer schuldhaften Blindheit gegenüber einem General, der sich für den Richelieu einer gekrönten Republik hielt, während er doch nur deren Badinguet war.
+      Durch diesen Essay an Bord der Schiffe zu gehen, ruft ihre Saga in Erinnerung, während sich zwischen den Zeilen die Seelengeschichte der Reisenden entfaltet, wie sie Überfahrt um Überfahrt aus ihren Gesprächen an Deck hervorgeht. Sie ist das Ergebnis ihrer Träume, Enttäuschungen, Zweifel, Ängste, Vorurteile, ihres Hochmuts und ihrer schuldhaften Verblendung gegenüber einem General, der sich für den Richelieu einer gekrönten Republik hielt, während er doch nur deren Badinguet war.
 
       Mit einem Vorwort von Pierre Dimech.
 
-      Der Autor, geboren am 12. Dezember 1928 in Oran, Finanzbeamter im Ruhestand, zurückgezogen in Montbéliard, hat einen Großteil seines Werkes Algerien gewidmet. Gedichte, ein Essay (L’Algérie d’hier et d’aujourd’hui), zwei Romane (La chanson d’amour qui toujours recommence und Le crucifix au-dessus du lit) sowie eine Erzählung auf Pataouète, das Jaléo, beschwören die Freuden, die Arbeit und den Zorn der Pied-noir-Gemeinschaft herauf.
-    original: false
+      Der am 12. Dezember 1928 in Oran geborene Autor, pensionierter Finanzbeamter, der nach Montbéliard übersiedelte, hat einen Großteil seines Schaffens Algerien gewidmet. Gedichte, ein Essay (L’Algérie d’hier et d’aujourd’hui), zwei Romane (La chanson d’amour qui toujours recommence und Le crucifix au-dessus du lit) sowie eine Erzählung auf Pataouète, Le Jaléo, lassen die Freuden, die Arbeit und den Zorn der Pied-Noir-Gemeinschaft lebendig werden.
+    machineTranslated: true
   en:
     text: |-
-      Writing the history of the Algeria mail ships also means writing the history of their passengers and, for the majority of them, of the lost country.
+      Writing the history of the mail steamers of the Algeria line also means writing the history of their passengers and, for most of them, that of the lost country.
 
-      Adapting together to the parallel developments of science, commerce, and customs, sharing the same historical events, serving the same flag to the extreme limits, all these challenges made the hearts of men and the pistons of the machines beat in unison.
+      Adapting together to the parallel developments of science, commerce, and social customs, sharing the same historical events, serving the same flag to the utmost limit—all these challenges made human hearts and engine pistons beat in unison.
 
-      Embarking on board through this essay recalls their saga, while the history of their psychology unfolds subtly in the background, as it emerges from their conversations on the decks, crossing after crossing. It is the product of their dreams, their disappointments, their doubts, their fears, their prejudices, their pride, their guilty blindness before a general who thought he was the Richelieu of a crowned republic when he was only its Badinguet.
+      Stepping aboard through this essay recalls the liners' saga, while between the lines unfolds the psychological history of their passengers, emerging from conversations on deck, crossing after crossing. It is born of their dreams, disappointments, doubts, fears, prejudices, hubris, and culpable blindness before a general who fancied himself the Richelieu of a crowned republic when he was merely its Badinguet.
 
       With a preface by Pierre Dimech.
 
-      The author, born on December 12, 1928, in Oran, a retired tax official who retreated to Montbéliard, has dedicated a large part of his work to Algeria. Poems, an essay (L’Algérie d’hier et d’aujourd’hui), two novels (La chanson d’amour qui toujours recommence and Le crucifix au-dessus du lit), and finally a narrative in Pataouète, the jaléo, evoke the joys, the work, and the anger of the Pied-noir community.
-    original: false
+      The author, born on December 12, 1928, in Oran, a retired finance official who resettled in Montbéliard, has devoted a large part of his work to Algeria. Poems, an essay (L’Algérie d’hier et d’aujourd’hui), two novels (La chanson d’amour qui toujours recommence and Le crucifix au-dessus du lit), and finally a narrative in Pataouète, Le Jaléo, evoke the joys, labors, and outbursts of anger of the Pied-Noir community.
+    machineTranslated: true
   fr:
     text: |-
       Écrire l’histoire des paquebots de la malle d’Algérie, c’est aussi écrire l’histoire de leurs passagers et, pour la majorité d’entre eux, du pays perdu.
@@ -48,6 +48,6 @@ description:
       Avec une préface de Pierre Dimech.
 
       L’auteur, né le 12 décembre 1928 à Oran, fonctionnaire des Finances à la retraite, replié à Montbéliard, a consacré une grande partie de son œuvre à l’Algérie. Des poèmes, un essai (L’Algérie d’hier et d’aujourd’hui), deux romans (La chanson d’amour qui toujours recommence et Le crucifix au-dessus du lit), enfin un récit en pataouète, le jaléo, évoquent les joies, le travail, les colères de la communauté pied-noir.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

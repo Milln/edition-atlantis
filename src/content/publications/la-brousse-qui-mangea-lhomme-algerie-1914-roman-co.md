@@ -17,34 +17,34 @@ description:
     text: |-
       ### Charles Courtin, algerianistischer Romanschriftsteller
 
-      Verführt durch die Lobpreisung Algeriens, verlässt Prosper Duroux, ein mittelmäßiger und engstirniger Bauer, 1914 seine provenzalische Heimat, um sich mit seiner Mutter auf einem Bauernhof bei Raspail in der Kargheit der Hochebenen niederzulassen. Dort lebt der Berberstamm der Ouled Yahia, die Chaouia, die einst von anderen Stämmen von ihren Weidegründen im Süden vertrieben wurden und ihrerseits diese endlose Wüste an der algerisch-tunesischen Grenze besetzt haben.
+      Verführt durch die Loblieder auf Algerien, verlässt Prosper Duroux, ein mittelmäßiger und engstirniger Bauer, 1914 seine provenzalische Heimat, um sich mit seiner Mutter auf einem Bauernhof bei Raspail in der Kargheit der Hochebenen niederzulassen. Dort lebt der Berberstamm der Ouled Yahia, die Chaouia, die einst von anderen Stämmen von ihren Weidegründen im Süden vertrieben wurden und ihrerseits diese endlose Wüste im algerisch-tunesischen Grenzgebiet besetzt haben.
 
-      Sie versuchen mit allen Mitteln, die Kolonisten, diese neuen ungläubigen Eindringlinge, aus dem Land des Islam zu vertreiben, unterstützt von ihrer Verbündeten: dem Busch, diesem Menschenfresser.
+      Verbissen versuchen sie mit allen Mitteln, die Siedler, diese neuen ungläubigen Eindringlinge, aus dem Land des Islams zu vertreiben, unterstützt von ihrem Verbündeten: dem Busch, diesem Menschenfresser.
 
-      Mit atemberaubender Präzision zeichnet Charles Courtin, 1884 in Blida geboren und gestützt auf seine lange Erfahrung als Verwalter, in La brousse qui mangea l'homme den komplexen Mikrokosmos dieser balzacschen Kolonialkomödie, die schnell in eine Tragödie umschlägt.
+      Mit atemberaubender Präzision zeichnet uns Charles Courtin, 1884 in Blida geboren und gestützt auf seine lange Erfahrung als Kolonialverwaltungsbeamter, in La brousse qui mangea l'homme den komplexen Mikrokosmos dieser Balzac'schen „Kolonialkomödie“, die rasch in eine Tragödie umschlägt.
 
-      Dieser erste algerianistische Roman von Courtin ist wahrer als jede historische oder soziologische Analyse, ohne dabei seinen beeindruckenden ästhetischen Wert zu verlieren. Seine Hauptqualität besteht jedoch darin, die jeweiligen Mentalitäten aller Protagonisten mit Genauigkeit und Objektivität darzulegen und zu analysieren.
+      Dieser erste algerianistische Roman von Courtin ist weitaus wahrer als jede historische oder soziologische Analyse, ohne dabei seinen beeindruckenden ästhetischen Wert einzubüßen. Seine größte Qualität besteht jedoch darin, die jeweiligen Mentalitäten aller Protagonisten mit Treffsicherheit und Objektivität darzulegen und zu analysieren.
 
-      Mit dem Vorwort des Romans Du sang sur la dune (1942) von Charles Courtin
+      Mit dem Vorwort zum Roman Du sang sur la dune (1942) von Charles Courtin
 
-      Notizen und Kommentare von Wolf Albes
-    original: false
+      Anmerkungen und Kommentare von Wolf Albes
+    machineTranslated: true
   en:
     text: |-
       ### Charles Courtin, Algerianist novelist
 
-      Seduced by the panegyric of Algeria, Prosper Duroux, a mediocre and narrow-minded peasant, left his native Provence in 1914 to settle with his mother on a farm near Raspail, in the austerity of the high plateaus. There lives the Berber tribe of the Ouled Yahia, the Chaouia, once driven from their southern pastures by other tribes and who in turn occupied this desert as far as the eye can see on the Algerian-Tunisian border.
+      Seduced by panegyrics to Algeria, Prosper Duroux, a mediocre and narrow-minded peasant, leaves his native Provence in 1914 to settle with his mother on a farm near Raspail, in the austerity of the high plateaus. There lives the Berber tribe of the Ouled Yahia, the Chaouia, who were driven long ago from their southern pastures by other tribes and in turn occupied this boundless desert in the Algerian-Tunisian borderlands.
 
-      They strive by all means to drive the colonists, these new infidel intruders, out of the Land of Islam, aided by their ally: the bush, this man-eater.
+      They strive relentlessly by every means to drive the settlers, these new infidel intruders, out of the Land of Islam, aided by their ally: the bush, that devourer of men.
 
-      With breathtaking precision, Charles Courtin, born in Blida in 1884 and drawing on his long experience as an administrator, paints for us in La brousse qui mangea l'homme the complex microcosm of this Balzacian Colonial Comedy which quickly turns into a tragedy.
+      With breathtaking precision, Charles Courtin, born in Blida in 1884 and drawing on his long experience as a colonial administrator, paints for us in La brousse qui mangea l'homme the complex microcosm of this Balzacian Colonial Comedy, which quickly turns into tragedy.
 
-      This first Algerianist novel by Courtin is much more true than any historical or sociological analysis, without losing its impressive aesthetic value. Its main quality is nevertheless to expose and analyze with accuracy and objectivity the respective mentalities of all the protagonists.
+      This first Algerianist novel by Courtin is far truer than any historical or sociological analysis, without losing any of its impressive aesthetic value. Its foremost quality, however, lies in presenting and analyzing with discernment and objectivity the respective mentalities of all the protagonists.
 
       With the foreword to the novel Du sang sur la dune (1942) by Charles Courtin
 
-      Notes and comments by Wolf Albes
-    original: false
+      Notes and commentary by Wolf Albes
+    machineTranslated: true
   fr:
     text: |-
       ### Charles Courtin, romancier algérianiste
@@ -60,6 +60,6 @@ description:
       Avec l’avant-propos du roman Du sang sur la dune (1942) de Charles Courtin
 
       Notes et commentaires de Wolf Albes
-    original: true
+    machineTranslated: false
 downloads: null
 ---

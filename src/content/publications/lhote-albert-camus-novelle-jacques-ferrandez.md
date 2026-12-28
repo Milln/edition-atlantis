@@ -60,100 +60,100 @@ description:
       d) Grammatikübungen zu gérondif/participe présent u. a. m.
 
       120 Seiten.
-    original: true
+    machineTranslated: false
   en:
     text: |-
       ### Free Shipping
 
-      When ordering on account via contact@editionatlantis.de, shipping is free.
+      Shipping is free when ordering on account via contact@editionatlantis.de.
 
-      ### Regarding the Goal of this Guide
+      ### Purpose of This Teacher's Guide
 
-      Our intention is to provide teachers and students with well-founded, compact, and methodologically diverse materials for exploring the short story L'Hôte.
+      Our aim is to provide both teachers and students with well-founded, compact, and methodologically varied materials for studying the short story L'Hôte.
 
-      Recreated comic vignettes allow for a visually appealing exploration of the central themes: thus, the errors and questionable gaps in the comic are utilized alongside its grandiose achievements for the interpretation of the short story.
+      Redrawn comic panels allow for a visually engaging exploration of the central themes: both the errors and questionable omissions in the graphic novel adaptation and its brilliant achievements are thus harnessed for interpreting the short story.
 
-      Additionally, text variants from earlier versions of the short story (which was written between 1952 and 1957) are included as support, thereby familiarizing students with text-critical procedures.
+      In addition, textual variants from earlier drafts of the short story (written between 1952 and 1957) are integrated as a study aid, thereby introducing students to the methods of textual criticism.
 
       ### A Multimedia DVD
 
-      On the DVD, you will find all work and results sheets as well as numerous supplementary texts (and, of course, the respective transcribed texts of the film clips) as PDF and WORD files.
+      The DVD contains all worksheets and answer keys as well as numerous supplementary texts (and, naturally, full transcripts of the film excerpts) as PDF and WORD files.
 
-      Excerpts from two documentaries by filmmaker Jean-Pierre Lledo (Algérie, histoires à ne pas dire... and Grand-Père a tué deux colons) shed light on the massacre of the European civilian population organized by Algerian nationalists in El Halia (Philippeville) on August 20, 1955, as well as the failed uprising of May 8, 1945, in North Constantinois, which is alluded to in the short story, although its plot (according to the information in the text) is set in 1946.
+      Excerpts from two documentaries by filmmaker Jean-Pierre Lledo (Algérie, histoires à ne pas dire... and Grand-Père a tué deux colons) shed light on the massacre of the European civilian population organized by Algerian nationalists at El Halia (Philippeville) on August 20, 1955, as well as the failed uprising of May 8, 1945, in the northern Constantinois—alluded to in the short story even though its plot (according to clues in the text itself) is set in 1946.
 
-      Several sequences from Les Oliviers de la Justice (by James Blue and Jean Pélégri, 1962, based on the novel of the same name published by Gallimard in 1959), the only feature film shot on original locations (Algiers, Sidi-Moussa) during the Algerian War in 1961/1962, provide further unique authentic testimonies.
+      Several sequences from Les Oliviers de la Justice (by James Blue and Jean Pélégri, 1962, adapted from Jean Pélégri's novel of the same name published by Gallimard in 1959), the only feature film shot on location (Algiers, Sidi-Moussa) during the Algerian War in 1961/1962, offer further unique authentic testimonies.
 
-      ### The Socio-Cultural Tension of L'Hôte
+      ### The Sociocultural Tensions Surrounding L'Hôte
 
-      Additionally, the socio-cultural and political tension of Algérie française is highlighted, as only a precise knowledge of this allows for an adequate, text-based interpretation of the short story - apart from speculations and fantasies that are groundless or even explicitly denied by the narrator.
+      Furthermore, the complex sociocultural and political tensions of Algérie française are illuminated, since only a precise understanding of this background enables a sound, close reading of the short story—free from groundless speculations and flights of fancy that are unsupported or even explicitly contradicted by the narrator.
 
-      This information is intended not only as an extension of knowledge and competence for teachers and students but also as a basis for specialized and seminar papers, for which a separate catalog of topics with processing suggestions is offered.
+      This material is designed not only to broaden the knowledge and skills of teachers and students, but also to serve as a foundation for student research and seminar papers, for which a dedicated catalog of topics with suggested approaches is provided.
 
-      This guide, as well as the study on the colonial context of the short story published in 2014 (Wolf Albes: "L'Hôte". La nouvelle d'Albert Camus et la bande dessinée de Jacques Ferrandez dans le contexte colonial, Edition Atlantis), provides the reader with extensive authentic materials and analyses.
+      Both this teacher's guide and the 2014 study on the colonial context of the short story (Wolf Albes: "L'Hôte". La nouvelle d'Albert Camus et la bande dessinée de Jacques Ferrandez dans le contexte colonial, Edition Atlantis) equip the reader with rich authentic materials and analyses.
 
-      ### Contents
+      ### Selected Contents
 
-      - Short story versus comic: critical comparison on 11 color pages;
-      - The tragedy structure of the short story; 2 color pages (short story and comic structure);
-      - 12 multifunctional, methodologically diverse (illustrated) worksheets with detailed solution suggestions;
-      - Over a dozen illustrated learning objective checks with variants and extensive expectation horizons;
-      - Supplementary drawings by Jacques Ferrandez and impulses for developing supplementary suggestions for the comic;
-      - "Cherchez l'erreur" on central themes and aspects;
+      - Short story versus graphic novel: critical comparison across 11 color pages;
+      - The tragic structure of the short story; 2 color pages (structure of the short story and of the comic);
+      - 12 multifunctional (illustrated) worksheets adaptable to diverse teaching methods, with detailed model answers;
+      - Over a dozen illustrated assessments with variants and comprehensive marking rubrics;
+      - Supplementary drawings by Jacques Ferrandez and prompts for developing proposed additions to the comic;
+      - "Cherchez l'erreur" exercises on central themes and aspects;
       - Further helpful materials, including:
 
-      a) Transcriptions of the 25 film sequences with explanations;
-      b) Thematic short analyses, résumés, commentaires;
-      c) Vocabulary explanations (chronological + alphabetical);
-      d) Grammar exercises on gérondif/participe présent, etc.
+      a) Transcriptions of the 25 film sequences with commentary;
+      b) Short thematic analyses, résumés, commentaires;
+      c) Vocabulary notes (chronological + alphabetical);
+      d) Grammar exercises on gérondif/participe présent, and much more.
 
       120 pages.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Livraison gratuite
 
       Pour toute commande sur facture via contact@editionatlantis.de, la livraison est gratuite.
 
-      ### Objectif de ce guide
+      ### Objectif de ce guide pédagogique
 
-      Notre intention est de fournir aux enseignants et aux élèves des supports fondés, compacts et méthodiquement variés pour l'étude de la nouvelle L'Hôte.
+      Notre intention est de mettre à la disposition des enseignants comme des élèves des supports solides, compacts et variés dans leurs approches pédagogiques pour l'étude de la nouvelle L'Hôte.
 
-      Des vignettes de bande dessinée redessinées permettent une approche visuellement attrayante des thèmes centraux : ainsi, les erreurs et les lacunes discutables dans la bande dessinée, tout comme ses prouesses, sont exploitées pour l'interprétation de la nouvelle.
+      Des vignettes redessinées de la bande dessinée permettent d'aborder de manière visuellement attrayante les thèmes centraux : les erreurs et les lacunes discutables de la BD, tout comme ses remarquables réussites, sont ainsi mises à profit pour l'interprétation de la nouvelle.
 
-      De plus, des variantes textuelles des versions antérieures de la nouvelle (écrite entre 1952 et 1957) sont intégrées comme aide, familiarisant ainsi les élèves avec les procédés de critique textuelle.
+      De plus, des variantes textuelles issues de versions antérieures de la nouvelle (rédigée entre 1952 et 1957) sont intégrées à titre d'appui, familiarisant ainsi les élèves avec les méthodes de la critique textuelle.
 
       ### Un DVD multimédia
 
-      Sur le DVD, vous trouverez toutes les fiches de travail et de résultats ainsi que de nombreux textes complémentaires (et naturellement les textes transcrits des extraits de films) au format PDF et WORD.
+      Le DVD rassemble toutes les fiches de travail et leurs corrigés ainsi que de nombreux textes complémentaires (et bien sûr les transcriptions des extraits de films correspondants) aux formats PDF et WORD.
 
-      Des extraits de deux documentaires du cinéaste Jean-Pierre Lledo (Algérie, histoires à ne pas dire... et Grand-Père a tué deux colons) mettent en lumière le massacre de la population civile européenne organisé par les nationalistes algériens à El Halia (Philippeville) le 20 août 1955, ainsi que l'insurrection manquée du 8 mai 1945 dans le Nord-Constantinois, évoquée dans la nouvelle, bien que son intrigue (selon les indications du texte) se déroule en 1946.
+      Des extraits de deux documentaires du cinéaste Jean-Pierre Lledo (Algérie, histoires à ne pas dire... et Grand-Père a tué deux colons) éclairent le massacre de civils européens organisé par les nationalistes algériens à El Halia (Philippeville) le 20 août 1955, ainsi que le soulèvement manqué du 8 mai 1945 dans le Nord-Constantinois, auquel la nouvelle fait allusion bien que son action (selon les indications du texte même) se situe en 1946.
 
-      Plusieurs séquences de Les Oliviers de la Justice (de James Blue et Jean Pélégri, 1962, d'après le roman éponyme publié chez Gallimard en 1959), seul long-métrage tourné sur les lieux originaux (Alger, Sidi-Moussa) pendant la guerre d'Algérie en 1961/1962, constituent d'autres témoignages authentiques uniques.
+      Plusieurs séquences du film Les Oliviers de la Justice (de James Blue et Jean Pélégri, 1962, d'après le roman éponyme de Jean Pélégri paru chez Gallimard en 1959), seul long-métrage tourné sur les lieux mêmes de l'action (Alger, Sidi-Moussa) pendant la guerre d'Algérie en 1961/1962, constituent d'autres témoignages authentiques uniques.
 
-      ### Le champ de tension socioculturel de L'Hôte
+      ### Les tensions socioculturelles autour de L'Hôte
 
-      De surcroît, le champ de tension socioculturel et politique de l'Algérie française est mis en évidence, car seule une connaissance précise de celui-ci permet une interprétation adéquate et proche du texte de la nouvelle - en dehors de spéculations et fantasmagories sans fondement, voire explicitement démenties par le narrateur.
+      Par ailleurs, les tensions socioculturelles et politiques de l'Algérie française sont mises en lumière, car seule leur connaissance précise permet une interprétation pertinente et fidèle au texte de la nouvelle – loin des spéculations et élucubrations sans fondement, voire explicitement démenties par le narrateur.
 
-      Ces informations sont destinées non seulement à enrichir les connaissances et compétences des enseignants et des élèves, mais aussi à servir de base aux travaux dirigés et séminaires, pour lesquels un catalogue spécifique de sujets avec des propositions de traitement est proposé.
+      Ces informations visent non seulement à approfondir les connaissances et compétences des enseignants et des élèves, mais aussi à servir de base à des travaux de recherche et dossiers d'étude scolaires, pour lesquels un catalogue spécifique de sujets assorti de pistes de traitement est proposé.
 
-      Ce guide, tout comme l'étude parue en 2014 sur le contexte colonial de la nouvelle (Wolf Albes: "L'Hôte". La nouvelle d'Albert Camus et la bande dessinée de Jacques Ferrandez dans le contexte colonial, Edition Atlantis), met à la disposition du lecteur des matériaux et analyses authentiques exhaustifs.
+      Ce guide pédagogique, tout comme l'étude déjà parue en 2014 sur le contexte colonial de la nouvelle (Wolf Albes : "L'Hôte". La nouvelle d'Albert Camus et la bande dessinée de Jacques Ferrandez dans le contexte colonial, Edition Atlantis), met à la disposition du lecteur de riches matériaux authentiques et analyses.
 
-      ### Contenu
+      ### Aperçu du contenu
 
-      - Nouvelle contre bande dessinée : comparaison critique sur 11 pages couleur ;
-      - La structure tragique de la nouvelle ; 2 pages couleur (structure de la nouvelle et de la bande dessinée) ;
-      - 12 fiches de travail (illustrées) multifonctionnelles et exploitables de manière méthodiquement variée, avec des corrigés détaillés ;
-      - Plus d'une douzaine de contrôles d'objectifs d'apprentissage illustrés avec variantes et horizon d'attente étendu ;
-      - Dessins complémentaires de Jacques Ferrandez et impulsions pour l'élaboration de suggestions supplémentaires pour la bande dessinée ;
-      - "Cherchez l'erreur" sur les thèmes et aspects centraux ;
-      - Autres matériaux utiles, entre autres :
+      - Nouvelle face à la bande dessinée : comparaison critique sur 11 pages en couleurs ;
+      - La structure tragique de la nouvelle ; 2 pages en couleurs (structure de la nouvelle et de la BD) ;
+      - 12 fiches de travail (illustrées) polyvalentes, exploitables selon des démarches pédagogiques variées, avec propositions de corrigés détaillées ;
+      - Plus d'une douzaine d'évaluations illustrées avec variantes et barèmes/attentes détaillés ;
+      - Dessins complémentaires de Jacques Ferrandez et pistes pour élaborer des propositions d'ajouts à la BD ;
+      - "Cherchez l'erreur" portant sur les thèmes et aspects centraux ;
+      - Autres supports utiles, parmi lesquels :
 
-      a) Transcriptions des 25 séquences filmées avec explications ;
-      b) Analyses thématiques courtes, résumés, commentaires ;
-      c) Explications de vocabulaire (chronologiques et alphabétiques) ;
+      a) Transcriptions des 25 séquences filmées avec notes explicatives ;
+      b) Courtes analyses thématiques, résumés, commentaires ;
+      c) Explications de vocabulaire (chronologiques + alphabétiques) ;
       d) Exercices de grammaire sur le gérondif/participe présent, etc.
 
       120 pages.
-    original: false
+    machineTranslated: true
 downloads: null
 ---

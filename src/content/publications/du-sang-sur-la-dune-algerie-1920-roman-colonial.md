@@ -17,38 +17,38 @@ description:
     text: |-
       ### Die Stellung der Frau in der muslimischen Gesellschaft
 
-      > Dîb sah wieder den geschmeidigen Körper, den an der Brust der Bernstein der Brüste köstlich wölbte. Plötzlich entflammte ihn eine Flamme des Verlangens. Den Kuss von Mériem spürte er plötzlich mit seinem pfeffrigen Geschmack auf seinen Lippen. Wenn sie ihre Arme um seine Taille schlang, war er bereit, in Ohnmacht zu fallen, so sehr wartete er ungeduldig auf die liebliche Ekstase.
+      > Dîb sah wieder den geschmeidig wogenden Körper vor sich, auf dessen Brust sich der Bernstein der Brüste köstlich wölbte. Jäh setzte ihn eine Flamme des Verlangens in Brand. Mériems Kuss – plötzlich spürte er dessen pfeffrigen Geschmack auf seinen Lippen. Wenn sie ihre Arme um seine Taille schlang, war er einer Ohnmacht nahe, so ungeduldig sehnte er die Ekstase der Liebe herbei.
       >
-      > Sie war es, die ihn das Vergnügen lehrte. Sie behandelte ihn wie einen Heranwachsenden, der seine Initiation noch nicht beendet hatte. Dann war sie ernst wie eine Priesterin der Wollust. Die Umarmung wurde zu einer Art Ritus, dessen Geheimnis sie nur nach und nach enthüllte. Sie brachte eine düstere Leidenschaft in dieses Spiel, das sie langsam zur Ohnmacht führte.
+      > Sie war es, die ihn die Lust lehrte. Sie behandelte ihn wie einen Heranwachsenden, der seine Initiation noch nicht abgeschlossen hat. Dann war sie feierlich ernst wie eine Priesterin der Wollust. Die Umarmung wurde zu einer Art Ritus, dessen Geheimnis sie nur nach und nach preisgab. Sie legte eine dunkle Glut in dieses Spiel, das sie selbst langsam bis zur wollüstigen Ohnmacht führte.
       >
-      > Im Morgengrauen erwachte er, unfähig, eine Geste zu machen, müder, als wäre er einen ganzen Tag in der Sonne durch die immense Monotonie der Dünen gewandert. Sie lachte, ihn kraftlos auf dem Bett liegen zu sehen. Zweifellos kostete sie so verwirrt eine Revanche der Frau des Islam aus, glücklich, ihrerseits das Männchen zu dominieren.
+      > Im Morgengrauen erwachte er, unfähig, sich zu rühren, erschöpfter, als wäre er einen ganzen Tag in der Sonne durch die endlose Eintönigkeit der Dünen gewandert. Sie lachte, als sie ihn kraftlos auf dem Lager ausgestreckt sah. Wohl kostete sie so, dunkel und unbewusst, ihre Genugtuung als Frau des Islam aus – glücklich, nun ihrerseits den Mann zu beherrschen.
 
-      Mit dieser Verbindung zwischen dem Kameltreiber Dîb und Mériem, einer schönen und angesehenen Tänzerin aus dem Stamm der Ouled-Naïl, beginnt eine wahre Tragödie. Agha Senouci, Mériems gewalttätiger und grausamer Herr, lässt seinen Rivalen ermorden. Um ihren Liebhaber zu rächen, verführt Mériem Si Otmane, den Sohn des Marabouts der Ouled-Amor.
+      Mit dieser Verbindung zwischen dem Kameltreiber Dîb und Mériem, einer schönen und hochangesehenen Tänzerin aus dem Stamm der Ouled-Naïl, beginnt eine wahre Tragödie. Agha Senouci, Mériems gewalttätiger und grausamer Herr, lässt seinen Rivalen ermorden. Um ihren Geliebten zu rächen, verführt Mériem Si Otmane, den Sohn des Marabouts der Ouled-Amor.
 
-      Es wird wieder Blut auf der Düne sein.
+      Wieder wird es „Blut auf der Düne“ geben…
 
       Anmerkungen von Wolf Albes
 
-      Neuauflage der Originalausgabe von 1942 (Éditions Baconnier Frères, Algier): Du sang sur la dune
-    original: false
+      Neuauflage der Originalausgabe von 1942 (Éditions Baconnier Frères, Algier): Du sang… sur la dune…
+    machineTranslated: true
   en:
     text: |-
-      ### The condition of women in Muslim society
+      ### The status of women in Muslim society
 
-      > Dîb saw again the undulating body, deliciously swelled at the chest by the amber of her breasts. Suddenly, a flame of desire kindled within him. He suddenly felt the peppery taste of Mériem's kiss on his lips. When she wrapped her arms around his waist, he was ready to swoon, so much did he wait impatiently for the amorous ecstasy.
+      > Dîb saw once more the undulating body, its bosom deliciously swelled by the amber of the breasts. Suddenly, a flame of desire set him ablaze. Mériem's kiss—all at once he felt its peppery taste upon his lips. Whenever she twined her arms around his waist, he was on the verge of swooning, so impatiently did he await the amorous ecstasy.
       >
-      > It was she who taught him pleasure. She treated him like an adolescent who had not yet finished his initiation. Then she was grave like a priestess of sensuality. The embrace became a kind of rite of which she revealed the secret only little by little. She brought a dark ardor to this game that led her slowly to swooning.
+      > It was she who taught him pleasure. She treated him like an adolescent who has not yet completed his initiation. Then she grew solemn as a priestess of voluptuousness. Their embrace became a kind of rite whose secret she yielded only little by little. She brought a dark ardor to this game that slowly led her to an ecstatic swoon.
       >
-      > At dawn, he would wake up unable to make a move, more weary than from having walked all day in the sun, in the immense monotony of the dunes. She laughed to see him lying powerless on the bed. No doubt she thus savored, in a confused way, a revenge as a female of Islam, happy to dominate the male in her turn.
+      > At dawn, he would wake unable to make a move, more weary than if he had trudged all day beneath the sun through the vast monotony of the dunes. She would laugh to see him stretched out powerless upon the bed. Doubtless she thus dimly savored the revenge of a female of Islam, happy to dominate the male in her turn.
 
-      It is through this liaison between the camel driver Dîb and Mériem, a beautiful and prestigious dancer from the Ouled-Naïl tribe, that a true tragedy begins. Agha Senouci, Mériem's violent and cruel master, will have his rival assassinated. To avenge her lover, Mériem will seduce Si Otmane, son of the marabout of the Ouled-Amor.
+      It is with this liaison between the camel driver Dîb and Mériem, a beautiful and celebrated dancer from the Ouled-Naïl tribe, that a true tragedy begins. Agha Senouci, Mériem's violent and cruel master, has his rival assassinated. To avenge her lover, Mériem seduces Si Otmane, son of the marabout of the Ouled-Amor.
 
-      There will be blood on the dune once again.
+      Once again, there will be "blood on the dune"…
 
       Notes by Wolf Albes
 
-      Reissue of the original 1942 edition (Éditions Baconnier Frères, Algiers): Du sang sur la dune
-    original: false
+      Reissue of the original 1942 edition (Éditions Baconnier Frères, Algiers): Du sang… sur la dune…
+    machineTranslated: true
   fr:
     text: |-
       ### La condition de la femme dans la société musulmane
@@ -66,6 +66,6 @@ description:
       Notes de Wolf Albes
 
       Réédition de l'édition originale de 1942 (Éditions Baconnier Frères, Alger) : Du sang… sur la dune…
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -20,11 +20,11 @@ description:
 
       Maurice Allais: „Sind wir nicht doch Kriminelle?“
 
-      Hätten das Im-Stich-Lassen, der Exodus und das Massaker an den Harkis wie in einem Drama, bei dem das Ende ja immer ungewiss ist, vermieden werden können? Oder waren diese Vorgänge aufgrund der kolonialen Situation unvermeidlich – wie in einer antiken Tragödie, in der das Schicksal von Anfang an unabwendbar ist: alea jacta est?
+      Hätten die Aufgabe Algeriens, der Exodus und das Massaker an den Harkis wie in einem Drama, bei dem das Ende ja immer ungewiss ist, vermieden werden können? Oder waren diese Vorgänge aufgrund der kolonialen Situation unvermeidlich – wie in einer antiken Tragödie, in der das Schicksal von Anfang an unabwendbar ist: alea jacta est?
 
       ### "Sind wir nicht doch Kriminelle?" Die französische Presse im Jahr 1962
 
-      Dieser erste Teil mit der Analyse der Zeitschriften "Libération", "L'Express", "France Observateur" und "Les Temps modernes" einerseits sowie "Le Monde", "Le Figaro", "Paris Match", "L'Aurore" und "Combat", aber auch "La Nation française" und "L'Esprit public" andererseits, ist voller Überraschungen.
+      Dieser erste Teil, mit der Analyse der Zeitschriften "Libération", "L'Express", "France Observateur" und "Les Temps modernes" einerseits sowie "Le Monde", "Le Figaro", "Paris Match", "L'Aurore" und "Combat", aber auch "La Nation française" und "L'Esprit public" andererseits, ist voller Überraschungen.
 
       Wie hat die zeitgenössische französische Presse ihre Leser über die Harkis informiert? Hat sie sich für sie eingesetzt? Oder hat sie alles, was sie betraf, verschwiegen und unter den Teppich gekehrt – obwohl die Journalisten genau wussten, was geschah? Waren sie also für das furchtbare Schicksal der Harkis mitverantwortlich? War dies etwa ein Fall von unterlassener Hilfeleistung?
 
@@ -36,32 +36,32 @@ description:
 
       ### Der "stille Kampf" geht weiter
 
-      Im letzten Teil versuchen Hafida Chabi und Wolf Albes in mehreren Interviews Hafida Chabis Werk "Un combat tranquille" ("Ein stiller Kampf", 2022) fortzuschreiben, es um zahlreiche Facetten zu ergänzen und neue Horizonte zu eröffnen und damit die Geschichte der Harkis, wie sie sich in den Rezensionen widerspiegelt, besser zu vermitteln.
-    original: false
+      Im letzten Teil versuchen Hafida Chabi und Wolf Albes in mehreren Interviews, Hafida Chabis Werk "Un combat tranquille" ("Ein stiller Kampf", 2022) fortzuschreiben, es um zahlreiche Facetten zu ergänzen und neue Horizonte zu eröffnen und damit die Geschichte der Harkis, wie sie sich in den Rezensionen widerspiegelt, besser zu vermitteln.
+    machineTranslated: false
   en:
     text: |-
       ### Hafida Chabi and Wolf Albes present Les Harkis. Drame ou tragédie ?
 
       Maurice Allais: "Could we be criminals?"
 
-      Could the abandonment, the exodus, and the massacre of the Harkis have been avoided as in a drama, where the ending is always uncertain? Or were they inevitable due to the colonial situation, as in an ancient tragedy, where, from the very beginning, fate is inescapable: alea jacta est?
+      Could the abandonment, the exodus, and the massacre of the Harkis have been avoided, as in a drama, where the outcome is always uncertain? Or were they inevitable because of the colonial situation, as in an ancient tragedy, where, from the very outset, fate is inescapable: alea jacta est?
 
-      ### "Could we be criminals?" The metropolitan press in 1962
+      ### "Could we be criminals?" The mainland French press in 1962
 
-      This first part, with the analysis of the periodicals "Libération", "L'Express", "France Observateur" and "Les Temps modernes" on one side, as well as "Le Monde", "Le Figaro", "Paris Match", "L'Aurore" and "Combat", but also "La Nation française" and "L'Esprit public" on the other, is full of surprises.
+      This first part—analyzing the periodicals "Libération", "L'Express", "France Observateur", and "Les Temps modernes" on the one hand, and "Le Monde", "Le Figaro", "Paris Match", "L'Aurore", and "Combat", as well as "La Nation française" and "L'Esprit public" on the other—is full of surprises.
 
-      How did the metropolitan press inform its readers about the Harkis? Did it commit to them? Or did it pass over in silence everything that concerned them – knowing that the journalists were perfectly aware of what was happening? Were they therefore also responsible for their misfortune, a case of failure to assist a person in danger?
+      How did the mainland French press inform its readers about the Harkis? Did it take a stand on their behalf? Or did it pass over in silence everything concerning them – even though the journalists were fully aware of what was happening? Might they therefore also share responsibility for their plight—a case of failing to assist persons in peril?
 
-      Or, to quote Maurice Allais, 1988 Nobel Prize winner and ardent defender of the Harkis in "Combat": "Could we be criminals?"
+      Or, to quote Maurice Allais, 1988 Nobel laureate and ardent defender of the Harkis in "Combat": "Could we be criminals?"
 
-      ### About one hundred reading notes
+      ### Around one hundred critical reviews
 
-      In the second part, the reader will find about one hundred reading notes on stories, novels, testimonies, analyses, as well as comics, films, and plays that constitute a preliminary assessment in this field which – of course – cannot be exhaustive.
+      In the second part, the reader will find around one hundred reviews of accounts, novels, eyewitness testimonies, and historical or political analyses, as well as graphic novels, films, and plays—constituting a preliminary stocktaking in this field which, of course, makes no claim to be exhaustive.
 
-      ### The "quiet fight" continues
+      ### The "quiet struggle" continues
 
-      In the last part, through several interviews, Hafida Chabi and Wolf Albes, while completing the testimony of "Un combat tranquille" (2022), try to open new horizons to better understand and transmit the history of the Harkis as it is reflected in the reading notes.
-    original: false
+      In the final part, across several interviews, Hafida Chabi and Wolf Albes build upon the testimony of "Un combat tranquille" (2022), seeking to open up new horizons so as to better understand and pass on the history of the Harkis as reflected in these reviews.
+    machineTranslated: true
   fr:
     text: |-
       ### Hafida Chabi et Wolf Albes présentent Les Harkis. Drame ou tragédie ?
@@ -85,6 +85,6 @@ description:
       ### Le « combat tranquille » continue
 
       Dans la dernière partie, dans plusieurs entretiens, Hafida Chabi et Wolf Albes, tout en complétant le témoignage d'« Un combat tranquille » (2022), essaient d'ouvrir de nouveaux horizons pour mieux comprendre et transmettre l'histoire des harkis telle qu'elle se reflète dans les notes de lecture.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

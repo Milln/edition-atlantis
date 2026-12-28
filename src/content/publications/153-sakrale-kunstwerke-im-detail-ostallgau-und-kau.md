@@ -26,34 +26,34 @@ description:
       Denn alle hier beschriebenen Werke sind von kunsthistorischer Bedeutung. Meist gibt es zu ihnen eine lesenswerte Geschichte zu erzählen oder theologische Hintergründe zu erläutern, um ihre "Botschaft" besser verstehen zu können.
 
       Seine Texte sind auch für "blutige Laien" verständlich. Sie geben Anstöße und laden den Betrachter zum Innehalten und Nachdenken ein. Auch um sich sein eigenes "Bild vom Bild" zu machen.
-    original: true
+    machineTranslated: false
   en:
     text: |-
       ### 153 Artworks?
 
       Peter pulled 153 large fish ashore from the Sea of Galilee with his net, which is to say "a great many."
 
-      This is why Herbert Wittmann has "fished" a nearly equal number of artworks from the churches and chapels of our region to present them to us—in much greater detail than in his successful church guide Ostallgäu and Kaufbeuren: from buildings and altars to Marian images, crosses, and monstrances, through to pew ends and works of Passion art.
+      This is why Herbert Wittmann has "fished" a nearly equal number of artworks from the churches and chapels of our region to present them to us—in much greater detail than in his successful church guide to Ostallgäu and Kaufbeuren: from church buildings and altars to Marian images, crosses, and monstrances, right through to carved pew ends and works of Passion art.
 
-      In this fascinating picture and reading book, he takes us on a journey full of amazing discoveries. His more than 500 brilliant photos create a "desire for the church" and for those precious treasures of our Allgäu homeland, which certainly do not need to fear comparison with their often more famous counterparts in other regions.
+      In this fascinating volume—made as much for viewing as for reading—he takes us on a journey full of astonishing discoveries. His more than 500 brilliant photographs awaken an "appetite for church," for those precious treasures of our Allgäu homeland that have no reason to shy away from comparison with their often more famous counterparts elsewhere.
 
-      For all the works described here are of art-historical significance. Most have an interesting story to tell or theological backgrounds to explain in order to better understand their "message."
+      For all the works described here are of art-historical significance. Most come with a story well worth reading or theological context to illuminate so that we can better understand their "message."
 
-      His texts are also understandable for "complete novices." They provide impulses and invite the viewer to pause and reflect, as well as to form their own "image of the image."
-    original: false
+      His texts are accessible even to "complete novices." They offer food for thought and invite the beholder to pause and reflect—and to form their own "picture of the picture."
+    machineTranslated: true
   fr:
     text: |-
       ### 153 œuvres d'art ?
 
-      Pierre a ramené 153 gros poissons à terre depuis le lac de Génésareth avec son filet, soit "un très grand nombre".
+      Avec son filet, Pierre a ramené à terre 153 gros poissons du lac de Génésareth, autrement dit "un très grand nombre".
 
-      C'est pourquoi Herbert Wittmann a "pêché" un nombre presque équivalent d'œuvres d'art dans les églises et chapelles de notre région pour nous les présenter — de manière bien plus détaillée encore que dans son guide à succès des églises d'Ostallgäu et de Kaufbeuren : des édifices et autels aux représentations mariales, croix et ostensoirs, jusqu'aux joues de bancs et œuvres d'art de la Passion.
+      C'est pourquoi Herbert Wittmann a "pêché" un nombre presque équivalent d'œuvres d'art dans les églises et chapelles de notre région pour nous les présenter — de manière bien plus détaillée encore que dans son guide à succès des églises de l'Ostallgäu et de Kaufbeuren : des édifices et autels aux représentations mariales, croix et ostensoirs, jusqu'aux jouées de bancs et aux œuvres consacrées à la Passion.
 
-      Dans ce fascinant livre d'images et de lecture, il nous emmène dans un voyage plein de découvertes surprenantes. Ses plus de 500 photos éclatantes donnent "envie d'église", de ces trésors précieux de notre patrie de l'Allgäu qui n'ont nullement à rougir de la comparaison avec leurs semblables souvent plus célèbres d'autres contrées.
+      Dans ce fascinant ouvrage, à contempler autant qu'à lire, il nous emmène dans un voyage plein de découvertes étonnantes. Ses plus de 500 superbes photographies donnent "envie d'église", envie de ces précieux trésors de notre terre de l'Allgäu qui n'ont nullement à rougir de la comparaison avec leurs homologues souvent plus célèbres d'autres régions.
 
-      Car toutes les œuvres décrites ici revêtent une importance en histoire de l'art. La plupart du temps, il y a une histoire intéressante à raconter ou des contextes théologiques à expliquer pour mieux comprendre leur "message".
+      Car toutes les œuvres décrites ici revêtent un réel intérêt pour l'histoire de l'art. La plupart s'accompagnent d'une histoire passionnante à raconter ou d'un éclairage théologique permettant de mieux comprendre leur "message".
 
-      Ses textes sont également accessibles aux "néophytes complets". Ils donnent des impulsions et invitent l'observateur à s'arrêter et à réfléchir, ainsi qu'à se faire sa propre "image de l'image".
-    original: false
+      Ses textes sont accessibles même aux "parfaits néophytes". Ils ouvrent des pistes de réflexion et invitent celui qui regarde à s'arrêter et à méditer, mais aussi à se faire sa propre "image de l'image".
+    machineTranslated: true
 downloads: null
 ---

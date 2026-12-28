@@ -15,24 +15,24 @@ back: null
 description:
   de:
     text: |-
-      Hier entdecken Sie das Leben einer kleinen Französin, die das Schicksal nicht in einem kleinen Dorf im Jura oder in der Auvergne geboren werden ließ, sondern in einem Dorf auf der anderen Seite des Mittelmeers, in Algerien, das damals französisch war.
+      Hier entdecken Sie das Leben eines kleinen französischen Mädchens, das das Schicksal nicht in einem kleinen Dorf im Jura oder in der Auvergne zur Welt kommen ließ, sondern in einem Dorf auf der anderen Seite des Mittelmeers – in Algerien, das damals französisch war.
 
-      Die Erzählung zeichnet das Leben und den Alltag eines mutigen, turbulenten und stolzen Volkes in einem schönen Land nach, das alle Chancen hatte, friedlich und glücklich zu sein.
+      Die Erzählung schildert das Erlebte und den Alltag eines mutigen, temperamentvollen und stolzen Volkes in einem schönen Land, das alle Voraussetzungen besaß, friedlich und glücklich zu sein.
 
-      Leider sind die Hintergründe der Politik unvorhersehbar. Und die Geschichte warf diese Menschen, diese Pieds-Noirs, aus ihrem Land, mittellos und zerrissen, empört und verwaist.
+      Doch leider sind die Machenschaften hinter den Kulissen der Politik unberechenbar. Und die Geschichte warf diese Menschen, diese Pieds-Noirs, aus ihrer Heimaterde hinaus – mittellos und innerlich zerrissen, empört und verwaist.
 
-      Sie werden ihre Leiden, ihre Schmerzen, aber auch ihre Freuden und ihre Beharrlichkeit entdecken. Und ihr wiederaufgebautes Leben.
-    original: false
+      Sie werden ihren Kummer und ihre Leiden entdecken, aber auch ihre Freuden und ihre Beharrlichkeit. Und ihr neu aufgebautes Leben.
+    machineTranslated: true
   en:
     text: |-
-      Here you will discover the life of a young French girl whom destiny caused to be born, not in a small village in the Jura or Auvergne, but in a village on the other side of the Mediterranean, in Algeria, which was then French.
+      Here you will discover the life of a little French girl whom fate brought into the world not in a small village in the Jura or Auvergne, but in a village on the other side of the Mediterranean, in Algeria, which was then French.
 
-      The narrative retraces the life and daily existence of a courageous, turbulent, and proud people, in a beautiful country that had every chance to be peaceful and happy.
+      The narrative retraces the lived experience and daily life of a courageous, spirited, and proud people, in a beautiful land that had every chance of being peaceful and happy.
 
-      Alas, the underlying workings of politics are unpredictable. And history cast these men, these Pieds-Noirs, out of their land, destitute and torn, revolted and orphaned.
+      Alas, the behind-the-scenes machinations of politics are unpredictable. And History cast these people, these Pieds-Noirs, out from their homeland—destitute and torn apart, outraged and orphaned.
 
-      You will discover their sorrows, their sufferings, but also their joys and their tenacity. And their rebuilt lives.
-    original: false
+      You will discover their sorrows and their sufferings, as well as their joys and their tenacity. And their rebuilt lives.
+    machineTranslated: true
   fr:
     text: |-
       Vous découvrirez ici la vie d’une petite Française que le destin a fait naître, non pas dans un petit village du Jura ou d’Auvergne, mais dans un village de l’autre côté de la Méditerranée, en Algérie, alors française.
@@ -42,6 +42,6 @@ description:
       Hélas, les dessous de la politique sont imprévisibles. Et l’Histoire jeta ces hommes, ces Pieds-Noirs, hors de leur terre, démunis et déchirés, révoltés et orphelins.
 
       Vous découvrirez leurs peines, leurs souffrances mais aussi leurs joies et leur ténacité. Et leur vie reconstruite.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

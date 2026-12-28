@@ -20,7 +20,7 @@ description:
       Kalender für 2020 und 2021 mit 25 Gemälden von Jean Taousson (Naive Malerei, in Farbe).
 
       Format 30 cm x 21 cm (Querformat).
-    original: false
+    machineTranslated: true
   en:
     text: |-
       ### Calendar for 2020 and 2021
@@ -28,7 +28,7 @@ description:
       Calendar for 2020 and 2021 featuring 25 paintings by Jean Taousson (naïve art, in color).
 
       Format 30 cm x 21 cm (landscape).
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Calendrier pour 2020 et 2021
@@ -36,6 +36,6 @@ description:
       Calendrier pour 2020 et 2021 avec 25 tableaux de Jean Taousson (peinture naïve, en couleur).
 
       Format 30 cm x 21 cm (paysage).
-    original: true
+    machineTranslated: false
 downloads: null
 ---

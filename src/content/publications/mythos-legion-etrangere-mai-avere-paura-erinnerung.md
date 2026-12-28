@@ -30,42 +30,42 @@ description:
       > Niemals werde ich die dankbaren Blicke der Männer, Frauen und Kinder vergessen, als wir im Hexenkessel von Bangui 1996 die Viertel Straße um Straße durchkämmten, sie aus ihren Verstecken holten und vor den Rebellen in Sicherheit brachten.
       >
       > Ich glaube, es waren diese Blicke, das Bewusstsein, dass wir Legionäre eine so wichtige Mission erfüllten, die mich letztlich vor Traumata bewahrt haben."
-    original: true
+    machineTranslated: false
   en:
     text: |-
-      In 1995, Danilo Pagliaro received the coveted Képi blanc and joined the 1st Foreign Cavalry Regiment (1er REC) in Orange under his new name, Pedro Perrini. He soon departed for numerous missions in the Balkans and, most notably, in sub-Saharan Africa.
+      In 1995, Danilo Pagliaro earned the coveted Képi blanc and joined the Foreign Legion's 1st Foreign Cavalry Regiment (1er REC) in Orange under his new name, Pedro Perrini. He soon deployed on numerous missions in the Balkans and, above all, in sub-Saharan Africa.
 
-      Pagliaro's book quickly became a bestseller in Italy. Looking back on 20 years of service, he succeeded in painting an authentic, highly emotional picture of the Legion, free from foolish prejudices or distorted fantasies of violence.
+      Pagliaro's book quickly became a bestseller in Italy. Looking back on 20 years of service, he succeeded in painting an authentic, deeply emotional portrait of the Legion, far removed from foolish prejudices or warped fantasies of violence.
 
-      Hilarious and deeply moving anecdotes immerse the reader in a roller coaster of emotions.
+      Hilarious and deeply moving anecdotes plunge the reader time and again into an emotional roller coaster.
 
-      > "I am often asked if I suffer from trauma. Indeed, I have seen things of unimaginable brutality, about which true legionnaires, real soldiers, never speak, and which I have deliberately excluded from this book.
+      > "I am often asked whether I suffer from trauma. Indeed, I have witnessed things of unimaginable brutality—things of which true legionnaires, real soldiers, never speak, however, and which I have deliberately left out of this book.
       >
-      > Such things are not talked about. It is simply not done.
+      > You don't talk about such things. It simply isn't done.
       >
-      > After the initial shock, one recovers quickly, because my comrades and I were sent there precisely to put an end to this barbarity.
+      > After the initial shock, you quickly pull yourself together, for it was precisely to put an end to this barbarity that my comrades and I had been sent out there.
       >
-      > I will never forget the grateful looks of the men, women, and children when we combed through the neighborhoods street by street in the hell of Bangui in 1996, pulling them from their hiding places and bringing them to safety from the rebels.
+      > I will never forget the grateful looks in the eyes of the men, women, and children when, in the cauldron of Bangui in 1996, we combed through the neighborhoods street by street, bringing them out of their hiding places and leading them to safety from the rebels.
       >
-      > I believe it was these looks, the realization that we legionnaires were fulfilling such an important mission, that ultimately saved me from trauma."
-    original: false
+      > I believe it was those looks, the awareness that we legionnaires were fulfilling so vital a mission, that ultimately spared me from trauma."
+    machineTranslated: true
   fr:
     text: |-
-      En 1995, Danilo Pagliaro reçoit le convoité Képi blanc et rejoint le 1er Régiment étranger de cavalerie (1er REC) à Orange sous son nouveau nom, Pedro Perrini. Il part bientôt pour de nombreuses missions dans les Balkans et surtout en Afrique subsaharienne.
+      En 1995, Danilo Pagliaro reçoit le tant convoité képi blanc et rejoint, sous son nouveau nom de Pedro Perrini, le 1er Régiment étranger de cavalerie (1er REC) à Orange. Il part bientôt pour de nombreuses missions dans les Balkans et surtout en Afrique noire.
 
-      Le livre de Pagliaro est rapidement devenu un best-seller en Italie. Avec le recul sur 20 années de service, il a réussi à dresser un portrait authentique et très émotionnel de la Légion, loin des préjugés stupides ou des fantasmes de violence tordus.
+      Le livre de Pagliaro s'est rapidement hissé au rang de best-seller en Italie. Revenant sur vingt années de service, il parvient à dresser un portrait authentique et très émouvant de la Légion, bien loin des préjugés ineptes ou des fantasmes morbides de violence.
 
-      Des anecdotes hilarantes et profondément émouvantes plongent le lecteur dans un tourbillon d'émotions.
+      Des anecdotes tantôt hilarantes, tantôt bouleversantes font passer sans cesse le lecteur par toutes les émotions.
 
-      > "On me demande souvent si je souffre de traumatismes. En effet, j'ai vu des choses d'une brutalité inimaginable dont les vrais légionnaires, les vrais soldats, ne parlent jamais et que j'ai délibérément exclues de ce livre.
+      > "On me demande souvent si je souffre de traumatismes. J'ai effectivement vu des choses d'une brutalité inimaginable, dont toutefois les vrais légionnaires, les vrais soldats, ne parlent jamais et que j'ai délibérément écartées de ce livre.
       >
-      > On ne raconte pas de telles choses. Cela ne se fait pas.
+      > Ces choses-là, on ne les raconte pas. Cela ne se fait pas.
       >
-      > Après le premier choc, on se ressaisit vite, car c'était justement pour mettre fin à cette barbarie que mes camarades et moi avions été envoyés.
+      > Après le premier choc, on reprend d'ailleurs vite ses esprits, car c'était précisément pour mettre fin à cette barbarie que mes camarades et moi avions été envoyés là-bas.
       >
-      > Je n'oublierai jamais les regards reconnaissants des hommes, des femmes et des enfants lorsque nous avons ratissé les quartiers rue par rue dans le chaos de Bangui en 1996, les sortant de leurs cachettes pour les mettre à l'abri des rebelles.
+      > Je n'oublierai jamais les regards reconnaissants des hommes, des femmes et des enfants lorsque, dans la fournaise de Bangui en 1996, nous avons passé les quartiers au peigne fin, rue après rue, pour les tirer de leurs cachettes et les mettre à l'abri des rebelles.
       >
-      > Je crois que ce sont ces regards, la conscience que nous, légionnaires, remplissions une mission si importante, qui m'ont finalement préservé des traumatismes."
-    original: false
+      > Je crois que ce sont ces regards, la conscience que nous, légionnaires, accomplissions une mission si essentielle, qui m'ont finalement préservé des traumatismes."
+    machineTranslated: true
 downloads: null
 ---

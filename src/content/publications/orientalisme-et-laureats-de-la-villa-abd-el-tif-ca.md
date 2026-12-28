@@ -17,74 +17,74 @@ description:
     text: |-
       ### Eine außergewöhnliche Ausstellung an einem magischen Ort
 
-      Im April 2024 organisierten Roger und Michèle Vétillard, Jean-Marcel Lainé und die Amicale Marcel Lizon aus Quint-Fonsegrives sowie das Team des Cercle algérianiste du Gers eine großartige Ausstellung mit etwa hundert orientalistischen Werken in der ehemaligen neugotischen Kirche Saint-Michel in Condom.
+      Im April 2024 veranstalteten Roger und Michèle Vétillard, Jean-Marcel Lainé und die Amicale Marcel Lizon aus Quint-Fonsegrives gemeinsam mit dem Team des Cercle algérianiste du Gers eine prachtvolle Ausstellung von rund hundert orientalistischen Werken in der ehemaligen neugotischen Kirche Saint-Michel in Condom.
 
-      Über zehn Tage hinweg konnten fast tausend Besucher die Werke von 57 orientalistischen Künstlern bewundern, die alle von Algerien fasziniert und oft Bewohner der Villa Abd-el-Tif in Algier waren.
+      Rund zehn Tage lang konnten nahezu tausend Besucher die Werke von 57 orientalistischen Künstlern bewundern, die alle von Algerien fasziniert und vielfach Stipendiaten der Villa Abd-el-Tif in Algier waren.
 
       ### Eine Hommage an Guy Forzy
 
-      Diese Ausstellung stand im Zeichen einer Hommage an Guy Forzy, den ehemaligen interministeriellen Delegierten für Rückkehrer und Amateurmaler. Sein Gemälde "La Villa Abd-el-Tif" ziert das Cover dieses Katalogs, der erstellt wurde, um diese unvergessliche Ausstellung wieder aufleben zu lassen und zu bewahren.
+      Diese Ausstellung stand im Zeichen einer Hommage an Guy Forzy, den ehemaligen interministeriellen Delegierten für die Rückkehrer (Rapatriés) und Amateurmaler. Sein Gemälde "La Villa Abd-el-Tif" ziert die Titelseite dieses Katalogs, der geschaffen wurde, um diese unvergessliche Ausstellung wieder aufleben zu lassen und für die Nachwelt zu bewahren.
 
       ### Eine bittersüße Rückkehr nach Algerien
 
-      Während die Besucher aus der Metropole durch diese Gemälde eine unbekannte exotische Welt entdeckten, tauchten die Franzosen aus Algerien in jene orientalische Welt ein, die einst die ihre gewesen war.
+      Während die Besucher aus dem französischen Mutterland durch diese Gemälde eine unbekannte exotische Welt entdeckten, tauchten die Algerienfranzosen wieder in jene orientalische Welt ein, die einst die ihre gewesen war.
 
-      Wie ihre Eltern, Großeltern und oft sogar Urgroßeltern waren sie dort geboren worden. Sie hatten ihre Kindheit und Jugend in dieser faszinierenden Umgebung verbracht, der sie so brutal beraubt wurden.
+      Wie schon ihre Eltern, Großeltern und oft sogar Urgroßeltern waren sie dort geboren worden. Sie hatten ihre Kindheit und Jugend in dieser faszinierenden Kulisse verbracht, die ihnen so brutal entrissen wurde.
 
-      Für viele Pied-Noir-Besucher war diese Ausstellung wie eine bittersüße Rückkehr in ein glückliches Algerien, da ihnen "das Recht des Menschen, nicht aus seinen Kindheitserinnerungen vertrieben zu werden" (Jean Brune) genommen wurde.
+      Für viele "Pied-Noir"-Besucher glich diese Ausstellung einer bittersüßen Rückkehr in ein glückliches Algerien, nachdem man ihnen "das Recht der Menschen, nicht aus ihren Kindheitserinnerungen vertrieben zu werden" (Jean Brune), genommen hatte.
 
       ### Inhaltsverzeichnis
 
-      - Was sie darüber denken
+      - Stimmen zur Ausstellung
       - Marie-Claude Montané-Séailles: Die warmen Farben des Algeriens des vergangenen Jahrhunderts 7
       - Jean-François Rousse: Eine höchst bemerkenswerte Ausstellung 7
-      - Suzy Simon-Nicaise: Eine emotionale Reise 7
+      - Suzy Simon-Nicaise: Eine bewegende Reise 7
       - Robert Scheddel: Ein einzigartiges Ereignis in unserer Region 8
-      - Marie-Paule Garcia: Nordafrika der Orientalisten und der Abd-el-Tif 8
-      - Michèle und Roger Vétillard: Reichtum und Vitalität der künstlerischen Tätigkeit in Algerien 8
-      - Wolf Albes: Das Wort des Verlegers 9
+      - Marie-Paule Garcia: Das Nordafrika der Orientalisten und der Abd-el-Tif-Stipendiaten 8
+      - Michèle und Roger Vétillard: Reichtum und Vitalität des Kunstschaffens in Algerien 8
+      - Wolf Albes: Wort des Verlegers 9
       - Michèle Vétillard: Die orientalistischen Maler in Algerien und die Villa Abd-el-Tif 10
-      - Die Künstler und ihre Werke (Tabelle) 11
-      - Die Künstler (Biografische Notizen) 12
-      - Liste der Sammler, die zur Ausstellung beigetragen haben 22
-      - Die Werke (sortiert nach Autor - alphabetische Reihenfolge) 23
-    original: false
+      - Die Künstler und ihre Werke (Übersichtstabelle) 11
+      - Die Künstler (Kurzbiografien) 12
+      - Verzeichnis der Sammler, die zur Ausstellung beigetragen haben 22
+      - Die Werke (geordnet nach Künstlern – alphabetische Reihenfolge) 23
+    machineTranslated: true
   en:
     text: |-
-      ### An extraordinary exhibition in a magical place
+      ### An extraordinary exhibition in a magical setting
 
-      It was in April 2024 that Roger and Michèle Vétillard, Jean-Marcel Lainé, and the Amicale Marcel Lizon of Quint-Fonsegrives, along with the team from the Cercle algérianiste du Gers, organized a magnificent exhibition of about a hundred orientalist works within the framework of the former neo-Gothic church of Saint-Michel in Condom.
+      In April 2024, Roger and Michèle Vétillard, Jean-Marcel Lainé, and the Amicale Marcel Lizon of Quint-Fonsegrives, together with the team of the Cercle algérianiste du Gers, organized a magnificent exhibition of some one hundred Orientalist works within the former neo-Gothic church of Saint-Michel in Condom.
 
-      For about ten days, nearly a thousand visitors were able to admire the works of 57 orientalist artists, all fascinated by Algeria and often residents of the Villa Abd-el-Tif in Algiers.
+      Over the course of some ten days, nearly a thousand visitors admired the works of 57 Orientalist artists, all fascinated by Algeria and many of them resident fellows of the Villa Abd-el-Tif in Algiers.
 
       ### A tribute to Guy Forzy
 
-      This exhibition was held as a tribute to Guy Forzy, former interministerial delegate for repatriates and amateur painter. His painting "La Villa Abd-el-Tif" features on the cover of this catalog, which was created to revive and preserve this unforgettable exhibition.
+      This exhibition was dedicated as a tribute to Guy Forzy, former interministerial delegate for repatriates and an amateur painter. His painting "La Villa Abd-el-Tif" graces the front cover of this catalog, produced to bring back to life and preserve a lasting record of this unforgettable exhibition.
 
       ### A bittersweet return to Algeria
 
-      While metropolitan visitors discovered an unknown exotic world through these paintings, the French of Algeria dived back into this oriental universe that had once been their own.
+      While visitors from mainland France discovered an unfamiliar exotic world through these paintings, the French of Algeria immersed themselves once more in that Eastern world that had once been their own.
 
-      Just like their parents, grandparents, and often even great-grandparents, they had been born there. They had spent their childhood and youth in this fascinating setting, from which they were so brutally deprived.
+      Like their parents, grandparents, and often even great-grandparents, they had been born there. They had spent their childhood and youth amid this captivating scenery, of which they were so brutally deprived.
 
-      For many "pieds-noirs" visitors, this exhibition was like a bittersweet return to a happy Algeria, since they were denied "the right of men not to be driven from their childhood memories" (Jean Brune).
+      For many "pied-noir" visitors, this exhibition felt like a bittersweet return to a happy Algeria, after having been denied "the right of men not to be driven from their childhood memories" (Jean Brune).
 
       ### Table of contents
 
-      - What they think about it
-      - Marie-Claude Montané-Séailles: The warm colors of Algeria of the past century 7
+      - Their impressions
+      - Marie-Claude Montané-Séailles: The warm colors of last century's Algeria 7
       - Jean-François Rousse: A most remarkable exhibition 7
       - Suzy Simon-Nicaise: An emotional journey 7
       - Robert Scheddel: A unique event in our region 8
-      - Marie-Paule Garcia: North Africa of the Orientalists and the Abd-el-Tif 8
-      - Michèle and Roger Vétillard: Richness and vitality of artistic activity in Algeria 8
+      - Marie-Paule Garcia: The North Africa of the Orientalists and the Abd-el-Tif Laureates 8
+      - Michèle and Roger Vétillard: Richness and vitality of artistic life in Algeria 8
       - Wolf Albes: A word from the publisher 9
       - Michèle Vétillard: Orientalist painters in Algeria and the Villa Abd-el-Tif 10
-      - The artists and their works (table) 11
-      - The artists (biographical notices) 12
+      - The artists and their works (chart) 11
+      - The artists (biographical notes) 12
       - List of collectors who contributed to the exhibition 22
-      - The works (classified by author - alphabetical order) 23
-    original: false
+      - The works (arranged by artist - alphabetical order) 23
+    machineTranslated: true
   fr:
     text: |-
       ### Une exposition hors du commun dans un lieu magique
@@ -120,6 +120,6 @@ description:
       - Les artistes (notices biographiques) 12
       - Liste des collectionneurs qui ont contribué à l’exposition 22
       - Les œuvres (classées par auteur - ordre alphabétique) 23
-    original: true
+    machineTranslated: false
 downloads: null
 ---

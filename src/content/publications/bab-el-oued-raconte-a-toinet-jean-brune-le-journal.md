@@ -15,24 +15,24 @@ back: null
 description:
   de:
     text: |-
-      Entdecken Sie in dieser Sammlung humorvoller Artikel das überschwängliche und farbenfrohe einfache Volk von Bab-el-Oued.
+      Entdecken Sie in dieser Sammlung humorvoller Artikel die überschwänglichen und farbenfrohen kleinen Leute von Bab-el-Oued.
 
-      Jean Brune verfasste diese Artikel als Journalist für La Dépêche quotidienne zwischen Januar und April 1955.
+      Jean Brune verfasste diese Texte zwischen Januar und April 1955 als Journalist für La Dépêche quotidienne.
 
-      Da er sie selbst mit unzähligen und köstlichen Skizzen illustriert hat – von denen Sie etwa fünfzig in diesem Band finden – ist dieses wertvolle kleine Buch, ein Zeugnis der Zuneigung von Jean Brune, zu einem echten historischen Dokument über dieses so originelle Viertel von Algier geworden, das heute verschwunden ist.
+      Da er sie selbst mit unzähligen köstlichen Skizzen illustrierte – rund fünfzig davon finden Sie in diesem Band –, ist dieses kostbare Büchlein, ein Zeugnis der liebevollen Zuneigung Jean Brunes, zu einem wahren Zeitdokument über jenes so eigenwillige Viertel Algiers geworden, das heute verschwunden ist.
 
-      *Mit 54 unveröffentlichten Skizzen von Jean Brune.*
-    original: false
+      *Mit 54 bislang unveröffentlichten Skizzen von Jean Brune.*
+    machineTranslated: true
   en:
     text: |-
-      Discover, through this collection of humorous articles, the exuberant and colorful ordinary people of Bab-el-Oued.
+      Discover, through this collection of humorous articles, the exuberant and colorful everyday folk of Bab-el-Oued.
 
-      Jean Brune wrote these articles as a journalist for La Dépêche quotidienne between January and April 1955.
+      Jean Brune wrote these pieces as a journalist for La Dépêche quotidienne between January and April 1955.
 
-      As he illustrated them himself with countless and delightful sketches – around fifty of which you will find in this collection – this precious little book, a testimony to Jean Brune's affection, has become a true historical document of this unique neighborhood of Algiers that has since disappeared.
+      Illustrated by the author himself with countless delightful sketches—around fifty of which appear in this volume—this precious little book, a testament to Jean Brune's tenderness, has become a genuine historical document of a uniquely vibrant Algiers neighborhood that is now gone.
 
-      *Featuring 54 unpublished sketches by Jean Brune.*
-    original: false
+      *Featuring 54 previously unpublished sketches by Jean Brune.*
+    machineTranslated: true
   fr:
     text: |-
       Découvrez à travers ce recueil d’articles pleins d’humour le petit peuple exubérant et coloré de Bab-el-Oued.
@@ -42,6 +42,6 @@ description:
       Comme il les a illustrés lui-même par d’innombrables et savoureux croquis – dont vous trouverez une cinquantaine dans ce recueil – ce petit livre précieux, témoignage de la tendresse de Jean Brune, est devenu un véritable document historique sur ce quartier d’Alger si original qui a disparu.
 
       *Avec 54 croquis inédits de Jean Brune.*
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -15,30 +15,30 @@ back: /images/publications/death-of-a-dream-algeria-1958-a-true-novel_back.jpg
 description:
   de:
     text: |-
-      ### Ein Traum für ein neues Algerien
+      ### Der Traum von einem neuen Algerien
 
-      In der Nacht des 8. April 1958 wurden Félix Vallat, Bürgermeister von Thiersville (Französisch-Algerien), und seine Frau Madeleine, eine Lehrerin, auf dem Heimweg zu ihrem Bauernhof von einem Kommando der FLN (Nationale Befreiungsfront) grausam ermordet. Ihre drei Söhne überlebten wie durch ein Wunder.
+      In der Nacht des 8. April 1958 wurden Félix Vallat, Bürgermeister von Thiersville (Französisch-Algerien), und seine Frau Madeleine, eine Lehrerin, auf dem Heimweg zu ihrem Gutshof von einem Kommando der FLN (Nationale Befreiungsfront) grausam ermordet. Ihre drei Söhne überlebten wie durch ein Wunder.
 
-      In jener Nacht galt das Ziel nicht dem Agraringenieur, dem ehemaligen Piloten der Royal Air Force oder der vorbildlichen Führungspersönlichkeit.
+      In jener Nacht galt der Anschlag nicht dem Agraringenieur, dem ehemaligen Piloten der Royal Air Force oder der vorbildlichen Führungspersönlichkeit.
 
-      Nein, es war schlicht der wahre Verfechter eines harmonischen und gerechten Zusammenlebens von Franzosen und Muslimen, der die extremistischen algerischen Nationalisten störte und der zusammen mit seiner gesamten Familie eliminiert werden musste.
+      Nein, es war schlicht der aufrichtige Verfechter eines harmonischen und gerechten Zusammenlebens von Franzosen und Muslimen, der den extremistischen algerischen Nationalisten ein Dorn im Auge war und samt seiner ganzen Familie ausgelöscht werden sollte.
 
-      Mit ihnen starb ein Traum für ein neues Algerien, ein unabhängiges und brüderliches, multiethnisches und tolerantes Algerien mit engen Verbindungen zu Frankreich.
+      Mit ihnen starb der Traum von einem neuen Algerien – einem unabhängigen und brüderlichen, multiethnischen und toleranten Algerien, das eng mit Frankreich verbunden bleibt.
 
-      Dies war das Algerien, von dem auch Albert Camus träumte.
+      Es war jenes Algerien, von dem auch Albert Camus träumte.
 
-      Maïa Alonso hat uns einen wahren Roman über das Leben der Familie Vallat geschenkt:
+      Maïa Alonso hat uns einen dokumentarischen Roman („Roman vrai“) über das Leben der Familie Vallat geschenkt:
 
-      > „Ich möchte, dass alle Beteiligten dieses Dramas zu Wort kommen – sogar die Stimme des schrecklichen Attentäters, der ihren Tod befahl, einer der Muslime, die Félix Vallats enge Freunde waren. Während die Terrortaktiken der FLN angeprangert werden, wird auch auf die Rache hingewiesen, die bestimmte angewiderte und verzweifelte Menschen im Gegenzug suchten.“
+      > Ich möchte, dass alle Beteiligten dieses Dramas Gehör finden – selbst die Stimme des abscheulichen Mörders, der ihren Tod befahl, eines jener Muslime, die zu Félix Vallats engen Freunden zählten. Während die Terrormethoden der FLN angeprangert werden, wird auch die Vergeltung benannt, nach der manche angewiderte und verzweifelte Menschen im Gegenzug trachteten.
 
-      Dieser Roman behandelt ein aktuelles, brisantes Thema: Wird das friedliche Zusammenleben in islamischen Ländern nur ein Traum bleiben?
+      Dieser Roman greift ein hochaktuelles, brisantes Thema auf: Wird das friedliche Zusammenleben in islamisch geprägten Ländern nur ein Traum bleiben?
 
-      Dieses Buch erhielt 2017 den Preis der Stiftung für das Gedenken an den Algerienkrieg und die Kämpfe in Marokko und Tunesien (Fondation pour la Mémoire de la Guerre d’Algérie, des combats du Maroc et de Tunisie).
+      Dieses Buch wurde 2017 mit dem Preis der Stiftung für das Gedenken an den Algerienkrieg und die Kämpfe in Marokko und Tunesien (Fondation pour la Mémoire de la Guerre d’Algérie, des combats du Maroc et de Tunisie) ausgezeichnet.
 
-      Übersetzt von Amy Hubbell, Jorien van Beukering, Jenny Barnett, Janna Guy und Jorgia Brown.
+      Ins Englische übersetzt von Amy Hubbell, Jorien van Beukering, Jenny Barnett, Janna Guy und Jorgia Brown.
 
-      Einige Teile wurden ursprünglich von Studenten des Studiengangs Französisch-Englisch-Übersetzung an der University of Queensland (Australien) verfasst.
-    original: false
+      Einige Passagen wurden in einer ersten Rohfassung von Studierenden des Studiengangs Französisch-Englisch-Übersetzung an der University of Queensland (Australien) übersetzt.
+    machineTranslated: true
   en:
     text: |-
       ### A Dream for a New Algeria
@@ -64,32 +64,32 @@ description:
       Translated by Amy Hubbell, Jorien van Beukering, Jenny Barnett, Janna Guy, and Jorgia Brown.
 
       Some portions were originally drafted by students in French to English Translation at the University of Queensland (Australia).
-    original: true
+    machineTranslated: false
   fr:
     text: |-
       ### Un rêve pour une nouvelle Algérie
 
       Dans la nuit du 8 avril 1958, Félix Vallat, maire de Thiersville (Algérie française), et son épouse Madeleine, institutrice, ont été sauvagement tués par un commando du FLN (Front de libération nationale) alors qu'ils rentraient à leur ferme. Leurs trois fils ont miraculeusement survécu.
 
-      Cette nuit-là, la cible n'était pas l'ingénieur agronome, l'ancien pilote de la Royal Air Force, ou le dirigeant exemplaire.
+      Cette nuit-là, la cible n'était pas l'ingénieur agronome, l'ancien pilote de la Royal Air Force ou le dirigeant exemplaire.
 
-      Non, c'était simplement le vrai prédicateur d'une cohabitation franco-musulmane harmonieuse et équitable qui dérangeait les nationalistes algériens extrémistes et qui devait être éliminé avec toute sa famille.
+      Non, c'était simplement le véritable apôtre d'une cohabitation franco-musulmane harmonieuse et équitable qui dérangeait les nationalistes algériens extrémistes et qui devait être éliminé avec toute sa famille.
 
       Avec eux est mort un rêve pour une nouvelle Algérie, une Algérie indépendante et fraternelle, multiethnique et tolérante, avec des liens étroits avec la France.
 
       C'était l'Algérie dont rêvait aussi Albert Camus.
 
-      Maïa Alonso nous a offert un vrai roman sur la vie de la famille Vallat :
+      Maïa Alonso nous a offert un « roman vrai » sur la vie de la famille Vallat :
 
-      > Je veux que tous les participants à ce drame fassent entendre leur voix – même la voix de l'horrible assassin qui a commandé leur mort, l'un des musulmans qui étaient les amis proches de Félix Vallat. Alors que les tactiques terroristes du FLN sont dénoncées, la vengeance que certaines personnes dégoûtées et désespérées ont cherchée en retour est également pointée du doigt.
+      > Je veux que tous les participants à ce drame fassent entendre leur voix – même la voix de l'horrible assassin qui a ordonné leur mort, l'un des musulmans qui étaient les amis proches de Félix Vallat. Alors que les tactiques terroristes du FLN sont dénoncées, la vengeance que certaines personnes dégoûtées et désespérées ont cherchée en retour est également pointée du doigt.
 
-      Ce roman traite d'un sujet d'actualité brûlant : la cohabitation pacifique dans les pays islamiques restera-t-elle juste un rêve ?
+      Ce roman traite d'un sujet d'actualité brûlant : la cohabitation pacifique dans les pays islamiques ne restera-t-elle qu'un rêve ?
 
       Ce livre a reçu le prix 2017 de la Fondation pour la Mémoire de la Guerre d’Algérie, des combats du Maroc et de Tunisie.
 
-      Traduit par Amy Hubbell, Jorien van Beukering, Jenny Barnett, Janna Guy et Jorgia Brown.
+      Traduit en anglais par Amy Hubbell, Jorien van Beukering, Jenny Barnett, Janna Guy et Jorgia Brown.
 
       Certaines parties ont été initialement rédigées par des étudiants en traduction du français vers l'anglais à l'Université du Queensland (Australie).
-    original: false
+    machineTranslated: true
 downloads: null
 ---

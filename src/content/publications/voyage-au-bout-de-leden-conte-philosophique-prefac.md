@@ -15,32 +15,32 @@ back: /images/publications/voyage-au-bout-de-leden-conte-philosophique-prefac_ba
 description:
   de:
     text: |-
-      > Jean Taousson ist ein wahrer Schriftsteller. Das hat er mit Adieu Roumi bewiesen, einer Erzählung über den Algerienkrieg, die voller Enthüllungen über Episoden steckt, die die offizielle Geschichte sorgfältig zu erwähnen vergisst.
+      > Jean Taousson ist ein wahrer Schriftsteller. Das hat er mit Adieu Roumi bewiesen, einem Bericht aus dem Algerienkrieg voller Enthüllungen über Episoden, die die offizielle Geschichtsschreibung geflissentlich zu erwähnen vergisst.
       >
-      > In Jacques Derrida, mes potes et moi zeichnet er das Porträt eines Fußballkumpels, der kein Geringerer war als der berühmte Erfinder der Dekonstruktion, der am meisten verehrte und umstrittenste Intellektuelle seit dem Zeitalter der Aufklärung. Nichts hätte diese beiden Algierer zusammenbringen sollen, außer die Liebe zum runden Leder.
+      > In Jacques Derrida, mes potes et moi zeichnet er uns das Porträt eines Fußballkumpels, der kein Geringerer war als der berühmte Begründer der Dekonstruktion, der am meisten vergötterte und zugleich umstrittenste Intellektuelle seit dem Zeitalter der Aufklärung. Nichts schien diese beiden Söhne Algiers miteinander zu verbinden – außer der Liebe zum runden Leder.
       >
-      > In Voyage au bout de l’Éden stirbt der Held, Guiscard Destin, bei einem Autounfall. Doch da er der Verwaltung entkommen ist, die der heilige Petrus am Tor zum Paradies leitet, wandert er ohne Visum durch die Jahrhunderte.
+      > In Voyage au bout de l’Éden stirbt der Held, Guiscard Destin, bei einem Autounfall. Doch da er der Bürokratie entwischt ist, die Sankt Petrus an der Himmelspforte leitet, spaziert er ohne Visum durch die Jahrhunderte.
       >
-      > In diesem Science-Fiction-Roman in Form einer Abrechnung seit dem Erscheinen des Menschen auf Erden spielt man mit Jesus Christus und Yves Montand Boule, lebt eine kurze Romanze mit Jeanne d’Arc, diskutiert mit Sokrates, Diogenes, Sir Arthur Conan Doyle oder Napoleon Bonaparte. Man besiegt die größten Boxchampions und verbannt General de Gaulle und seine Clique in ein fernes Sternbild. Man vereitelt die Manöver der Migranten, die Frankreich zu einem Halal-Land machen wollen.
+      > In diesem Science-Fiction-Roman in Gestalt einer Generalabrechnung seit dem Erscheinen des Menschen auf Erden spielt man mit Jesus Christus und Yves Montand Pétanque, erlebt eine kurze Romanze mit Jeanne d’Arc und philosophiert mit Sokrates, Diogenes, Sir Arthur Conan Doyle oder Napoleon Bonaparte. Man schlägt die größten Boxweltmeister und verbannt General de Gaulle samt seiner Clique in ein fernes Sternbild. Man durchkreuzt die Manöver der Migranten, die Frankreich in ein Halal-Land verwandeln wollen.
       >
-      > Jean Taousson liefert uns ein philosophisches Märchen, das sowohl an Voltaire als auch an die Marx Brothers erinnert. Es ist ein Meisterwerk des Humors mit der Unhöflichkeit der Verzweiflung.
+      > Jean Taousson legt eine philosophische Erzählung vor, die gleichermaßen in der Tradition Voltaires wie der Marx Brothers steht. Ein Meisterwerk des Humors – mit der Unhöflichkeit der Verzweiflung.
 
       *— Frédéric Musso*
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      > Jean Taousson is a true writer. He proved it with Adieu Roumi, a story of the Algerian War full of revelations about episodes that official history carefully forgets to relate.
+      > Jean Taousson is a true writer. He proved it with Adieu Roumi, an account of the Algerian War packed with revelations about episodes that official History carefully forgets to relate.
       >
-      > In Jacques Derrida, mes potes et moi, he portrays a football buddy who was none other than the famous inventor of deconstruction, the most idolized and controversial intellectual since the Enlightenment. Nothing was supposed to bring these two inhabitants of Algiers together, except for the love of the round ball.
+      > In Jacques Derrida, mes potes et moi, he sketches the portrait of a football buddy who was none other than the famed father of deconstruction, the most idolized and most controversial intellectual since the Age of Enlightenment. Nothing seemed meant to bring these two sons of Algiers together, save a love of football.
       >
-      > In Voyage au bout de l'Éden, the hero, Guiscard Destin, dies in a car accident. But having escaped the administration directed by Saint Peter at the gates of Paradise, he wanders without a visa through the centuries.
+      > In Voyage au bout de l'Éden, the hero, Guiscard Destin, dies in a car crash. Yet having slipped past the bureaucracy run by Saint Peter at the gates of Paradise, he strolls visa-free through the centuries.
       >
-      > In this science fiction novel in the form of a settling of scores since the appearance of man on earth, one plays pétanque with Jesus Christ and Yves Montand, lives a brief romance with Joan of Arc, and converses with Socrates, Diogenes, Sir Arthur Conan Doyle, or Napoleon Bonaparte. One defeats the greatest boxing champions and relegates General de Gaulle and his clique to a distant constellation. One defeats the maneuvers of migrants who want to turn France into a halal country.
+      > In this science-fiction novel cast as a grand settling of scores since humankind first appeared on earth, one plays pétanque with Jesus Christ and Yves Montand, enjoys a brief romance with Joan of Arc, and holds forth with Socrates, Diogenes, Sir Arthur Conan Doyle, or Napoleon Bonaparte. One defeats the greatest boxing champions and banishes General de Gaulle and his clique to a distant constellation. One foils the schemes of migrants bent on turning France into a halal country.
       >
-      > Jean Taousson gives us a philosophical tale that is reminiscent of both Voltaire and the Marx Brothers. It is a masterpiece of humor with the impoliteness of despair.
+      > Jean Taousson delivers a philosophical tale in the vein of both Voltaire and the Marx Brothers. It is a masterpiece of humor, edged with the impoliteness of despair.
 
       *— Frédéric Musso*
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       > Jean Taousson est un véritable écrivain. Il l’a prouvé avec Adieu Roumi, un récit de la guerre d’Algérie plein de révélations sur des épisodes que l’Histoire officielle oublie soigneusement de relater.
@@ -54,7 +54,7 @@ description:
       > Jean Taousson nous livre un conte philosophique qui relève à la fois de Voltaire et des Marx Brothers. C'est un chef-d’œuvre d’humour avec l’impolitesse du désespoir.
 
       *— Frédéric Musso*
-    original: true
+    machineTranslated: false
 downloads:
   - label: Préface de Norbert Multeau – La Divine Comédie de Jean Taousson
     file: /downloads/Prface-de-Norbert-Multeau---La-Divine-Comdie-de-Jean-Taousson.pdf

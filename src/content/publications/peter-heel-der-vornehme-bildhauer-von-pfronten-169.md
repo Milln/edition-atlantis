@@ -28,38 +28,38 @@ description:
       Im August 1988 wurde für ihn die Begegnung mit Heels Figuren in der Pfarrkirche von Schöllang (bei Oberstdorf) zum Schlüsselerlebnis: "Beim Anblick der hl. Barbara und der hl. Katharina am Hochaltar war es dann sozusagen um mich geschehen", schreibt er rückblickend.
 
       170 Seiten - zahlreiche Abbildungen - erschienen am 29. April 2017.
-    original: true
+    machineTranslated: false
   en:
     text: |-
       ### Peter Heel, the brilliant son of Pfronten
 
-      Professional art research has so far dealt only little or not at all with Peter Heel (1696-1767), the great, indeed brilliant son of Pfronten and, according to Peter Volk, the "most significant Rococo sculptor of the region". It is therefore a mandatory task to finally give Peter Heel the recognition and honor he deserves in the year of his 250th anniversary of death.
+      Academic art-historical scholarship has thus far paid little or no attention to Peter Heel (1696-1767), the great—indeed inspired—son of Pfronten and, according to Peter Volk, the "most significant Rococo sculptor of the region." It is therefore a compelling duty finally to accord Peter Heel the recognition and honor he is due in the 250th anniversary year of his death.
 
-      Herbert Wittmann began his search for Peter Heel's previously unknown works almost 30 years ago. Even if many works – especially those from his early creative period – remain undiscovered, the yield of his tireless and often arduous research is impressive: he made finds not only in over 30 places in the East and Upper Allgäu, but also in other parts of Swabia, and even in Upper and Lower Bavaria, in Baden-Württemberg, and in the Tyrolean Ausserfern.
+      Nearly 30 years ago, Herbert Wittmann set out in search of Peter Heel's previously unknown works. Even though many pieces—above all those from his early period—remain untraceable, the harvest of his tireless and often arduous investigations is nonetheless impressive: he made discoveries not only in more than 30 towns and villages across the East and Upper Allgäu, but also elsewhere in Swabia, and even in Upper and Lower Bavaria, Baden-Württemberg, and the Tyrolean Ausserfern.
 
-      With almost detective-like intuition, meticulous accuracy, and immense artistic knowledge, he demonstrates the characteristic stylistic features of the Pfronten sculptor on every new work of art. Another of the author's findings is that Peter Heel also practiced his art in a wide variety of collaborative work groups. Peter Heel often worked with his half-brother, the painter Johann Heel, as well as with the master builders Johann Georg Fischer and Franz Kleinhans. However, he was also active in churches together with such famous artists as Joseph Anton Feuchtmayer, Diego Francesco Carlone, and Cosmas Damian Asam.
+      With an almost detective-like flair, meticulous precision, and vast knowledge of art, he identifies in each newly discovered work the distinctive stylistic hallmarks of the Pfronten sculptor. Another of the author's insights is that Peter Heel practiced his art within a wide variety of collaborative teams of masters. Heel frequently worked alongside his half-brother, the painter Johann Heel, as well as the Baroque master builders Johann Georg Fischer and Franz Kleinhans. Yet he was also active in churches together with artists as renowned as Joseph Anton Feuchtmayer, Diego Francesco Carlone, and Cosmas Damian Asam.
 
-      Herbert Wittmann grew up in the Allgäu and has lived in Biessenhofen since 1974. Numerous publications – most recently the Church Guide Ostallgäu and Kaufbeuren (2016) – bear witness to his great commitment to local art history.
+      Herbert Wittmann grew up in the Allgäu and has lived in Biessenhofen since 1974. Numerous publications—most recently the church guide Kirchenführer Ostallgäu und Kaufbeuren (2016)—attest to his deep commitment to regional art history.
 
-      In August 1988, his encounter with Heel's figures in the parish church of Schöllang (near Oberstdorf) became a key experience for him: "Upon seeing St. Barbara and St. Catherine at the high altar, it was all over for me, so to speak," he writes in retrospect.
+      In August 1988, an encounter with Heel's sculpted figures in the parish church of Schöllang (near Oberstdorf) proved a defining moment for him: "At the sight of St. Barbara and St. Catherine on the high altar, I was, so to speak, completely smitten," he writes looking back.
 
       170 pages - numerous illustrations - published on April 29, 2017.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
-      ### Peter Heel, le fils brillant de Pfronten
+      ### Peter Heel, le fils génial de Pfronten
 
-      La recherche artistique professionnelle s'est jusqu'à présent peu ou pas du tout penchée sur Peter Heel (1696-1767), le grand, voire génial fils de Pfronten et, selon Peter Volk, le "sculpteur rococo le plus important de la région". C'est donc une tâche obligatoire que d'accorder enfin à Peter Heel, en cette année du 250e anniversaire de sa mort, la reconnaissance et l'honneur qui lui sont dus.
+      La recherche professionnelle en histoire de l'art ne s'est jusqu'à présent que fort peu, voire pas du tout, penchée sur Peter Heel (1696-1767), le grand, voire génial enfant de Pfronten et, selon Peter Volk, le "sculpteur rococo le plus important de la région". C'est donc un véritable devoir que de rendre enfin à Peter Heel, en cette année du 250e anniversaire de sa mort, la reconnaissance et l'honneur qui lui reviennent.
 
-      Herbert Wittmann s'est lancé il y a près de 30 ans à la recherche des œuvres jusqu'alors inconnues de Peter Heel. Même si de nombreuses œuvres – surtout celles de sa première période de création – restent introuvables, le résultat de ses recherches inlassables et souvent laborieuses est impressionnant : il a fait des découvertes non seulement dans plus de 30 localités de l'Ostallgäu et de l'Oberallgäu, mais aussi dans d'autres régions de Souabe, et même en Haute et Basse-Bavière, dans le Bade-Wurtemberg et dans l'Ausserfern tyrolien.
+      Il y a près de trente ans, Herbert Wittmann s'est mis en quête des œuvres jusqu'alors inconnues de Peter Heel. Même si nombre de travaux – surtout ceux de ses premières années de création – demeurent introuvables, la moisson de ses recherches inlassables et souvent ardues n'en reste pas moins impressionnante : ses découvertes l'ont mené non seulement dans plus de trente localités de l'Ostallgäu et de l'Oberallgäu, mais aussi dans d'autres contrées de Souabe, et jusqu'en Haute- et Basse-Bavière, dans le Bade-Wurtemberg et dans l'Ausserfern tyrolien.
 
-      Avec un flair quasi policier, une précision méticuleuse et une immense connaissance artistique, il montre sur chaque nouvelle œuvre les caractéristiques stylistiques propres au sculpteur de Pfronten. Une autre constatation de l'auteur est que Peter Heel a également exercé son art dans des ateliers de travail très variés. Ainsi, Peter Heel a souvent collaboré avec son demi-frère, le peintre Johann Heel, ainsi qu'avec les maîtres d'œuvre Johann Georg Fischer et Franz Kleinhans. Mais il a également travaillé dans des lieux de culte avec des artistes aussi célèbres que Joseph Anton Feuchtmayer, Diego Francesco Carlone et Cosmas Damian Asam.
+      Avec un flair quasi policier, une rigueur méticuleuse et une immense érudition artistique, il met en évidence, dans chaque œuvre nouvellement identifiée, les traits stylistiques caractéristiques du sculpteur de Pfronten. L'auteur montre également que Peter Heel a exercé son art au sein des associations d'artistes et d'artisans les plus diverses. Ainsi, il a souvent collaboré avec son demi-frère, le peintre Johann Heel, ainsi qu'avec les architectes-bâtisseurs Johann Georg Fischer et Franz Kleinhans. Mais il a aussi œuvré dans des édifices religieux aux côtés d'artistes aussi célèbres que Joseph Anton Feuchtmayer, Diego Francesco Carlone et Cosmas Damian Asam.
 
-      Herbert Wittmann a grandi dans l'Allgäu et habite à Biessenhofen depuis 1974. De nombreuses publications – dernièrement le guide des églises de l'Ostallgäu et de Kaufbeuren (2016) – témoignent de son grand engagement pour l'histoire de l'art local.
+      Herbert Wittmann a grandi dans l'Allgäu et réside à Biessenhofen depuis 1974. De nombreuses publications – tout récemment le guide des églises Kirchenführer Ostallgäu und Kaufbeuren (2016) – témoignent de son profond engagement en faveur de l'histoire de l'art régional.
 
-      En août 1988, la rencontre avec les figures de Heel dans l'église paroissiale de Schöllang (près d'Oberstdorf) fut pour lui une expérience clé : "En voyant sainte Barbe et sainte Catherine sur le maître-autel, c'était pour ainsi dire fini pour moi", écrit-il avec le recul.
+      En août 1988, sa rencontre avec les statues de Heel dans l'église paroissiale de Schöllang (près d'Oberstdorf) fut pour lui une révélation décisive : "À la vue de sainte Barbe et de sainte Catherine sur le maître-autel, j'ai pour ainsi dire été immédiatement subjugué", écrit-il rétrospectivement.
 
-      170 pages - nombreuses illustrations - publié le 29 avril 2017.
-    original: false
+      170 pages - nombreuses illustrations - paru le 29 avril 2017.
+    machineTranslated: true
 downloads: null
 ---

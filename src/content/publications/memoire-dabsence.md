@@ -15,32 +15,32 @@ back: /images/publications/memoire-dabsence_back.jpg
 description:
   de:
     text: |-
-      Briefe wie ein Hilferuf, wie eine Flaschenpost im Meer, ein entflohenes Glück, ein verlorenes Land und die Weigerung, die Wahrheit zu erfahren. Die Zuflucht in die Stille und den Schmerz hört man noch deutlicher.
+      Briefe wie ein Hilferuf, wie eine ins Meer geworfene Flaschenpost, ein entschwundenes Glück, ein verlorenes Land und die Weigerung, die Wahrheit zu erfahren. Die Zuflucht im Schweigen – und der Schmerz wird umso deutlicher hörbar.
 
-      Neben diesem Schmerz ein Unbekannter, ein Zeuge, der sagt, was er sieht und was er zu verstehen glaubt.
+      Neben diesem Schmerz ein Unbekannter, ein Zeuge, der ausspricht, was er sieht und was er zu verstehen glaubt.
 
-      Briefe und Erzählung antworten einander durch das ganze Buch hindurch und zeichnen das Bild einer außergewöhnlichen Liebe, die in einem kleinen Hafen an der algerischen Küste gelebt wurde. Ein Land, das niemals genannt wird, aber immer präsent ist, wie der wesentliche Schussfaden in einem Wandteppich.
+      Briefe und Erzählung antworten einander durch das ganze Buch hindurch und zeichnen das Bild einer außergewöhnlichen Liebe, gelebt in einem kleinen Hafen an der algerischen Küste. Ein Land, das niemals beim Namen genannt wird und doch stets gegenwärtig ist, wie das tragende Grundgewebe in einem Wandteppich.
 
-      Ebenfalls immer präsent ist das grausame Meer, das so vertraut ist.
+      Stets gegenwärtig auch das grausame, so vertraute Meer.
 
       Jeanine de la Hogue, Mitbegründerin des Vereins Mémoire d’Afrique du Nord, leitet die Zeitschrift Mémoire plurielle.
 
-      Sie wurde in Algerien geboren, kam 1962 nach Frankreich und war Journalistin, Verlegerin und Schriftstellerin. Als Spezialistin für französische Literatur in Nordafrika betreut sie mehrere Buchkolumnen.
-    original: false
+      In Algerien geboren, kam sie 1962 nach Frankreich und war als Journalistin, Herausgeberin und Schriftstellerin tätig. Als Spezialistin für die französischsprachige Literatur Nordafrikas betreut sie mehrere Literaturkolumnen.
+    machineTranslated: true
   en:
     text: |-
-      Letters, like a cry for help, like throwing a bottle into the sea, a happiness that has fled, a lost country and the refusal to know the truth. The refuge in silence and pain is heard even more.
+      Letters, like a cry for help, like a message in a bottle cast into the sea—a vanished happiness, a lost country, and the refusal to know the truth. A retreat into silence, and the pain makes itself heard all the more clearly.
 
-      Alongside this pain, a stranger, a witness who says what he sees, what he believes he understands.
+      Alongside this pain, a stranger, a witness who tells what he sees, what he believes he understands.
 
-      Letters and narrative respond to each other throughout the book and draw the image of an exceptional love lived in a small port on the Algerian coast. A country never named but always present like, in a tapestry, the essential weft.
+      Letters and narrative echo one another throughout the book, tracing the portrait of an extraordinary love lived in a small port on the Algerian coast. A country never named yet ever-present, like the essential underlying weave of a tapestry.
 
-      Also always present, the cruel sea, so familiar.
+      Ever-present, too, is the cruel, so familiar sea.
 
-      Jeanine de la Hogue, co-founder of the association Mémoire d'Afrique du Nord, directs the review Mémoire plurielle.
+      Jeanine de la Hogue, co-founder of the association Mémoire d'Afrique du Nord, directs the journal Mémoire plurielle.
 
-      Born in Algeria, she arrived in France in 1962 and has been a journalist, publisher, and writer. A specialist in French literature in North Africa, she writes several book columns.
-    original: false
+      Born in Algeria, she arrived in France in 1962 and has worked as a journalist, editor, and writer. A specialist in French literature of North Africa, she writes several regular book columns.
+    machineTranslated: true
   fr:
     text: |-
       Des lettres, comme un appel au secours, comme on jette une bouteille à la mer, un bonheur enfui, un pays perdu et le refus de savoir la vérité. Le refuge dans le silence et la douleur s’entend plus encore.
@@ -54,6 +54,6 @@ description:
       Jeanine de la Hogue, co-fondatrice de l’association Mémoire d’Afrique du Nord, dirige la revue Mémoire plurielle.
 
       Née en Algérie, elle est arrivée en France en 1962, a été journaliste, éditeur, écrivain. Spécialiste de la littérature française en Afrique du Nord, elle assure plusieurs chroniques de livres.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

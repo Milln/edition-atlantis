@@ -16,32 +16,32 @@ back: /images/publications/tradition-et-revolution-larmee-prussienne-en-1870_bac
 description:
   de:
     text: |-
-      Im Jahr 1870 zerschmetterte Preußen in einem wahren Blitzkrieg das napoleonische Kaiserreich. Es gelang ihm 1871 die nationale Einigung, und es wurde zu einem maßgeblichen Akteur auf dem europäischen Kontinent.
+      Im Jahr 1870 zerschmetterte Preußen in einem regelrechten Blitzkrieg das napoleonische Kaiserreich. 1871 vollendete es die nationale Einigung und stieg zu einem maßgeblichen Akteur auf dem europäischen Kontinent auf.
 
-      Das Instrument dieses Erfolges war seine Armee, ein schreckliches Siegfried-Schwert, geschmiedet von drei Organisationsgenies: Otto von Bismarck, Albrecht von Roon und Helmuth von Moltke.
+      Das Werkzeug dieses Triumphes war seine Armee – ein furchterregendes Siegfriedsschwert, geschmiedet von drei Organisationsgenies: Otto von Bismarck, Albrecht von Roon und Helmuth von Moltke.
 
-      Wie konnten das schreckliche Jahr und seine wichtigsten Ereignisse – Sedan, die Belagerung von Paris, die Proklamation des Zweiten Reiches im Spiegelsaal von Versailles, der Vertrag von Frankfurt, die Annexion von Elsass-Lothringen – so schnell aufeinanderfolgen?
+      Wie konnten jenes „Schreckensjahr“ (l’Année terrible) und seine einschneidenden Ereignisse – Sedan, die Belagerung von Paris, die Kaiserproklamation des Zweiten Reiches im Spiegelsaal von Versailles, der Friede von Frankfurt, die Annexion von Elsass-Lothringen – so rasch aufeinanderfolgen?
 
-      Wie gelang es Preußen, die beeindruckendste Landarmee seiner Zeit aufzustellen, indem es einige ehemals rivalisierende kleine Armeen vereinte und sie zu loyalen, flexiblen, manövrierfähigen und furchterregend effizienten Armeekorps zusammenfügte?
+      Wie gelang es Preußen, die schlagkräftigste Landstreitmacht seiner Zeit aufzustellen, indem es mehrere einst rivalisierende Kleinheere zusammenführte und zu loyalen, beweglichen, manövrierfähigen und furchterregend effizienten Armeekorps formte?
 
-      Wie erfanden sie die archetypische Figur – die Gestalt – des preußischen Offiziers, die Wiederverkörperung der teutonischen Ritter?
+      Wie schufen sie die archetypische Figur – die Gestalt – des preußischen Offiziers als Wiederverkörperung der Deutschordensritter?
 
-      Das Verständnis der preußischen Armee, ihrer Mechanismen, ihrer Schlachtordnung und ihrer Einsatzdoktrin im Jahr 1870 liefert auch die Schlüssel für die beiden kommenden Weltkriege...
-    original: false
+      Die preußische Armee des Jahres 1870 mit ihren Mechanismen, ihrer Kriegsgliederung und ihrer Einsatzdoktrin zu verstehen, liefert zugleich die Schlüssel zum Verständnis der beiden kommenden Weltkriege...
+    machineTranslated: true
   en:
     text: |-
-      In 1870, Prussia crushed the Napoleonic Empire in a true Blitzkrieg. It achieved national unity in 1871 and became a major player on the European continent.
+      In 1870, Prussia crushed the Napoleonic Empire in a veritable Blitzkrieg. It achieved national unification in 1871 and emerged as a major power on the European continent.
 
-      The instrument of this success was its army, a terrible sword of Siegfried, forged by three organizational geniuses: Otto von Bismarck, Albrecht von Roon, and Helmuth von Moltke.
+      The instrument of this triumph was its army, a fearsome sword of Siegfried forged by three geniuses of organization: Otto von Bismarck, Albrecht von Roon, and Helmuth von Moltke.
 
-      How could the terrible year and its major events – Sedan, the siege of Paris, the proclamation of the Second Reich in the Hall of Mirrors at Versailles, the Treaty of Frankfurt, the annexation of Alsace-Lorraine – have followed one another so quickly?
+      How could that "Terrible Year" (l'Année terrible) and its landmark events—Sedan, the siege of Paris, the proclamation of the Second Reich in the Hall of Mirrors at Versailles, the Treaty of Frankfurt, the annexation of Alsace-Lorraine—unfold in such rapid succession?
 
-      How did Prussia manage to raise the most formidable land army of its time, by bringing together a few formerly rival small armies and organizing them into loyal, flexible, maneuverable, and formidably effective army corps?
+      How did Prussia manage to field the most formidable land army of its era, uniting several formerly rival smaller armies and structuring them into loyal, flexible, maneuverable, and redoubtably effective army corps?
 
-      How did they invent the archetypal figure – the Gestalt – of the Prussian officer, the reincarnation of the Teutonic knights?
+      How did they fashion the archetypal figure—the Gestalt—of the Prussian officer, a reincarnation of the Teutonic Knights?
 
-      Understanding the Prussian army, its mechanisms, its order of battle, and its doctrine of employment in 1870 also provides the keys to the two world wars to come...
-    original: false
+      Understanding the Prussian army of 1870—its inner workings, its order of battle, and its operational doctrine—also provides the keys to the two world wars to come...
+    machineTranslated: true
   fr:
     text: |-
       En 1870, la Prusse écrase dans un véritable Blitzkrieg l'empire napoléonien. Elle réussit l'unité nationale en 1871 et devient un acteur majeur du continent européen.
@@ -55,6 +55,6 @@ description:
       Comment inventent-ils la figure archétypale – la Gestalt – de l'officier prussien, réincarnation des chevaliers teutoniques ?
 
       Comprendre l'armée prussienne, ses mécanismes, son ordre de bataille et sa doctrine d'emploi en 1870 donne aussi les clés des deux guerres mondiales à venir...
-    original: true
+    machineTranslated: false
 downloads: null
 ---

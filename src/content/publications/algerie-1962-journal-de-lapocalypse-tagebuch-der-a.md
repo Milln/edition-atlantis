@@ -19,34 +19,34 @@ description:
     text: |-
       ### Nicole Guiraud
 
-      Nicole Guiraud wurde 1946 in Les Vergers, im Sahel algérois, geboren. Sie entstammt einer Linie von Pionieren, die seit fünf Generationen in diesem Land verwurzelt waren. Im Alter von 10 Jahren wurde sie am 30. September 1956 bei dem Attentat auf die Milk Bar in Algier schwer verletzt.
+      Nicole Guiraud wurde 1946 in Les Vergers, im Sahel von Algier, als Nachfahrin einer seit fünf Generationen im Land verwurzelten Pionierfamilie geboren. Im Alter von 10 Jahren wurde sie am 30. September 1956 bei dem Bombenanschlag auf die Milk Bar in Algier schwer verletzt.
 
-      In ihrem Tagebuch der Apokalypse schildert sie die Gewalt des Bürgerkriegs in Algier zwischen April und Juni 1962, der schließlich zum Exodus der Algerienfranzosen führte.
+      In ihrem Tagebuch der Apokalypse zeichnet sie die Gewalt des Bürgerkriegs zwischen April und Juni 1962 in Algier nach, der schließlich zum Exodus der Algerienfranzosen führte.
 
-      Als bildende Künstlerin bezeugt sie die vergessene Erinnerung an ein pluralistisches Algerien mit seinen Momenten intensiven Glücks und grausamer Zerrissenheit. Heute lebt und arbeitet sie in Montpellier und Frankfurt am Main.
+      Als bildende Künstlerin legt sie Zeugnis ab von der vergessenen Erinnerung an ein vielfältiges Algerien mit seinen Augenblicken intensiven Glücks und seiner grausamen Zerrissenheit. Sie lebt heute in Montpellier und Frankfurt am Main.
 
-      Zweisprachige Ausgabe (Französisch/Deutsch). 106 Seiten. Mit 44 Abbildungen, davon 24 farbig.
+      Zweisprachige Ausgabe (Französisch/Deutsch). 106 Seiten. Mit 44 Abbildungen, davon 24 in Farbe.
 
       ### Diary of the Apocalypse
 
-      Eine englische Version des Textes, die von Amy L. Hubbell und Muhib Nabulsi zusammen mit einer Gruppe australischer Studenten der University of Queensland erstellt wurde, ist nun ebenfalls verfügbar.
-    original: false
+      Eine englische Fassung des Textes, erarbeitet von Amy L. Hubbell und Muhib Nabulsi gemeinsam mit einer Gruppe australischer Studierender der University of Queensland, liegt nun ebenfalls vor.
+    machineTranslated: true
   en:
     text: |-
       ### Nicole Guiraud
 
-      Nicole Guiraud was born in 1946 in Les Vergers, in the Algiers Sahel, a descendant of a line of pioneers rooted in the country for five generations. At the age of 10, she was seriously injured in the Milk Bar bombing on September 30, 1956, in Algiers.
+      Nicole Guiraud was born in 1946 in Les Vergers, in the Algiers Sahel, descended from a line of pioneers rooted in the country for five generations. At the age of 10, she was gravely injured in the Milk Bar bombing on September 30, 1956, in Algiers.
 
-      In her Diary of the Apocalypse, she traces the violence of the civil war between April and June 1962 in Algiers, which led to the exodus of the French from Algeria.
+      In her Diary of the Apocalypse, she retraces the violence of the civil war in Algiers between April and June 1962, which led to the exodus of the French of Algeria.
 
-      As a visual artist, she bears witness to the forgotten memory of a pluralistic Algeria, with its moments of intense happiness and its cruel heartbreaks. Today, she lives and works in Montpellier and Frankfurt am Main.
+      A visual artist, she bears witness to the forgotten memory of a plural Algeria, with its moments of intense happiness and its cruel ruptures. Today she lives in Montpellier and Frankfurt am Main.
 
       Bilingual edition (French/German). 106 pages. With 44 illustrations, including 24 in color.
 
       ### Diary of the Apocalypse
 
       An English version of the text, prepared by Amy L. Hubbell and Muhib Nabulsi with a group of Australian students from the University of Queensland, is now available.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Nicole Guiraud
@@ -62,7 +62,7 @@ description:
       ### Diary of the Apocalypse
 
       Une version anglaise du texte, établie par Amy L. Hubbell et Muhib Nabulsi avec un groupe d'étudiants australiens de l'Université de Queensland, est désormais disponible.
-    original: true
+    machineTranslated: false
 downloads:
   - label: Präsentation
     file: /downloads/Prasentation-Nicole-Guiraud-Algerie-1962-DT.pdf

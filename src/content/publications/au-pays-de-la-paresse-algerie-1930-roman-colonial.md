@@ -17,46 +17,46 @@ description:
     text: |-
       ### Die Welt der Nomaden im algerischen Hochland
 
-      Der Nomade Amor verliebt sich in die schöne Nedjma. Um die Mitgift bezahlen zu können, ist er gezwungen, in der Eisenerzmine von Ouenza (zwischen Souk-Ahras und Tébessa) zu arbeiten. Nedjmas Vater bevorzugt jedoch seinen Rivalen Seghir, der ihm fruchtbares Land anbietet, das er schon immer begehrt hat.
+      Der Nomade Amor verliebt sich in die schöne Nedjma. Um den Brautpreis bezahlen zu können, ist er gezwungen, in der Eisenerzmine von Ouenza (zwischen Souk-Ahras und Tébessa) zu arbeiten. Nedjmas Vater zieht ihm jedoch seinen Rivalen Seghir vor, der ihm fruchtbares Land anbietet, das er schon immer begehrt hat.
 
-      Amor beschließt daraufhin, Nedjma zu entführen und nach Tunesien zu fliehen...
+      Amor beschließt daraufhin, Nedjma zu entführen und nach Tunesien zu fliehen …
 
-      Mit einer unvergleichlichen Genauigkeit und Klarheit schildert Charles Courtin, gestützt auf seine langjährige Erfahrung als Verwalter des Bled, erneut die Welt der Nomaden im algerischen Hochland.
+      Mit unvergleichlicher Treffsicherheit und Klarsicht schildert Charles Courtin, gestützt auf seine langjährige Erfahrung als Kolonialbeamter im algerischen Hinterland (dem „Bled“), erneut die Welt der Nomaden im algerischen Hochland.
 
-      Diese Nomaden "im Land der Trägheit", die unter der französischen Kolonialherrschaft sesshaft wurden, wandeln sich erneut in "moderne Nomaden", indem sie ihre Douars verlassen, um bei den "Ungläubigen" zu arbeiten – in der Mine von Ouenza oder durch die Überquerung des Mittelmeers.
+      Diese Nomaden „im Land der Trägheit“, die unter der französischen Kolonialherrschaft sesshaft geworden waren, wandeln sich abermals zu „modernen Nomaden“, indem sie ihre Douars verlassen, um bei den „Ungläubigen“ zu arbeiten – in der Mine von Ouenza oder jenseits des Mittelmeers.
 
-      Und dank dieses Geldes und dieses langsamen Mentalitätswandels scheinen die Muslime ihre Rache vorzubereiten:
+      Und mit diesem Geld und einem langsamen Mentalitätswandel scheinen die Muslime ihre Revanche vorzubereiten:
 
-      > Die Muslime kauften ihr Land von den Christen zurück. Ihren Lohn, das Geld, mit dem die Roumis ihre Mühen entgolten, verwendeten sie für diese hinterhältige Rückgewinnung des Bodens. Das Land der Vorfahren holten sie sich Stück für Stück mühsam zurück. Diese Arbeit, die sie verachteten, war eine Waffe, die die Roumis ihnen anboten, um sie zu besiegen, eine furchterregende Waffe, die vielleicht die Niederlage ihrer Rasse herbeiführen würde, weil sie die Bedrohung erst zu spät spüren würden.
+      > Die Muslime kauften den Christen ihr Land wieder ab. Ihren Lohn, das Geld, mit dem die Roumis ihre Mühsal entlohnten, verwendeten sie für diese schleichende Rückgewinnung des Bodens. Das Land der Vorfahren holten sie sich Stück um Stück mühsam zurück. Diese Arbeit, die sie verachteten, war eine Waffe, die ihnen die Roumis in die Hand gaben, um sie zu besiegen – eine furchterregende Waffe, die vielleicht die Niederlage ihrer eigenen Rasse herbeiführen würde, weil sie die Bedrohung erst zu spät spüren würden.
 
       Anmerkungen, Kommentare und Analysen von Wolf Albes.
 
       Mit einer Dokumentation über die Mine von Ouenza.
 
-      Neuauflage der Originalausgabe von 1942 (Librairie Alphonse Lemerre, Paris): Au Pays de la Paresse
-    original: false
+      Neuausgabe der Originalausgabe von 1942 (Librairie Alphonse Lemerre, Paris): Au Pays de la Paresse
+    machineTranslated: true
   en:
     text: |-
-      ### The World of Nomads in the Algerian High Plateaus
+      ### The World of the Nomads on the Algerian High Plateaus
 
-      The nomad Amor falls in love with the beautiful Nedjma. To be able to pay the dowry, he is forced to work in the Ouenza iron mine (between Souk-Ahras and Tébessa). However, Nedjma's father prefers his rival Seghir, who offers him the fertile lands he has always coveted.
+      The nomad Amor falls in love with the beautiful Nedjma. To pay the bride price, he is forced to work in the Ouenza iron mine (between Souk-Ahras and Tébessa). Yet Nedjma's father favors his rival Seghir, who offers him fertile land he has always coveted.
 
-      Amor then decides to kidnap Nedjma and take refuge in Tunisia...
+      Amor then resolves to abduct Nedjma and take refuge in Tunisia...
 
-      Once again, with incomparable accuracy and lucidity, Charles Courtin, drawing on his long experience as a local administrator, depicts the world of nomads in the Algerian High Plateaus.
+      Once again, with incomparable accuracy and lucidity, Charles Courtin—drawing on his long experience as a colonial administrator in the Algerian hinterland (the *bled*)—depicts the world of the nomads on the Algerian High Plateaus.
 
-      These nomads "in the land of laziness," who became sedentary under French colonization, are once again transforming into "modern nomads" by leaving their douars to work for the "infidels" – at the Ouenza mine or by crossing the Mediterranean.
+      These nomads "in the land of indolence," having become sedentary under French rule, transform once more into "modern nomads," leaving their douars to go work for the "infidels"—at the Ouenza mine or across the Mediterranean.
 
-      And it is through this money and this slow change in mentality that the Muslims seem to be preparing their revenge:
+      And through these earnings and this gradual shift in mentality, the Muslims seem to be preparing their revenge:
 
-      > The Muslims were buying back their lands from the Christians. Their wages, the money with which the roumis rewarded their fatigue, they allocated to this insidious reclaiming of the soil. They were taking back the land of their ancestors, piece by piece, painstakingly. This work that they despised was a weapon that the roumis offered them to defeat them, a formidable weapon that might lead to the defeat of their race, because they would only sense the threat too late.
+      > The Muslims were buying back their lands from the Christians. Their wages, the money with which the roumis paid for their toil, were channeled into this stealthy reclamation of the soil. Piece by piece, painstakingly, they were taking back the land of their ancestors. This labor they despised was a weapon the roumis placed in their hands with which to defeat them—a formidable weapon that might bring about the downfall of their own race, because they would sense its threat only too late.
 
-      Notes, comments, and analyses by Wolf Albes.
+      Notes, commentary, and analysis by Wolf Albes.
 
       Includes documentation on the Ouenza mine.
 
-      Reprint of the original 1942 edition (Librairie Alphonse Lemerre, Paris): Au Pays de la Paresse
-    original: false
+      New edition of the original 1942 edition (Librairie Alphonse Lemerre, Paris): Au Pays de la Paresse
+    machineTranslated: true
   fr:
     text: |-
       ### L'univers des nomades dans les Hauts-Plateaux algériens
@@ -78,6 +78,6 @@ description:
       Avec une documentation sur la mine de l'Ouenza.
 
       Réédition de l'édition originale de 1942 (Librairie Alphonse Lemerre, Paris) : Au Pays de la Paresse
-    original: true
+    machineTranslated: false
 downloads: null
 ---

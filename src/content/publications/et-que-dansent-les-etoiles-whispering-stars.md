@@ -21,18 +21,18 @@ description:
 
       ### Et que dansent les étoiles
 
-      Seite für Seite zeichnen sich Geschichten, Lebensmomente und Erinnerungen ab. Fragmente einer Kindheit in Algerien und später im französischen Mutterland, Landschaften, Begegnungen, Abwesenheiten und Emotionen, die die Zeit überdauern.
+      Seite um Seite zeichnen sich Geschichten, Lebensmomente und Erinnerungen ab. Fragmente einer Kindheit in Algerien wie auch später im französischen Mutterland, Landschaften, Begegnungen, Abwesenheiten und Gefühle, die die Zeit überdauern.
 
-      Zwischen Schatten und Licht, Realität und Fantasie weben diese Texte eine feinfühlige Wanderung ins Herz der Erinnerung und der menschlichen Existenz – unter einem leuchtenden Himmel, an dem die Sterne tanzen und flüstern.
+      Zwischen Schatten und Licht, Wirklichkeit und Fantasie fügen sich diese Texte zu einem einfühlsamen Streifzug ins Herz der Erinnerung und des Daseins – unter einem leuchtenden Himmel, an dem die Sterne tanzen und flüstern.
 
       ### Maïa Alonso
 
-      Als Reisende im Herzen erlebte die in Algerien geborene Maïa Alonso eine nomadische Jugend, bevor sie in der Gascogne Wurzeln schlug.
+      Im Herzen eine Reisende, erlebte die in Algerien geborene Maïa Alonso eine nomadische Jugend, bevor sie in der Gascogne Wurzeln schlug.
 
-      Seit 1986 ist sie als lokale Pressekorrespondentin tätig und hat nie aufgehört, sich für andere Menschen, ihre Geschichten und den Reichtum ihres Alltags zu interessieren.
+      Seit 1986 ist sie als Korrespondentin der Lokalpresse tätig und hat nie aufgehört, sich für andere Menschen, ihre Geschichten und den Reichtum ihres Alltags zu interessieren.
 
       Das Schreiben, ihre treue Leidenschaft, begleitet sie seit jeher und hat sie seit 2013 zur Veröffentlichung mehrerer Bücher geführt.
-    original: false
+    machineTranslated: true
   en:
     text: |-
       *Bilingual edition: French–English.*
@@ -52,7 +52,7 @@ description:
       A local press correspondent since 1986, she has never ceased to take an interest in others, their stories, and the richness of their everyday lives.
 
       Writing, a faithful passion, has always accompanied her and has led her to publish several books since 2013.
-    original: false
+    machineTranslated: false
   fr:
     text: |-
       *Édition bilingue français-anglais.*
@@ -70,6 +70,6 @@ description:
       Correspondante de presse locale depuis 1986, elle n'a jamais cessé de s'intéresser aux autres, à leurs histoires et à la richesse de leur quotidien.
 
       L'écriture, passion fidèle, l'accompagne depuis toujours et l'a conduite à publier plusieurs livres depuis 2013.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -15,40 +15,40 @@ back: /images/publications/francaoui_back.jpg
 description:
   de:
     text: |-
-      Dieser Roman erzählt das Leben einer Francaoui-Familie im Maghreb auf dem Höhepunkt der französischen Präsenz zwischen 1931 und 1954. Diese gewöhnliche Geschichte, die eine außergewöhnliche Epoche heraufbeschwört, verknüpft die Fäden, die von Eltern und Kindern miteinander verwoben wurden.
+      Dieser Roman erzählt das Leben einer Francaoui-Familie im Maghreb auf dem Höhepunkt der französischen Präsenz zwischen 1931 und 1954. Diese unprätentiöse Geschichte aus dem Alltag, die eine außergewöhnliche Epoche heraufbeschwört, knüpft die von Eltern und Kindern ineinander verwobenen Fäden wieder zusammen.
 
-      Ein Faden hebt sich auf einzigartige Weise aus dem Motiv hervor.
+      Ein Faden tritt dabei auf eigentümliche Weise aus dem Muster hervor.
 
-      Er wird von Guillaume gesponnen, der auf algerischem Boden geboren wird und ihn mit 19 Jahren verlässt. Für die anderen, ob jung oder alt, war Nordafrika nur ein glücklicher Aufenthalt, und das Leben nahm mit ihrer Rückkehr nach Frankreich wieder seinen normalen Lauf.
+      Gewoben wird er von Guillaume, der auf algerischem Boden zur Welt kommt und ihn mit 19 Jahren verlässt. Für die anderen, ob jung oder alt, blieb Nordafrika nur ein glücklicher Aufenthalt, und mit ihrer Rückkehr nach Frankreich nahm das Leben wieder seinen gewohnten Lauf.
 
-      Doch Guillaume wird von einem geheimen Stempel geprägt sein, dem seines eigenen Algeriens.
+      Guillaume jedoch bleibt von einer geheimen Prägung gezeichnet – der seines ganz eigenen Algeriens.
 
-      „Du bist ein Franzose aus Frankreich“, sagten mir meine Kameraden, sowohl die muslimischen als auch die Franzosen aus Algerien, obwohl ich meine gesamte Jugend unter ihnen verbracht hatte.
+      „Du, du bist ein Franzose aus Frankreich“, sagten mir meine Kameraden, die muslimischen ebenso wie die Franzosen aus Algerien, obwohl ich meine gesamte Jugend unter ihnen verbracht hatte.
 
-      Es dauerte mehr als fünfzig Jahre, bis ich das Bedürfnis verspürte, diese Besonderheit in einer Saga zu exorzieren, die Realität und Fiktion vermischt, in der Vision eines Kindes mit einem unschuldigen, dann naiven, schließlich arglosen Blick.
+      Es brauchte mehr als fünfzig Jahre, bis ich das Bedürfnis verspürte, diese Besonderheit in einer Saga zu bannen, die Wirklichkeit und Fiktion verbindet – aus der Sicht eines Kindes mit erst unschuldigem, dann naivem und schließlich arglosem Blick.
 
       Jérôme Tanon wurde 1935 in Paris geboren.
 
-      Er lebte in Marokko und dann in Algier, bis er 19 Jahre alt war. Nach einer langen Karriere als Ingenieur in der Industrie ließ er sich in Südfrankreich nieder.
-    original: false
+      Er lebte bis zu seinem 19. Lebensjahr in Marokko und anschließend in Algier. Nach einer langen Laufbahn als Ingenieur in der Industrie ließ er sich in Südfrankreich nieder.
+    machineTranslated: true
   en:
     text: |-
-      This novel tells the life of a francaoui family in the Maghreb, at the height of the French presence, between 1931 and 1954. This ordinary tale, which evokes an extraordinary era, reconnects the threads intertwined by parents and children.
+      This novel recounts the life of a francaoui family in the Maghreb, at the height of the French presence, between 1931 and 1954. This story of ordinary life, evoking an extraordinary era, gathers up anew the threads intertwined by parents and children.
 
-      A thread, singularly, emerges from the motif.
+      One thread, singularly, stands out from the pattern.
 
-      It is woven by Guillaume, who is born on Algerian soil and leaves it at 19. For the others, young and old, North Africa will have been only a happy stay, and life will have resumed its normal course with their return to France.
+      It is woven by Guillaume, who is born on Algerian soil and leaves it at the age of 19. For the others, young and old, North Africa proved to be no more than a happy sojourn, and life resumed its normal course upon their return to France.
 
-      But Guillaume will be marked by a secret imprint, that of his own Algeria.
+      Yet Guillaume remains marked by a secret imprint—that of an Algeria all his own.
 
-      You are a Frenchman from France, my comrades used to tell me, both Muslim and French Algerians, even though I had spent my entire youth among them.
+      "You, you're a Frenchman from France," my comrades used to tell me, Muslim and French of Algeria alike, even though I had spent my entire youth among them.
 
-      It took more than fifty years for me to feel the need to exorcise this singularity in a saga blending reality and fiction, through the vision of a child with a candid, then naive, and finally ingenuous gaze.
+      It took more than fifty years for me to feel the need to exorcise this singularity in a saga blending reality and fiction, seen through the eyes of a child whose gaze is at first innocent, then naive, and finally ingenuous.
 
-      Jérôme Tanon was born in 1935 in Paris.
+      Jérôme Tanon was born in Paris in 1935.
 
-      He lived in Morocco, then in Algiers, until the age of 19. After a long career as an engineer in industry, he settled in the South of France.
-    original: false
+      He lived in Morocco, and later in Algiers, until the age of 19. After a long career as an industrial engineer, he settled in the South of France.
+    machineTranslated: true
   fr:
     text: |-
       Ce roman raconte la vie d'une famille francaoui au Maghreb, à l'apogée de la présence française, entre 1931 et 1954. Ce récit ordinaire qui évoque une époque extraordinaire renoue les fils entrecroisés par les parents et les enfants.
@@ -66,6 +66,6 @@ description:
       Jérôme Tanon est né en 1935 à Paris.
 
       Il a vécu au Maroc, puis à Alger, jusqu'à l'âge de 19 ans. Après une longue carrière d'ingénieur dans l'industrie, il s'est installé dans le Midi.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

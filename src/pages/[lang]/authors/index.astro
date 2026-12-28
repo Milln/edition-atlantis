@@ -159,8 +159,6 @@ const toPlainExcerpt = (md: string) =>
           const langPriority = [lang, 'de', 'en', 'fr'].filter(
             (l, i, arr) => arr.indexOf(l) === i
           ) as ('de' | 'en' | 'fr')[];
-          const originalLang = (['de', 'en', 'fr'] as const).find((l) => bioData[l]?.original === true);
-
           let selectedLang: 'de' | 'en' | 'fr' | undefined;
           for (const l of langPriority) {
             if (bioData[l]?.text?.trim()) {
@@ -171,9 +169,7 @@ const toPlainExcerpt = (md: string) =>
 
           if (selectedLang && bioData[selectedLang]) {
             displayBio = bioData[selectedLang]!.text.trim();
-            if (originalLang && selectedLang !== originalLang) {
-              isMachineTranslated = true;
-            }
+            isMachineTranslated = bioData[selectedLang]!.machineTranslated === true;
           }
         }
 

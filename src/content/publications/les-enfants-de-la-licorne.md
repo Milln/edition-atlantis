@@ -15,36 +15,36 @@ back: /images/publications/les-enfants-de-la-licorne_back.jpg
 description:
   de:
     text: |-
-      Im Hérault der 1970er Jahre wird ein herrschaftliches Anwesen, das ein Geheimnis birgt, bei einer Auktion an eine mysteriöse Brasilianerin verkauft. Die enteignete Familie zieht in das Dorf. Jedes Familienmitglied reagiert auf seine eigene Weise. Einige sind verletzt oder gar vernichtet, andere rebellieren. Wieder andere sehen darin eine Befreiung vom Joch der Traditionen.
+      Im Hérault der 1970er Jahre wird ein altehrwürdiger Familiensitz, der ein Geheimnis birgt, versteigert und geht an eine geheimnisvolle Brasilianerin. Die enteignete Familie lässt sich im Dorf nieder. Jedes ihrer Mitglieder reagiert auf seine eigene Weise. Manche sind tief getroffen, ja geradezu am Boden zerstört, andere lehnen sich auf. Wieder andere erahnen darin eine Befreiung vom Joch der Traditionen.
 
-      Die Kampflustigste ist Tiane, eine 15-jährige Jugendliche, die davon träumt, auf dem Einhorn aus den Geschichten ihrer Urgroßmutter zu reiten, um das Anwesen zurückzugewinnen und die Brasilianerin zu besiegen, in der sie die Wiedergeburt des Bussards sieht, eine Anspielung auf Simon de Montfort, den tödlichen Feind ihrer Vorfahren.
+      Die Kampflustigste ist Tiane, eine 15-jährige Jugendliche: Um das Anwesen zurückzugewinnen, träumt sie davon, auf dem Einhorn aus den Erzählungen ihrer Ahnin zu reiten und die Brasilianerin niederzustrecken, in der sie die Wiedergeburt des Bussards sieht – eine Anspielung auf Simon de Montfort, den Todfeind ihrer Vorfahren.
 
-      Doch es knüpfen sich unerwartete Bande zwischen den Protagonisten, die ihre Schicksale verändern werden.
+      Doch zwischen den Protagonisten knüpfen sich unerwartete Bande, die ihre Schicksale von Grund auf erschüttern werden.
 
-      Ein Roman, in dem Kindheit, Liebe, Tod, Geschichte und Legenden auf einem souveränen Boden verschmelzen.
+      Ein Roman, in dem sich Kindheit, Liebe, Tod, Geschichte und Legenden auf einem stolzen, erhabenen Landstrich entfalten.
 
-      Und wo Realität und Fantasie unbeschreiblich werden...
+      Und in dem das Reale und das Fantastische unbeschreiblich werden ...
 
       Maïa Alonso lebt nach einer nomadischen Jugend zwischen Mascara, Toulouse, London und Paris in der Gascogne.
 
-      Sie hat zwei Romane veröffentlicht: Die Odyssee von Grain de Bled im Land Ifriqiya (L'Harmattan, 2013) und Die koloniale Sonne - Im Königreich der Kieselsteine (Éditions Atlantis, 2014; Prix Terre d'Eghriss 2014).
-    original: false
+      Sie hat zwei Romane veröffentlicht: L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013) und Le soleil colonial - Au Royaume des cailloux (Éditions Atlantis, 2014; Prix Terre d'Eghriss 2014).
+    machineTranslated: true
   en:
     text: |-
-      In the Hérault of the 1970s, an ancestral home hiding a secret is sold at auction to a mysterious Brazilian woman. The dispossessed family settles in the village. Each of its members reacts in their own way. Some are bruised, or even devastated; others rebel. Still others glimpse a liberation from the yoke of tradition.
+      In the Hérault of the 1970s, an ancestral home harboring a secret is sold at auction to a mysterious Brazilian woman. The dispossessed family settles in the village. Each of its members reacts in their own way. Some are bruised, even shattered; others rebel. Still others glimpse a liberation from the yoke of tradition.
 
-      The most combative is Tiane, a 15-year-old adolescent who, to recover the estate, dreams of riding the Unicorn from her grandmother's tales and slaying the Brazilian woman, in whom she sees the reincarnation of the Buzzard, a reference to Simon de Montfort, the mortal enemy of her ancestors.
+      The most bellicose is Tiane, a 15-year-old adolescent who, in order to reclaim the estate, dreams of riding the Unicorn from the tales of her ancestress and slaying the Brazilian woman, in whom she sees the reincarnation of the Buzzard—an allusion to Simon de Montfort, the mortal enemy of her forebears.
 
-      But unexpected bonds are forged between the protagonists, which will upset their destinies.
+      Yet unexpected bonds are forged among the protagonists that will turn their destinies upside down.
 
-      A novel where childhood, love, death, history, and legends unfold on sovereign land.
+      A novel in which childhood, love, death, history, and legend unfold across a proud, majestic land.
 
-      And where reality and fantasy become indescribable...
+      And where the real and the fantastic become indescribable...
 
-      Maïa Alonso lives in Gascony after a nomadic youth between Mascara, Toulouse, London, and Paris.
+      Maïa Alonso lives in Gascony after a nomadic youth spent between Mascara, Toulouse, London, and Paris.
 
-      She has published two novels: The Odyssey of Grain de Bled in the Land of Ifriqiya (L'Harmattan, 2013) and The Colonial Sun - In the Kingdom of Pebbles (Éditions Atlantis, 2014; Prix Terre d'Eghriss 2014).
-    original: false
+      She has published two novels: L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013) and Le soleil colonial - Au Royaume des cailloux (Éditions Atlantis, 2014; Prix Terre d'Eghriss 2014).
+    machineTranslated: true
   fr:
     text: |-
       Dans l'Hérault des années 1970, une demeure ancestrale abritant un secret est vendue aux enchères à une mystérieuse Brésilienne. La famille expropriée s'installe dans le village. Chacun de ses membres va réagir à sa façon. Certains sont meurtris, voire anéantis, d'autres se rebellent. D'autres encore entrevoient une libération du joug des traditions.
@@ -60,6 +60,6 @@ description:
       Maïa Alonso vit en Gascogne après une jeunesse nomade entre Mascara, Toulouse, Londres et Paris.
 
       Elle a publié deux romans : L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013) et Le soleil colonial - Au Royaume des cailloux (Éditions Atlantis, 2014 ; Prix Terre d'Eghriss 2014).
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -15,24 +15,24 @@ back: null
 description:
   de:
     text: |-
-      > Andrée Montero stammt aus Oran. Ihr Roman mag zunächst wie ein Zeugnis über die algerische Tragödie und das Unglück der Opfer der großen Flucht im Sommer 1962 erscheinen.
+      > Andrée Montero stammt aus Oran. Ihr Roman mag zunächst wie ein Zeugnis über die algerische Tragödie und das Leid der Opfer des großen Exodus im Sommer 1962 erscheinen.
       >
-      > Doch auch wenn die Autorin von L'Autre Rivage das Drama einer Entwurzelung und einer quälenden Nostalgie spürbar machen konnte, liegt ihr größtes Verdienst woanders. Es liegt in ihrer Art, ihre Heldin darzustellen, die verirrt und in einer schrecklichen Einsamkeit verloren ist, die durch Versuchungen, Hindernisse und Schatten irrt, oft bereit nachzugeben und doch jedes Mal die Niederlage ablehnt, Ariane, die dem Minotaurus luzide widersteht und durch Mut und Vertrauen in das Schicksal den kleinen Lichtschimmer findet, der schließlich aus dem Labyrinth führt.
+      > Doch auch wenn es der Autorin von L'Autre Rivage gelungen ist, das Drama einer Entwurzelung und eines quälenden Heimwehs spürbar zu machen, liegt ihr unzweifelhaftestes Verdienst woanders. Es liegt in der Art, wie sie ihre Heldin zeigt – verirrt, verloren in einer schrecklichen Einsamkeit, umherirrend durch Versuchungen, Hindernisse und Schatten, oft nahe daran nachzugeben und doch jedes Mal die Niederlage zurückweisend: eine Ariadne, die dem Minotaurus klarsichtig widersteht und dank ihres Mutes und ihres Vertrauens in das Schicksal jenen kleinen Lichtschimmer findet, der schließlich aus dem Labyrinth hinausführt.
       >
-      > Das ist auch der Grund, warum nach dem Schließen des Buches noch lange dieser erschütternde Geruch des Lebens, von dem Camus spricht, verweilt. Es ist der Geruch von Städten ebenso wie von lebendigen Werken, in denen das Herz schneller schlägt und das Blut kocht. (Emmanuel Roblès)
+      > Darum geht von diesem Buch, auch nachdem man es zugeklappt hat, noch lange jener „erschütternde Geruch des Lebens“ aus, von dem Camus spricht – der Geruch der Städte ebenso wie der lebendigen Werke, jener, in denen das Herz schneller schlägt und das Blut stürmisch pulsiert. (Emmanuel Roblès)
 
-      Neuauflage, vollständig überarbeitet und korrigiert.
-    original: false
+      Vollständig durchgesehene und korrigierte Neuausgabe.
+    machineTranslated: true
   en:
     text: |-
-      > Andrée Montero is from Oran. Her novel may first appear as a testimony to the Algerian tragedy and the misfortune of the victims of the great exodus in the summer of 1962.
+      > Andrée Montero is from Oran. Her novel may at first appear as a testimony to the Algerian tragedy and the misfortune of the victims of the great exodus in the summer of 1962.
       >
-      > However, while the author of L'Autre Rivage has succeeded in making the drama of displacement and torturing nostalgia perceptible, her most certain merit lies elsewhere. It lies in her way of showing her heroine astray, lost in a terrible loneliness, wandering through temptations, obstacles, and shadows, often ready to yield yet refusing defeat each time. Ariane lucidly resists the Minotaur and finds, through courage and faith in destiny, the small glimmer that finally leads out of the labyrinth.
+      > Yet while the author of L'Autre Rivage has succeeded in making palpable the drama of uprooting and of tormenting longing, her surest merit lies elsewhere. It lies in her way of portraying her heroine astray, lost in a terrible solitude, wandering among temptations, obstacles, and shadows, often on the verge of yielding yet refusing defeat each time—an Ariadne who lucidly resists the Minotaur and finds, through courage and trust in destiny, the faint glimmer that finally leads out of the labyrinth.
       >
-      > This is also why, once the book is closed, it still exudes for a long time that overwhelming scent of life of which Camus speaks, which is the scent of cities as well as living works, where the heart beats faster and the blood boils. (Emmanuel Roblès)
+      > That is also why, once the book is closed, there lingers for a long time afterward that "overwhelming scent of life" of which Camus speaks—the scent of cities and of living works alike, those in which the heart beats faster and the blood surges. (Emmanuel Roblès)
 
       New edition, fully revised and corrected.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       > Andrée Montero est Oranaise. Son roman peut apparaître d’abord comme un témoignage sur la tragédie algérienne, le malheur des victimes du grand exode de l’été 1962.
@@ -42,6 +42,6 @@ description:
       > Voilà pourquoi également, le livre refermé, il s’en dégage, longtemps encore, cette "bouleversante odeur de vie" dont parle Camus, qui est l’odeur des villes comme des œuvres vivantes, celles où le cœur bat plus vite et où le sang bouillonne. (Emmanuel Roblès)
 
       Nouvelle édition entièrement revue et corrigée.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -28,23 +28,23 @@ description:
       > Ich habe dieses Buch geschrieben, um Spuren zu hinterlassen, damit all diese Leiden niemals verschwinden. Dennoch war der Kampf, den ich mein ganzes Leben lang führen musste, niemals gewalttätig. Er spiegelt denjenigen meiner Eltern wider. Er war bescheiden, demütig und maßvoll: ein stiller Kampf.
       >
       > Meine Eltern kamen völlig mittellos nach Frankreich. Zur materiellen Not kam eine tiefe Verzweiflung, da sie es nur schwer verkrafteten, dass all ihre Opfer, die sie für Frankreich erbracht hatten, nicht gebührend gewürdigt wurden. Dennoch haben sie uns unbeirrt die Wertvorstellungen der französischen Republik vermittelt, weil sie sich vor allem wünschten, dass ihre Kinder sich in die französische Gesellschaft integrieren." (Hafida Chabi)
-    original: false
+    machineTranslated: false
   en:
     text: |-
-      ### The Quiet Struggle of a Harki Daughter
+      ### The Quiet Struggle of a Harki's Daughter
 
-      In this autobiographical account by Hafida Chabi, a former section member of the CESE (Economic, Social and Environmental Council), the reader follows the perspective of a Harki daughter, who, at the age of five, was uprooted and cast with her entire family into an unknown country: mainland France.
+      In this autobiographical account by Hafida Chabi, a former section member of the CESE (Economic, Social and Environmental Council), the reader sees through the eyes of a Harki's daughter who, at the age of five, was uprooted and thrust with her entire family into an unknown country: mainland France.
 
-      > I have gathered all the fragments of my memories to reconstruct, like a puzzle, my own life and that of my parents:
+      > I have gathered up all the fragments of my memories to piece back together, like a jigsaw puzzle, my own life and that of my parents:
       >
       > Youcef, my father, who enlisted as a Harki in the French army.
       >
-      > Dabhia, my mother, who spent her entire life taking care of her husband and her thirteen children.
+      > Dabhia, my mother, who devoted her entire life to caring for her husband and her thirteen children.
       >
-      > I wrote this book to leave traces, so that all this suffering never disappears. However, the struggle I have had to wage throughout my life has never been violent. It is like that of my parents: humble and measured. A quiet struggle.
+      > I wrote this book to leave a trace, so that all this suffering may never vanish. Yet the struggle I have had to wage throughout my life has never been violent. It reflects that of my parents: humble and measured. A quiet struggle.
       >
-      > My parents arrived in France in total destitution. To the material distress was added a profound moral distress, because they lived poorly with the lack of recognition for their sacrifice for France. However, they never ceased to transmit to us the fundamental values of the Republic because they wished above all that their children would blend into French society. (Hafida Chabi)
-    original: false
+      > My parents arrived in France in utter destitution. Compounding their material hardship was a profound emotional anguish, as they found it deeply painful that their sacrifice for France went unrecognized. Even so, they never stopped instilling in us the fundamental values of the Republic, because above all else they wished for their children to integrate seamlessly into French society. (Hafida Chabi)
+    machineTranslated: true
   fr:
     text: |-
       ### Le combat tranquille d'une fille de Harki
@@ -60,6 +60,6 @@ description:
       > J'ai écrit ce livre pour laisser des traces, pour que toutes ces souffrances ne disparaissent jamais. Pourtant, le combat que j'ai dû mener tout au long de ma vie n'a jamais été violent. Il est à l'image de celui de mes parents : humble et mesuré. Un combat tranquille.
       >
       > Mes parents sont arrivés en France dans un dénuement total. À la détresse matérielle s'est ajoutée une profonde détresse morale, car ils ont mal vécu l'absence de reconnaissance de leur sacrifice pour la France. Cependant, ils n'ont eu de cesse de nous transmettre les valeurs fondamentales de la République parce qu'ils souhaitaient avant tout que leurs enfants se fondent dans la société française. (Hafida Chabi)
-    original: true
+    machineTranslated: false
 downloads: null
 ---

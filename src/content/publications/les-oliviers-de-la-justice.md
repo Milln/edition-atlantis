@@ -15,28 +15,28 @@ back: null
 description:
   de:
     text: |-
-      Jemand sagte, man müsse eine Pressemitteilung für die Zeitungen verfassen, und wir schrieben sie auf dem Balkon mit den üblichen Worten. „... Er gehörte zu jenen Siedlern der ersten Stunde, die durch ihre Arbeit die Mitidja fruchtbar gemacht haben. Mit ihm erlischt eine der letzten Figuren dieser Generation...“ Trotz der Konvention der Worte war es wahr. Es fasste sein Leben gut zusammen.
+      Jemand sagte, man müsse eine Mitteilung für die Zeitungen aufsetzen, und wir schrieben sie auf dem Balkon, mit den üblichen Wendungen. „... Er gehörte zu jenen Siedlern der ersten Stunde, die durch ihre Arbeit die Mitidja fruchtbar gemacht haben. Mit ihm erlischt eine der letzten Gestalten dieser Generation ...“ So konventionell die Worte auch klangen – es war wahr. Es fasste sein Leben treffend zusammen.
 
-      Les Oliviers de la Justice (1959) ist ein Buch der Zärtlichkeit und Emotion, manchmal des Zorns – vor allem aber der Dankbarkeit, in dem die realen – und oft geheimen und „unterirdischen“ – Beziehungen zwischen Muslimen und Europäern geschildert werden. So zeichnet sich durch eine besondere Erfahrung ein Bild der algerischen Seele und Sensibilität ab.
+      Les Oliviers de la Justice (1959) ist ein Buch voller Zärtlichkeit und Empfindung, bisweilen auch des Zorns – vor allem aber der Dankbarkeit, in dem die wahren – und oft verborgenen und „untergründigen“ – Beziehungen zwischen Muslimen und Europäern gezeichnet werden. So entsteht aus einer persönlichen Erfahrung heraus ein Bild der algerischen Seele und Empfindsamkeit.
 
-      Der Autor wollte die Wahrheit besingen, die der Menschen – diejenige, die Verständnis und Liebe weckt.
+      Der Autor wollte die Wahrheit zum Klingen bringen – die Wahrheit der Menschen, jene, die Verstehen und Liebe weckt.
 
-      Es ist daher trotz allem auch ein Buch der Hoffnung.
+      Es ist daher, trotz allem, auch ein Buch der Hoffnung.
 
-      Mit einem neuen Vorwort des Autors und mehreren Dokumenten zum Film von James Blue und Jean Pélégri, Les Oliviers de la Justice, gedreht in Algerien Ende 1961 bis Anfang 1962, sowie Fotos aus dem Film und vom Bauernhof der Pélégris (aufgenommen im April 1990).
-    original: false
+      Mit einem neuen Vorwort des Autors und mehreren Dokumenten zum Film Les Oliviers de la Justice von James Blue und Jean Pélégri, gedreht in Algerien Ende 1961 / Anfang 1962, sowie Fotos aus dem Film und vom Hof der Familie Pélégri (aufgenommen im April 1990).
+    machineTranslated: true
   en:
     text: |-
-      Someone said we had to write a press release for the newspapers, and we wrote it on the balcony, using the customary words. "... He was one of those first-generation settlers who, through their labor, fertilized the Mitidja. With him, one of the last figures of that generation passes away..." Despite the conventionality of the words, it was true. It summarized his life well.
+      Someone said we needed to draft a notice for the newspapers, and we wrote it out on the balcony, using the customary words. "... He was one of those pioneering early settlers who, through their labor, made the Mitidja fertile. With him passes one of the last figures of that generation..." Conventional as the words were, it was true. It summed up his life well.
 
-      Les Oliviers de la Justice (1959) is a book of tenderness and emotion, sometimes of anger – but above all of gratitude, where the real – and often secret and "underground" – relationships between Muslims and Europeans are depicted. Thus, through a particular experience, a portrait of the Algerian soul and sensitivity is drawn.
+      Les Oliviers de la Justice (1959) is a book of tenderness and emotion, at times of anger – yet above all of gratitude, portraying the real – and often hidden, "subterranean" – bonds between Muslims and Europeans. Through one lived experience, a portrait of the Algerian soul and sensibility thus emerges.
 
-      The author wanted to make the truth sing, that of men – the one that makes one understand and love.
+      The author sought to make the truth sing—human truth, the kind that awakens understanding and love.
 
-      It is therefore, despite everything, a book of hope.
+      It is therefore also, despite everything, a book of hope.
 
-      With a new preface by the author and several documents on the film by James Blue and Jean Pélégri, Les Oliviers de la Justice, filmed in Algeria in late 1961 and early 1962, as well as photos from the film and of the Pélégri farm (taken in April 1990).
-    original: false
+      With a new preface by the author and several documents on the film by James Blue and Jean Pélégri, Les Oliviers de la Justice, shot in Algeria in late 1961 and early 1962, along with stills from the film and photographs of the Pélégri family farm (taken in April 1990).
+    machineTranslated: true
   fr:
     text: |-
       Quelqu’un a dit qu’il fallait rédiger un communiqué pour les journaux, et nous l’avons écrit sur le balcon, avec les mots d’usage. "... Il faisait partie de ces colons de la première heure qui par leur travail ont fertilisé la Mitidja. Avec lui, c’est une des dernières figures de cette génération qui s’éteint..." Malgré la convention des mots, c’était vrai. Cela résumait bien sa vie.
@@ -48,6 +48,6 @@ description:
       C’est donc aussi, malgré tout, un livre d’espoir.
 
       Avec une nouvelle préface de l’auteur et plusieurs documents sur le film de James Blue et Jean Pélégri, Les Oliviers de la Justice, tourné en Algérie fin 1961 début 1962, ainsi que des photos du film et de la ferme des Pélégri (prises en avril 1990).
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -87,8 +87,6 @@ if (typeof publication.data.description === 'string') {
   const langPriority = [pageLang, 'en', 'de', 'fr'].filter(
     (l, i, arr) => arr.indexOf(l) === i
   ) as ('de' | 'en' | 'fr')[];
-  const originalLang = (['de', 'en', 'fr'] as const).find((l) => desc[l]?.original === true);
-
   let selectedLang: 'de' | 'en' | 'fr' | undefined;
   for (const l of langPriority) {
     if (desc[l]?.text) {
@@ -99,9 +97,7 @@ if (typeof publication.data.description === 'string') {
 
   if (selectedLang && desc[selectedLang]) {
     fullDescription = desc[selectedLang]!.text;
-    if (originalLang && selectedLang !== originalLang) {
-      isMachineTranslated = true;
-    }
+    isMachineTranslated = desc[selectedLang]!.machineTranslated === true;
   }
 }
 

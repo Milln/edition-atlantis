@@ -15,40 +15,40 @@ back: /images/publications/la-guerre-dalgerie-une-guerre-sainte_back.jpg
 description:
   de:
     text: |-
-      ### Arabischer Islamismus im Algerienkrieg
+      ### Der Arabo-Islamismus im Algerienkrieg
 
       *Vorwort von Guy Pervillé*
 
-      Zwei Jahre nach seiner ersten Studie zur religiösen Dimension des Algerienkrieges kehrt Roger Vétillard zu diesem heiklen Thema zurück, das lange Zeit von Historikern verborgen, vernachlässigt oder sogar ignoriert wurde.
+      Zwei Jahre nach seiner ersten Studie zur religiösen Dimension des Algerienkrieges kehrt Roger Vétillard zu diesem heiklen Thema zurück, das von Historikern lange Zeit verschwiegen, vernachlässigt oder gar ignoriert wurde.
 
-      Dank der wertvollen Rückmeldungen seiner Kollegen und Leser sowie im Anschluss an seine noch tiefgreifenderen Forschungen ist er in der Lage, uns eine neue, noch umfangreichere und relevantere Studie zu präsentieren, in der er die bereits vorhandenen Ergebnisse durch neue Aspekte, Zeugenaussagen, Referenzen und Präzisierungen aktualisiert und umfassend bereichert hat, während er gleichzeitig auf bisher unveröffentlichte Dokumente zurückgriff.
+      Dank der wertvollen Rückmeldungen seiner Kollegen und Leser sowie auf der Grundlage noch weiter vertiefter Forschungen kann er uns eine neue, noch umfassendere und fundiertere Studie vorlegen, in der er die bisherigen Ergebnisse durch neue Aspekte, Zeitzeugenberichte, Quellenbelege und Präzisierungen aktualisiert und reichhaltig ergänzt hat – unter Rückgriff auf bislang unveröffentlichte Dokumente.
 
-      Das Fazit bleibt dasselbe: Wie bei den vorangegangenen Aufständen hatte der Algerienkrieg oft den Charakter eines echten Dschihad. Roger Vétillard analysiert die Identitäten und Strategien der jeweiligen Hauptakteure, die es verstanden, ihre arabisch-islamische Vision des zukünftigen algerischen Algeriens sowohl durchzusetzen als auch zu verbergen – während sie alle, die sich ihnen widersetzten, marginalisierten, eliminierten oder vertrieben.
+      Die Bilanz ist dieselbe geblieben: Wie schon die vorangegangenen Aufstände trug auch der Algerienkrieg vielfach den Charakter eines wahren Dschihad. Roger Vétillard analysiert die Identitäten und jeweiligen Strategien der Hauptakteure, die es verstanden, ihre arabisch-islamische Vision des künftigen „algerischen Algeriens“ zugleich durchzusetzen und zu verbergen – während sie all jene, die sich ihr widersetzten, marginalisierten, eliminierten oder vertrieben.
 
-      Vor allem beschreibt er die bedeutende Rolle der Ulema bei der Vorbereitung des Aufstands sowie ihren Einfluss in den Reihen der F.L.N. während des Konflikts und im Machtzentrum des neuen muslimischen Algeriens.
+      Vor allem aber beschreibt er die bedeutende Rolle der Ulema bei der Vorbereitung des Aufstands sowie ihren Einfluss in den Reihen der F.L.N. während des Konflikts wie auch im Machtzentrum des neuen muslimischen Algeriens.
 
-      302 Seiten - etwa dreißig Abbildungen
+      302 Seiten – rund dreißig Abbildungen
 
-      Siehe auch im Anhang (siehe Seitenende): Wolf Albes - Der Algerienkrieg aus der Sicht von sechs ehemaligen deutschen Kämpfern der Fremdenlegion
-    original: false
+      Siehe auch das beigefügte Dokument (am Seitenende): Wolf Albes – La guerre d'Algérie vue par six anciens combattants allemands de la Légion étrangère (Der Algerienkrieg aus der Sicht von sechs deutschen Veteranen der Fremdenlegion)
+    machineTranslated: true
   en:
     text: |-
-      ### Arab Islamism in the Algerian War
+      ### Arabo-Islamism in the Algerian War
 
       *Preface by Guy Pervillé*
 
-      Two years after his first study on the religious dimension of the Algerian War, Roger Vétillard returns to this delicate subject, long hidden, neglected, or even ignored by historians.
+      Two years after his first study on the religious dimension of the Algerian War, Roger Vétillard returns to this delicate subject, long concealed, neglected, or even ignored by historians.
 
-      Thanks to the valuable feedback from his colleagues and readers, and following his even more in-depth research, he is able to present a new study, even more extensive and relevant, in which he has updated and amply enriched the existing results with new aspects, testimonies, references, and clarifications, all while utilizing previously unpublished documents.
+      Thanks to valuable feedback from his colleagues and readers, and following even more extensive research, he now presents a new, broader, and even more incisive study in which he updates and richly expands upon his earlier findings with new facets, testimonies, references, and clarifications, while drawing on previously unpublished documents.
 
-      The conclusion remains the same: like the previous revolts, the Algerian War often took on the character of a true jihad. Roger Vétillard analyzes the respective identities and strategies of the main actors who knew how to both impose and hide their Arab-Islamic vision of the future Algerian Algeria – while marginalizing, eliminating, or expelling all those who opposed it.
+      The assessment remains unchanged: like earlier revolts, the Algerian War often took on the character of a true jihad. Roger Vétillard analyzes the identities and respective strategies of the principal actors who managed to both impose and conceal their Arab-Islamic vision of the future Algerian Algeria—while marginalizing, eliminating, or expelling all those who opposed it.
 
-      Above all, he describes the important role of the Ulema in the preparation of the uprising as well as their influence within the ranks of the F.L.N. during the conflict, as well as at the center of power of the new Muslim Algeria.
+      Above all, he describes the major role played by the ulema in preparing the uprising, as well as their influence within the ranks of the F.L.N. during the conflict and at the seat of power in the new Muslim Algeria.
 
-      302 pages - about thirty illustrations
+      302 pages – some thirty illustrations
 
-      Also consult the attachment (see bottom of page): Wolf Albes - The Algerian War as seen by six former German combatants of the Foreign Legion
-    original: false
+      See also the attached document (at bottom of page): Wolf Albes – La guerre d'Algérie vue par six anciens combattants allemands de la Légion étrangère (The Algerian War as seen by six German veterans of the Foreign Legion)
+    machineTranslated: true
   fr:
     text: |-
       ### L'arabo-islamisme dans la guerre d'Algérie
@@ -66,7 +66,7 @@ description:
       302 pages - une trentaine d'illustrations
 
       À consulter aussi en pièce jointe (voir en bas de page) : Wolf Albes - La guerre d'Algérie vue par six anciens combattants allemands de la Légion étrangère
-    original: true
+    machineTranslated: false
 downloads:
   - label: Wolf Albes – La guerre d'Algérie vue par six anciens combattants allemands de la Légion étrangère
     file: /downloads/Wolf-Albes---La-guerre-dAlgrie-vue-par-six-anciens-combattants-allemands-de-la-Lgion-trangre---23-04-2020.pdf

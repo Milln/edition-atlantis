@@ -15,19 +15,19 @@ back: /images/publications/la-guerre-de-troie-commence-demain_back.jpg
 description:
   de:
     text: |-
-      Dieser Titel klingt bereits wie der ironische Auftakt eines Wortgefechts gegen Jean Giraudoux. Tragikomödie oder Posse, mag sich der Leser fragen, je nachdem, ob er zum Ernst neigt, der durch ein Augenzwinkern aufgelockert wird, oder zur Leichtigkeit des Schreibstils. Brune hat sich für "Unterhaltung" entschieden.
+      Schon dieser Titel sitzt wie ein Hieb – der ironische Auftakt zu einem literarischen Wortgefecht mit Jean Giraudoux. Tragikomödie oder übermütige Skizze, mag sich der Leser fragen, je nachdem, ob er dem durch ein Augenzwinkern aufgelockerten Ernst zuneigt oder der Leichtigkeit der Feder. Brune hat sich für „Divertissement“ – geistreiche Unterhaltung – entschieden.
 
       > **Agamemnon:** Wir möchten wissen, ob Paris dich entführt hat, Helena.
       >
-      > **Helena:** Es wäre für mich schwierig gewesen, allein schwimmend die Küste Asiens zu erreichen.
+      > **Helena:** Es wäre für mich schwierig gewesen, allein loszuziehen und bis zur Küste Asiens zu schwimmen.
       >
-      > **Agamemnon:** Gewiss!... Aber hat Paris dich mit Gewalt mitgenommen, nach einem kurzen Kampf und trotz deiner Proteste, deiner Schreie? Hast du Menelaos nicht um Hilfe gerufen?
+      > **Agamemnon:** Gewiss!... Aber hat Paris dich gewaltsam mitgenommen, nach einem kurzen Kampf und trotz deiner Proteste, deiner Schreie? Hast du Menelaos nicht zu Hilfe gerufen?
       >
-      > **Helena:** Nein. Ich wollte ihn nicht stören.
+      > **Helena:** Nein. Ich habe es vorgezogen, ihn nicht zu stören.
       >
-      > **Agamemnon:** Eine Frau, die entführt wird, stört ihren Ehemann nicht, wenn sie ihn ruft.
+      > **Agamemnon:** Eine Frau, die entführt wird, stört ihren Ehemann nicht, wenn sie nach ihm ruft.
       >
-      > **Helena:** Liebende brauchen keine Warnung, um zu ahnen, dass ein Mädchen sie verlässt, Agamemnon. Bei Ehemännern ist das nicht immer der Fall. Sie sind gern zerstreut. Sie bemerken das Verschwinden ihrer Ehefrau nie und erfahren es in der Regel erst durch das Gerücht der Leute, wenn es ohrenbetäubend wird.
+      > **Helena:** Liebende brauchen keine Warnung, um zu ahnen, dass ein Mädchen sie verlässt, Agamemnon. Bei Ehemännern ist das nicht immer so. Sie sind nur allzu gern zerstreut. Sie bemerken den Fortgang ihrer Gattin nie und erfahren davon in der Regel erst durch das Gerede der Leute, wenn es ohrenbetäubend wird.
       >
       > **Agamemnon:** Also hat Menelaos nichts gesehen?
       >
@@ -36,22 +36,22 @@ description:
       > **Agamemnon:** Und du behauptest, dass Paris dir keine Gewalt angetan hat. Er hat zum Beispiel nicht deine Kleider zerrissen?
       >
       > **Helena:** Nein! Ich war nackt.
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      This title already rings out like the ironic premises of a joust launched against Jean Giraudoux. Tragicomedy or farce, the reader might ask themselves depending on whether they lean toward the serious, lightened by a wink, or toward the lightness of the writing. Brune has chosen "entertainment."
+      This title already snaps like the ironic opening salvo of a joust launched against Jean Giraudoux. Tragicomedy or playful spoof, the reader may wonder, depending on whether one inclines toward seriousness—leavened with a wink—or toward lightness of touch. Brune has chosen "divertissement."
 
-      > **Agamemnon:** We wish to know if Paris abducted you, Helen.
+      > **Agamemnon:** We wish to know whether Paris abducted you, Helen.
       >
-      > **Helen:** It was difficult for me to leave alone, by swimming, all the way to the coast of Asia.
+      > **Helen:** I could hardly have set off alone and swum all the way to the coast of Asia.
       >
-      > **Agamemnon:** Indeed!... But did Paris take you by force, after a short struggle and despite your protests, your cries? Did you not call Menelaus for help?
+      > **Agamemnon:** Indeed!... But did Paris carry you off by force, after a brief struggle and despite your protests, your cries? Did you not call Menelaus for help?
       >
       > **Helen:** No. I preferred not to disturb him.
       >
-      > **Agamemnon:** A woman who is being abducted does not disturb her husband if she calls him.
+      > **Agamemnon:** A woman being abducted does not disturb her husband by calling to him.
       >
-      > **Helen:** Lovers do not need to be alerted to guess that a girl is leaving them, Agamemnon. It is not always the same for husbands. They are willingly distracted. They never notice the departure of their spouse and generally only learn of it from the popular rumor when it becomes deafening.
+      > **Helen:** Lovers do not need to be alerted to guess that a girl is leaving them, Agamemnon. It is not always the same with husbands. They are conveniently absent-minded. They never notice their wife's departure and generally learn of it only from public rumor once it becomes deafening.
       >
       > **Agamemnon:** So Menelaus saw nothing?
       >
@@ -60,7 +60,7 @@ description:
       > **Agamemnon:** And you maintain that Paris did not use violence against you. He did not tear your clothes, for example?
       >
       > **Helen:** No! I was naked.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       Ce titre claque déjà comme les ironiques prémices d'une joute lancée contre Jean Giraudoux. Tragi-comédie ou pochade, peut se demander le lecteur selon qu'il incline vers le sérieux, aéré d'un clin d'œil, ou vers la légèreté d'écriture. Brune a choisi "divertissement".
@@ -84,6 +84,6 @@ description:
       > **Agamemnon :** Et tu affirmes que Paris ne t'a pas fait violence. Il n'a pas déchiré tes vêtements, par exemple ?
       >
       > **Hélène :** Non ! J'étais nue.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

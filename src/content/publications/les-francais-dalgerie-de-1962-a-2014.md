@@ -17,60 +17,60 @@ description:
     text: |-
       ### Eine immer noch klaffende Wunde...
 
-      *Vorwort von Thierry Rolando, Nationaler Präsident des Cercle algérianiste.*
+      *Vorwort von Thierry Rolando, nationaler Präsident des Cercle algérianiste.*
 
-      - Wer sind die Pieds-Noirs, diese Franzosen, die 1962 aus Algerien verbannt wurden, nach 132 Jahren französischer Präsenz in diesem Land, das sie mit aufgebaut hatten, und nach 8 Jahren eines Bürgerkriegs, der es zerriss?
+      - Wer sind die Pieds-Noirs, diese Franzosen, die 1962 aus Algerien ins Exil getrieben wurden – nach 132 Jahren französischer Präsenz in diesem Land, das sie geschaffen hatten, und nach 8 Jahren eines Bürgerkriegs, der es zerriss?
       - Warum werden sie so genannt?
-      - Was genau war ihre Geschichte und die Tragödie ihres Exodus?
-      - Wie haben sie sich in Frankreich integriert?
-      - Was sind die Beweggründe, die sie dazu bringen, sich zusammenzuschließen und für den Erhalt ihrer Identität, ihrer Kultur und ihres kollektiven Gedächtnisses zu kämpfen?
-      - Was bleibt von dieser Kultur, den Traditionen und der Persönlichkeit dieses entwurzelten Volkes?
-      - Was sind auch heute noch ihre Forderungen sowie die der Harkis, ihrer Leidensgenossen?
-      - Wie sind ihre Gefühle gegenüber den Algeriern, Algerien und Frankreich sowie ihre politischen Haltungen?
-      - Was sind die Gründe für ihren Zorn und welche Akten sind noch offen?
-      - Was geschieht mit ihren Friedhöfen, die sie jenseits des Mittelmeers zurückgelassen haben?
-      - Was sind ihre Vereinigungen, Versammlungen, Zeitungen und Internetseiten? Wie positionieren sich ihre Kinder und Enkelkinder?
-      - Hat dieses Volk von Pionieren, das von seinen Wurzeln abgeschnitten ist, eine Zukunft?
+      - Wie genau verliefen ihre Geschichte und die Tragödie ihres Exodus?
+      - Wie haben sie sich im französischen Mutterland eingegliedert?
+      - Was bewegt sie dazu, sich zusammenzuschließen und für die Bewahrung ihrer Identität, ihrer Kultur und ihres kollektiven Gedächtnisses zu kämpfen?
+      - Was bleibt von dieser Kultur, den Traditionen und der Eigenart dieses entwurzelten Volkes?
+      - Was sind auch heute noch ihre Forderungen – ebenso wie jene der Harkis, ihrer Leidensgenossen?
+      - Welche Gefühle hegen sie gegenüber den Algeriern, Algerien und Frankreich, und welche politischen Haltungen vertreten sie?
+      - Was sind die Gründe für ihren Zorn und welche offenen Fragen harren noch einer Klärung?
+      - Was geschieht mit ihren jenseits des Mittelmeers zurückgelassenen Friedhöfen?
+      - Welches sind ihre Vereinigungen, Zusammenkünfte, Zeitungen und Internetseiten? Wie verorten sich ihre Kinder und Enkelkinder?
+      - Hat dieses von seinen Wurzeln abgeschnittene Pioniervolk eine Zukunft?
 
-      Auf all diese Fragen wollte Maurice Calmein in diesem Buch antworten, um den Teufelskreis der Desinformation zu durchbrechen, der dieses Kapitel der französischen Geschichte viel zu lange erstickt hat, und um diesen Franzosen aus Algerien eine Stimme zu geben, die ihren Landsleuten im Mutterland noch weitgehend unbekannt sind.
+      Auf all diese Fragen wollte Maurice Calmein in diesem Buch antworten, um aus dem festgefahrenen Gleis der Desinformation auszubrechen, die dieses Kapitel der französischen Geschichte allzu lange erstickt hat, und um jenen Franzosen Algeriens das Wort zu erteilen, die ihren Mitbürgern im Mutterland noch immer weitgehend unbekannt sind.
 
-      Diese Antworten sind umso fundierter, da der Autor, der 1947 in Oran geboren wurde, selbst einer von ihnen ist und seit seinem 16. Lebensjahr in Pied-Noir-Bewegungen aktiv war. Er hat sogar mehrere davon gegründet und geleitet. Dies ist das vierte Buch, das er seinen Landsleuten und der Geschichte des französischen Algeriens widmet.
+      Diese Antworten sind umso fundierter, als der 1947 in Oran geborene Autor selbst einer von ihnen ist und sich seit seinem 16. Lebensjahr in Pied-Noir-Bewegungen engagiert hat. Mehrere davon hat er selbst ins Leben gerufen und geleitet. Dieses Buch ist das vierte, das er seinen Landsleuten und der Geschichte des französischen Algeriens widmet.
 
       Maurice Calmein ist Ritter der Ehrenlegion und des Nationalen Verdienstordens.
 
-      432 Seiten, mehrere Fotos, Karten usw.
+      432 Seiten, zahlreiche Fotos, Karten usw.
 
-      Neue, überarbeitete und korrigierte Auflage der Ausgabe von 2012.
-    original: false
+      Neue, durchgesehene und korrigierte Auflage der Ausgabe von 2012.
+    machineTranslated: true
   en:
     text: |-
       ### A still gaping wound...
 
       *Preface by Thierry Rolando, National President of the Cercle algérianiste.*
 
-      - Who are the Pieds-Noirs, those French people exiled from Algeria in 1962 after 132 years of French presence in this country they had helped create, and 8 years of a civil war that tore it apart?
+      - Who are the Pieds-Noirs, those French people exiled from Algeria in 1962 after 132 years of French presence in this country they had created, and 8 years of a civil war that tore it apart?
       - Why are they called that?
       - What exactly was their history and the tragedy of their exodus?
       - How did they integrate into mainland France?
-      - What are the motivations that drive them to band together and fight for the preservation of their identity, their culture, and their collective memory?
-      - What remains of this culture, the traditions, and the personality of this uprooted people?
+      - What motivates them to band together and fight to safeguard their identity, their culture, and their collective memory?
+      - What remains of that culture, those traditions, and the character of this uprooted people?
       - What are their demands even today, as well as those of the Harkis, their brothers in misfortune?
-      - What are their feelings regarding Algerians, Algeria, and France, and what are their political attitudes?
-      - What are the reasons for their anger, and which files remain pending?
-      - What is becoming of their cemeteries left behind across the Mediterranean?
-      - What are their associations, their gatherings, their newspapers, and their websites? How do their children and grandchildren position themselves?
-      - Does this people of pioneers, cut off from their roots, have a future?
+      - What are their feelings toward Algerians, Algeria, and France, and what are their political attitudes?
+      - What are the reasons for their anger, and which unresolved issues remain pending?
+      - What is becoming of the cemeteries they left behind across the Mediterranean?
+      - What are their associations, their gatherings, their newspapers, and their websites? Where do their children and grandchildren stand?
+      - Does this people of pioneers, cut off from its roots, have a future?
 
-      It is to all these questions that Maurice Calmein wanted to respond in this book, to break out of the rut of disinformation that has for too long stifled this page of the history of France and to give a voice to these French people of Algeria who are still very much unknown to their fellow metropolitan citizens.
+      These are all the questions Maurice Calmein set out to answer in this book, to break free from the rut of disinformation that has for too long stifled this chapter of French history and to give a voice to these French people of Algeria, who remain largely unknown to their fellow citizens in mainland France.
 
-      The responses are all the more substantiated as the author, born in 1947 in Oran, is one of them and has been active in Pied-Noir movements since the age of 16. He has even created and led several. This book is the fourth he has dedicated to his compatriots and to the history of French Algeria.
+      These answers are all the more solidly grounded as the author, born in Oran in 1947, is one of them and has been active in Pied-Noir movements since the age of 16, having even founded and led several of them. This book is the fourth he has devoted to his compatriots and to the history of French Algeria.
 
-      Maurice Calmein is a Knight of the Legion of Honor and the National Order of Merit.
+      Maurice Calmein is a Knight of the Legion of Honor and of the National Order of Merit.
 
-      432 pages, several photos, maps, etc.
+      432 pages, numerous photos, maps, etc.
 
       New, revised, and corrected edition of the 2012 edition.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Une plaie toujours béante...
@@ -99,7 +99,7 @@ description:
       432 pages, plusieurs photos, cartes etc.
 
       Nouvelle édition revue et corrigée de l'édition de 2012.
-    original: true
+    machineTranslated: false
 downloads:
   - label: Table des matières
     file: /downloads/Calmein-50-Table-Internet.pdf

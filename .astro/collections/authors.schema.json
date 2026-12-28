@@ -19,7 +19,7 @@
                 "text": {
                   "type": "string"
                 },
-                "original": {
+                "machineTranslated": {
                   "type": "boolean"
                 }
               },
@@ -33,7 +33,7 @@
                 "text": {
                   "type": "string"
                 },
-                "original": {
+                "machineTranslated": {
                   "type": "boolean"
                 }
               },
@@ -47,7 +47,7 @@
                 "text": {
                   "type": "string"
                 },
-                "original": {
+                "machineTranslated": {
                   "type": "boolean"
                 }
               },

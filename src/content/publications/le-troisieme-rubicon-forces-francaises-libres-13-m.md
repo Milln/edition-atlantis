@@ -15,56 +15,56 @@ back: /images/publications/le-troisieme-rubicon-forces-francaises-libres-13-m_ba
 description:
   de:
     text: |-
-      ### Der dritte Rubikon: Vom Widerstand zur OAS
+      ### Der dritte Rubikon: Von der Résistance zur OAS
 
       Daniel Pouilly widmet diesen beeindruckenden Bericht der Geschichte seines Vaters, der dreimal den Rubikon überschritt:
 
-      - zunächst, indem er dem Aufruf de Gaulles folgte, um in den Freien Französischen Streitkräften von General Leclerc bis zur Befreiung zu kämpfen;
-      - dann während des Aufstands vom Mai 1958 in Algerien, um sich dem Ruf an den vermeintlich „berühmtesten der Franzosen“ anzuschließen, der den totalitären Terrorismus der FLN beenden sollte;
-      - schließlich angesichts des Verrats durch de Gaulle, um am Kampf der OAS teilzunehmen, dem einzigen Mittel, die Seinen vor dem Tod und dem Exil zu verteidigen.
+      - zunächst, indem er dem Aufruf de Gaulles folgte, um in den Freien Französischen Streitkräften (Forces françaises libres) unter General Leclerc bis zur Befreiung Frankreichs zu kämpfen;
+      - sodann während des Aufstands vom Mai 1958 in Algerien, um sich dem Appell an den „berühmtesten der Franzosen“ anzuschließen, der dem totalitären Terrorismus der FLN ein Ende setzen sollte;
+      - schließlich angesichts des Verrats durch de Gaulle, um sich am Kampf der OAS zu beteiligen – dem einzigen Mittel, die Seinen vor Tod und Exil zu schützen.
 
       ### Gegen die Verfälschung der Geschichte
 
-      Über diese Zeit wieder zu sprechen, schmerzte meinen Vater. Die Bitterkeit der Niederlage, die des verlorenen Algeriens, aber vor allem die der verfälschten Geschichte, schändlich, niederträchtig, ehrlos: die Lügen und die Verleumdung, die die Pieds-Noirs als Faschisten und Mörder darstellten, die französische Armee als eine Bande von Folterknechten, die Kolonialisierung als ein zerstörerisches Werk, die Terroristen der FLN und ihre französischen Unterstützer als Musterbeispiele an Tugend und Humanismus.
+      Wieder über jene Zeit zu sprechen, schmerzte meinen Vater. Die Bitterkeit über die Niederlage, über das verlorene Algerien, vor allem aber über die schändliche, niederträchtige und entehrende Verfälschung der Geschichte: die Lügen und Verleumdungen, die die Pieds-Noirs als Faschisten und Mörder hinstellten, die französische Armee als eine Bande von Folterknechten, die Kolonisation als ein Werk der Zerstörung und die Terroristen der FLN samt ihren französischen Unterstützern als Musterbeispiele an Tugend und Humanismus.
 
       ### Daniel Pouilly: "Das war die OAS..."
 
-      Es liegt an uns, zur Feder zu greifen, um an das Drama der Aufgabe Algeriens zu erinnern, das einem skrupellosen Machtapparat geschuldet war, der es eilig hatte, um jeden Preis Schluss zu machen, während er seine Staatsangehörigen verriet und sie ihren totalitären und islamistischen Feinden auslieferte.
+      Es liegt an uns, zur Feder zu greifen, um an das Drama der Preisgabe Algeriens zu erinnern – verschuldet durch eine skrupellose Staatsmacht, die es eilig hatte, um jeden Preis einen Schlussstrich zu ziehen, und dabei ihre eigenen Staatsangehörigen verriet und ihren totalitären und islamistischen Feinden auslieferte.
 
-      Ich möchte unser Leiden und unsere Angst angesichts des Terrorismus der FLN verständlich machen, aber auch unsere Entschlossenheit, uns bis zum Ende zu verteidigen, da es niemand für uns getan hat.
+      Ich möchte unser Leiden und unsere Angst angesichts des Terrorismus der FLN begreiflich machen, aber auch unsere Entschlossenheit, uns bis zum Äußersten zu verteidigen, da es sonst niemand für uns tat.
 
-      Ich möchte, dass diejenigen, die diesen Bericht lesen, niemals vergessen: ein Volk, das von Exil und Tod bedroht ist, Männer und Frauen, über denen Schlachten, Vergewaltigung und Entführung schweben und die sich versammeln, um sich zu verteidigen, das war die OAS.
+      Ich möchte, dass diejenigen, die diesen Bericht lesen, eines niemals vergessen: ein Volk, das von Exil und Tod bedroht ist, Männer und Frauen, denen Kehlendurchschneiden, Vergewaltigung und Entführung drohen und die sich zusammenschließen, um sich zu verteidigen – das war die OAS.
 
       Romanhafte historische Erzählung
 
       Vorwort von Wolf Albes
-    original: false
+    machineTranslated: true
   en:
     text: |-
       ### The Third Rubicon: From the Resistance to the OAS
 
       Daniel Pouilly dedicates this impressive account to the story of his father, who crossed the Rubicon three times:
 
-      - first, by following De Gaulle's call to fight in General Leclerc's Free French Forces until the Liberation;
-      - then, during the May 1958 uprising in Algeria, to join the call to the "most illustrious of Frenchmen," supposedly to put an end to the FLN's totalitarian terrorism;
-      - finally, in the face of De Gaulle's betrayal, to participate in the fight of the OAS, the only way to defend his own against death and exile.
+      - first, by answering De Gaulle's call to fight in General Leclerc's Free French Forces until the Liberation;
+      - next, during the May 1958 uprising in Algeria, to join the appeal to the "most illustrious of Frenchmen," who was supposed to put an end to the FLN's totalitarian terrorism;
+      - finally, in the face of De Gaulle's betrayal, to take part in the struggle of the OAS, the only way to defend his own against death and exile.
 
       ### Against the falsification of history
 
-      Speaking about this period again was painful for my father. The bitterness of defeat, that of lost Algeria, but especially that of the falsification of history, shameful, abject, dishonorable: the lies and slander that portrayed the Pieds-Noirs as fascists and murderers, the French army as a band of torturers, colonization as a destructive work, and the FLN terrorists and their French supporters as paragons of virtue and humanism.
+      Speaking of that period again pained my father. The bitterness of defeat, of a lost Algeria, and above all of a shameful, abject, dishonoring falsification of history: the lies and slander that cast the Pieds-Noirs as fascists and murderers, the French army as a gang of torturers, colonization as a work of destruction, and the FLN terrorists and their French supporters as paragons of virtue and humanism.
 
-      ### Daniel Pouilly: "This is what the OAS was..."
+      ### Daniel Pouilly: "That is what the OAS was..."
 
-      It is up to us to take up the pen to evoke the drama of the abandonment of Algeria, due to an unscrupulous power, in a hurry to finish at any price, while betraying its nationals and delivering them to its totalitarian and Islamist enemies.
+      It falls to us to take up the pen to recount the drama of the abandonment of Algeria, brought about by an unscrupulous government in a hurry to be done with it at any price, betraying its own nationals and handing them over to its totalitarian and Islamist enemies.
 
-      I would like to make our suffering and our anguish in the face of FLN terrorism understood, but also our determination to defend ourselves to the end, since no one did it for us.
+      I want readers to understand our suffering and our anguish in the face of FLN terrorism, as well as our determination to defend ourselves to the very end, since no one else did it for us.
 
-      I would like those who read this account to never forget this: a people threatened with exile and death, men and women over whom slaughter, rape, and abduction loom, who gather to defend themselves, that is what the OAS was.
+      I hope that those who read this account will never forget this: a people threatened with exile and death, men and women over whom throat-slitting, rape, and abduction loomed, coming together to defend themselves—that is what the OAS was.
 
-      Fictionalized historical narrative
+      Fictionalized historical account
 
       Foreword by Wolf Albes
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Le Troisième Rubicon : de la Résistance à l'OAS
@@ -90,7 +90,7 @@ description:
       Récit historique romancé
 
       Avant-propos de Wolf Albes
-    original: true
+    machineTranslated: false
 downloads:
   - label: Avant-propos de l'éditeur
     file: /downloads/Pouilly---Troisime-Rubicon---Avant-propos-diteur.pdf

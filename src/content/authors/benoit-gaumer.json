@@ -2,16 +2,16 @@
   "name": "Benoît Gaumer",
   "bio": {
     "de": {
-      "text": "Benoît Gaumer hat nacheinander in Tunesien, Frankreich, aber auch in Algerien und Québec praktiziert und im Bereich der öffentlichen Gesundheit gelehrt. Genau wie Fernand Destaing ist er ein leidenschaftlicher Kenner der Medizingeschichte und ein großer Liebhaber des Maghreb.",
-      "original": false
+      "text": "Benoît Gaumer war nacheinander in Tunesien und Frankreich, aber auch in Algerien und Québec als Arzt für öffentliche Gesundheit (Public Health) tätig und lehrte dieses Fach. Ebenso wie Fernand Destaing begeistert er sich leidenschaftlich für die Geschichte der Medizin und ist ein großer Liebhaber des Maghreb.",
+      "machineTranslated": true
     },
     "en": {
-      "text": "Benoît Gaumer has practiced and taught public health medicine successively in Tunisia, France, as well as in Algeria and Quebec. Just like Fernand Destaing, he is passionate about the history of medicine and a great lover of the Maghreb.",
-      "original": false
+      "text": "Benoît Gaumer has practiced and taught public health medicine successively in Tunisia and France, as well as in Algeria and Quebec. Like Fernand Destaing, he is passionate about the history of medicine and is a great lover of the Maghreb.",
+      "machineTranslated": true
     },
     "fr": {
       "text": "Benoît Gaumer a exercé et enseigné la médecine de santé publique successivement en Tunisie, en France mais aussi en Algérie et au Québec. Tout comme Fernand Destaing, c’est un passionné de l’histoire de la médecine et un grand amoureux du Maghreb.",
-      "original": true
+      "machineTranslated": false
     }
   },
   "photo": "/images/authors/benoit-gaumer.jpg"

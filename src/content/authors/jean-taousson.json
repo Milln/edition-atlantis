@@ -3,15 +3,15 @@
   "bio": {
     "de": {
       "text": "",
-      "original": true
+      "machineTranslated": false
     },
     "en": {
       "text": "",
-      "original": false
+      "machineTranslated": true
     },
     "fr": {
       "text": "",
-      "original": false
+      "machineTranslated": true
     }
   },
   "photo": "/images/authors/jean-taousson.jpg"

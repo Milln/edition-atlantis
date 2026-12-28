@@ -15,30 +15,30 @@ back: /images/publications/alger-mes-iles-aux-mouettes_back.jpg
 description:
   de:
     text: |-
-      Ich habe diese Memoiren aus zwei sehr einfachen Gründen geschrieben.
+      Ich habe diesen Erinnerungsbericht aus zwei ganz einfachen Gründen geschrieben.
 
-      Der erste Grund war das Bedürfnis, die Jahre meiner Kindheit und Jugend in einem Land, das ich sehr geliebt habe, gewissermaßen wieder zu durchleben. Nach Jahren weltweiter Standortwechsel aufgrund der beruflichen Anforderungen meines Mannes verspürte ich das Bedürfnis, zu meinen Wurzeln zurückzufinden.
+      Der erste war das Bedürfnis, die Jahre meiner Kindheit und Jugend in einem Land, das ich sehr geliebt habe, gewissermaßen noch einmal zu durchleben. Nach Jahren ständiger Ortswechsel in aller Welt, wie sie der Beruf meines Mannes mit sich brachte, verspürte ich das Bedürfnis, zu meinen Wurzeln zurückzufinden.
 
-      Der zweite Grund ist der Wunsch nach einer Weitergabe der Erinnerung: das Leben der Franzosen in Algerien zur Zeit der französischen Präsenz durch die Menschen, die ich kannte – Freunde und Familienmitglieder – bekannt zu machen. Ebenso sollen die Kriegsjahre bis zu unserer endgültigen Abreise thematisiert werden.
+      Der zweite Grund entspringt dem Wunsch, Erinnerung weiterzugeben: das Leben der Algerienfranzosen zur Zeit der französischen Präsenz anhand der Menschen bekannt zu machen, die ich gekannt habe – Freunde und Angehörige meiner Familie. Zugleich aber auch an die Kriegsjahre bis zu unserem endgültigen Abschied zu erinnern.
 
       Mit 77 Aquarellen, Skizzen und Fotos der Autorin.
 
       Großformat 30 x 20 cm.
       82 Seiten, davon 36 in Farbe.
-    original: false
+    machineTranslated: true
   en:
     text: |-
       I wrote this memoir for two very simple reasons.
 
-      The first was to satisfy the need to relive, in a sense, the years of my childhood and adolescence in a country that I loved very much. After years of moving across the world due to my husband's professional requirements, I felt the need to find my roots.
+      The first was to satisfy the need to relive, in a sense, the years of my childhood and adolescence in a country I loved deeply. After years of moving around the world due to the demands of my husband's career, I felt the need to reconnect with my roots.
 
-      The second reason is the desire to pass on a legacy: to share the lives of the French in Algeria during the period of French presence through the people I knew, including friends and family members. It is also to evoke the years of war until our final departure.
+      The second reason is the desire to pass on living memory: to make known the life of the French of Algeria during the period of the French presence through the people I knew—friends and members of my family—and also to evoke the war years up to our final departure.
 
-      Featuring 77 watercolors, sketches, and photos by the author.
+      With 77 watercolors, sketches, and photographs by the author.
 
       Large format 30 x 20 cm.
       82 pages, including 36 in color.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       J'ai écrit ce mémoire pour deux raisons très simples.
@@ -51,6 +51,6 @@ description:
 
       Grand format 30 x 20 cm.
       82 pages dont 36 en couleur.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

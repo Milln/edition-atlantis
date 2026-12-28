@@ -17,78 +17,78 @@ description:
     text: |-
       Ich hätte glücklich sein können...
 
-      Ich schlief neben den Feen. Sie blühten auf dem Fenstersims meines Zimmers im Erdgeschoss unseres Hauses. Die Großen sagten, es seien nur Blumen, Fuchsien, aber bei diesem Namen wusste ich, dass sie außergewöhnlich waren.
+      Ich schlief neben den Feen. Sie blühten auf dem Fenstersims meines Zimmers im Erdgeschoss unseres Hauses. Die "Großen" sagten, es seien nur Blumen, Fuchsien, aber bei diesem Namen wusste ich, dass sie außergewöhnlich waren.
 
-      Übrigens hatten sie es mir gesagt... während ich schlief.
+      Übrigens hatten sie es mir selbst gesagt... während meines Schlafs.
 
       Ich hätte glücklich sein können...
 
       Aber ich wurde am 9. Mai 1954 in Oran, im französischen Algerien, geboren. Und ich konnte nicht wissen, dass kaum sechs Monate später der Unabhängigkeitskrieg beginnen würde.
 
-      Und dann regierte meine Großmutter unsere Familie und übte ihre Tyrannei aus.
+      Und dann herrschte meine Großmutter über unsere Familie und übte ihre Tyrannei aus.
 
-      Um der Angst zu entfliehen, die sie in mir weckte, fand ich einen Grund zu leben in der Kunst, dem Klavierspiel, dem Tanz und vor allem im Schreiben.
+      Um der Angst zu entfliehen, die sie mir einflößte, fand ich einen Lebenssinn in der Kunst, im Klavierspiel, im Tanz und vor allem im Schreiben.
 
-      Ich sah, wie sich der reine Himmel meiner Kindheit mit Schatten, Sorgen, den schwarzen Wolken von Bränden und Maschinengewehrsalven füllte.
+      Ich sah, wie sich der reine Himmel meiner Kindheit mit Schatten, Sorgen, den schwarzen Wolken von Bränden und den Salven aus Maschinenpistolen füllte.
 
-      Und das Mittelmeer stellte die Bedrohung eines Exils dar, das uns wie das Schicksal auflauerte.
+      Und das Mittelmeer verkörperte die Drohung eines Exils, das uns wie das Schicksal auflauerte.
 
-      Das Schicksal erfüllte sich und das Paradies meiner Kindheit war endgültig verloren.
+      Das Schicksal erfüllte sich, und das Paradies meiner Kindheit war unwiederbringlich verloren.
 
-      Ich musste etwa fünfzig Jahre warten, um die Kraft zu haben, mich diesen Erinnerungen zu stellen.
+      Ich musste rund fünfzig Jahre warten, bis ich die Kraft fand, mich diesen Erinnerungen zu stellen.
 
-      Ich bin immer noch das Kind vor einem riesigen Meer, gelehnt an einen toten Baum angesichts der Geschichte.
+      Ich bin noch immer das Kind vor einem endlosen Meer, gelehnt an einen toten Baum angesichts der Geschichte.
 
       ### Geschichte einer zerbrochenen Kindheit
 
-      Monique Clavaud wurde 1954 in Oran geboren, sechs Monate vor Beginn eines Aufstands, der das Schicksal eines Volkes verändern sollte.
+      Monique Clavaud wurde 1954 in Oran geboren, sechs Monate vor dem Ausbruch eines Aufstands, der das Schicksal eines Volkes verändern sollte.
 
-      In ihrem kindlichen Blick vermischen sich damals die Familie, die Angehörigen, die Spiele und alltäglichen kleinen Unglücke, die Bilder und Gerüche des Landes, aber auch, im Hintergrund, die Ereignisse, die Algerien erschütterten. Sie machen von Zeit zu Zeit einen flüchtigen und brutalen Einbruch in das Leben dieses kleinen Mädchens, das den Sinn nicht versteht, bis zum Tag des Risses im Jahr 1962.
+      In ihrem kindlichen Blick vermischen sich damals die Familie, die Angehörigen, die Spiele und kleinen alltäglichen Nöte, die Bilder und Gerüche des Landes, aber im Hintergrund auch die Ereignisse, die Algerien erschüttern. Von Zeit zu Zeit brechen sie flüchtig und brutal in das Leben dieses kleinen Mädchens ein, das ihren Sinn dennoch nicht begreift – bis zum Tag der gewaltsamen Entwurzelung im Jahr 1962.
 
-      Dieser Bruch lässt einen Teil dieser Kindheit auf der anderen Seite des Mittelmeers zurück, aber der andere Teil hat sich im Herzen der Erwachsenen mit intakter Sensibilität verfestigt.
+      Dieser Bruch wird einen Teil dieser Kindheit auf der anderen Seite des Mittelmeers zurücklassen, doch der andere Teil ist im Herzen der erwachsenen Frau in der Zeit stehen geblieben – mit ungebrochener Empfindsamkeit.
 
-      Es ist diese Sensibilität, die Monique Clavaud in dieser Erzählung einer zerbrochenen Kindheit ausdrückt, eingeholt von der Verrücktheit der Erwachsenen, in der Geschichte einer Familie, die im Sturm des Exodus und einer großen zerrissenen Seite der Geschichte gefangen ist.
+      Eben diese Empfindsamkeit bringt Monique Clavaud in der Erzählung einer zerbrochenen Kindheit zum Ausdruck, die vom Wahnsinn der Erwachsenen eingeholt wurde: in der Geschichte einer Familie im Sturm des Exodus und eines großen, zerrissenen Kapitels der Geschichte.
 
       100 Seiten - mit 8 Fotos
-    original: false
+    machineTranslated: true
   en:
     text: |-
       I could have been happy...
 
-      I slept next to the fairies. They bloomed on the windowsill of my room on the ground floor of our house. The "grown-ups" said they were just flowers, fuchsias, but with that name, I knew they were extraordinary.
+      I slept next to the fairies. They bloomed on the windowsill of my ground-floor bedroom in our house. The "grown-ups" said they were only flowers, fuchsias, yet with a name like that, I knew they were extraordinary.
 
-      Moreover, they had told me so... while I was asleep.
+      Besides, they had told me so... in my sleep.
 
       I could have been happy...
 
       But I was born on May 9, 1954, in Oran, in French Algeria. And I could not have known that barely six months later, the war for independence would begin.
 
-      And then my grandmother reigned over our family, imposing her tyranny.
+      And then my grandmother ruled over our family, imposing her tyranny.
 
-      It was to escape the fear she inspired in me that I found a reason to live in art, piano, dance, and especially writing.
+      It was to escape the fear she instilled in me that I found a reason to live in art, the piano, dance, and above all writing.
 
-      I saw the pure sky of my childhood fill with shadows, worries, the black clouds of fires, and bursts of machine-gun fire.
+      I watched the pure sky of my childhood fill with shadows, anxieties, the black clouds of fires, and bursts of submachine-gun fire.
 
-      And the Mediterranean represented the threat of an exile that stalked us like Destiny.
+      And the Mediterranean loomed as the threat of an exile lying in wait for us like Destiny.
 
       Destiny was fulfilled, and the paradise of my childhood was lost forever.
 
-      I had to wait about fifty years to find the strength to face these memories.
+      I had to wait some fifty years to find the strength to confront these memories.
 
-      I am still the child before a vast sea, leaning against a dead tree in the face of History.
+      I am still that child standing before a vast sea, leaning against a dead tree in the face of History.
 
-      ### Story of a broken childhood
+      ### Story of a shattered childhood
 
-      Monique Clavaud was born in Oran in 1954, six months before the start of an insurrection that would change the destiny of a people.
+      Monique Clavaud was born in Oran in 1954, six months before the outbreak of an insurrection that would change the destiny of a people.
 
-      In her child's gaze, there mingle the family, loved ones, games and daily little misfortunes, the images and scents of the country but also, in the background, the events shaking Algeria. From time to time, they make a fleeting and brutal incursion into the life of this little girl who does not understand their meaning, until the day of the tearing away, in 1962.
+      In her child's eyes, family, loved ones, games, and small everyday sorrows mingle with the sights and scents of the land—and, in the background, the events convulsing Algeria. From time to time, they make a fleeting, brutal incursion into the life of this little girl who nevertheless cannot grasp their meaning, until the day she is wrenched away in 1962.
 
-      This rupture left a part of this childhood on the other side of the Mediterranean, but the other part is frozen in the heart of the adult, with an intact sensitivity.
+      This rupture left one part of that childhood behind on the other side of the Mediterranean, while the other part remained frozen in time within the adult's heart, its sensitivity intact.
 
-      It is this sensitivity that Monique Clavaud expresses in this story of a broken childhood, caught up by the madness of the grown-ups, in the story of a family caught in the storm of the exodus and a great page of history torn apart.
+      It is this sensitivity that Monique Clavaud expresses in her account of a shattered childhood overtaken by the madness of adults—the story of a family caught in the tempest of the exodus and a great, torn page of history.
 
       100 pages - with 8 photos
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       J'aurais pu être heureuse...
@@ -126,6 +126,6 @@ description:
       C’est cette sensibilité qu’exprime Monique Clavaud dans ce récit d’une enfance brisée, rattrapée par la folie des grands, dans l’histoire d’une famille prise dans la tempête de l’exode et d’une grande page d’histoire déchirée.
 
       100 pages - avec 8 photos
-    original: true
+    machineTranslated: false
 downloads: null
 ---

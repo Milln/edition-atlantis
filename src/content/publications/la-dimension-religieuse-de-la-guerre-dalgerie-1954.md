@@ -15,42 +15,42 @@ back: /images/publications/la-dimension-religieuse-de-la-guerre-dalgerie-1954_ba
 description:
   de:
     text: |-
-      ### Arabischer Islamismus im Algerienkrieg
+      ### Der Arabo-Islamismus im Algerienkrieg
 
-      Der Algerienkrieg (1954-1962) nahm eine religiöse Dimension an, die von Historikern aller Couleur, die sich entschieden, ihn aus einer antikolonialistischen oder antikommunistischen Perspektive zu betrachten, offensichtlich vernachlässigt oder gar ignoriert wurde.
+      Der Algerienkrieg (1954–1962) nahm eine religiöse Dimension an, die von Historikern aller Couleur, die ihn unter einem antikolonialistischen oder antikommunistischen Blickwinkel untersuchten, offensichtlich vernachlässigt oder gar ignoriert wurde.
 
-      Und doch eröffnete die Nationale Befreiungsfront (FLN) am 1. November 1954 die Feindseligkeiten mit einem sehr paradoxen Ziel: "Die Wiederherstellung eines souveränen, demokratischen und sozialen algerischen Staates im Rahmen der islamischen Prinzipien".
+      Und doch eröffnete die Nationale Befreiungsfront (FLN) am 1. November 1954 die Feindseligkeiten mit einem höchst paradoxen Ziel: „der Wiederherstellung eines souveränen, demokratischen und sozialen algerischen Staates im Rahmen der islamischen Prinzipien“.
 
-      Am 20. August 1956 bestätigte der Kongress von Soummam diese grundlegenden Widersprüche zwischen dem autoritären Unanimismus des Islams und dem grundlegenden Individualismus der liberalen Demokratie.
+      Am 20. August 1956 besiegelte der Kongress im Soummam-Tal diese grundlegenden Widersprüche zwischen dem autoritären Unanimismus des Islams und dem wesensmäßigen Individualismus der liberalen Demokratie.
 
-      Tatsächlich führte die FLN während dieses gesamten Konflikts eine Doppelstrategie:
+      Tatsächlich pflegte die FLN während dieses gesamten Konflikts einen doppelten Diskurs:
 
-      - Eine, die die Waffe der Religion nutzt, das einzige verbindende Element zwischen algerischen Muslimen, um sie in einen wahren heiligen Krieg gegen den "ungläubigen" Besatzer zu führen;
-      - Eine andere, gemäßigtere, eher sozialistisch orientierte, die auf sozialistische Länder und linke Intellektuelle abzielte, die alle darauf hereingefallen zu sein scheinen.
+      - Einen, der die Waffe der Religion – das einzige einigende Band zwischen den algerischen Muslimen – nutzte, um sie in einen wahren Heiligen Krieg gegen den „ungläubigen“ Besatzer hineinzuziehen;
+      - Einen anderen, geschliffeneren und gerne sozialistisch gefärbten, der sich an die sozialistischen Länder und die linken Intellektuellen richtete, die allesamt völlig darauf hereingefallen zu sein scheinen.
 
-      Roger Vétillard analysiert die Identitäten und jeweiligen Strategien der wichtigsten Akteure, denen es gelang, ihre islamische und panarabische Vision des zukünftigen algerischen Staates sowohl durchzusetzen als auch zu verbergen – und zwar durch die Marginalisierung oder Eliminierung aller, die ihnen feindlich gegenüberstanden.
+      Roger Vétillard analysiert die Identitäten und jeweiligen Strategien der wichtigsten Akteure, denen es gelang, ihre islamische und panarabische Vision des künftigen „algerischen Algeriens“ zugleich durchzusetzen und zu verbergen – und zwar durch die Marginalisierung oder Eliminierung all jener, die ihr feindlich gegenüberstanden.
 
       190 Seiten, 58 Abbildungen
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      ### Arab-Islamism in the Algerian War
+      ### Arabo-Islamism in the Algerian War
 
-      The Algerian War (1954-1962) took on a religious dimension that was clearly neglected or even ignored by historians of all backgrounds who chose to study it in light of an anti-colonialist or anti-communist vision.
+      The Algerian War (1954–1962) took on a religious dimension that was clearly neglected or even ignored by historians of all stripes who chose to study it through the prism of an anti-colonialist or anti-communist perspective.
 
-      And yet, on November 1, 1954, the National Liberation Front (FLN) opened hostilities with a very paradoxical goal: "The restoration of the sovereign, democratic and social Algerian State within the framework of Islamic principles".
+      And yet, on November 1, 1954, the National Liberation Front (FLN) opened hostilities with a deeply paradoxical goal: "the restoration of the sovereign, democratic, and social Algerian State within the framework of Islamic principles."
 
-      On August 20, 1956, the Soummam Congress confirmed these fundamental contradictions between the authoritarian unanimism of Islam and the fundamental individualism of liberal democracy.
+      On August 20, 1956, the Soummam Congress enshrined these fundamental contradictions between the authoritarian unanimism of Islam and the intrinsic individualism of liberal democracy.
 
-      In fact, the FLN had, throughout this conflict, a double discourse:
+      In fact, throughout this conflict, the FLN maintained a double discourse:
 
-      - One that uses the weapon of religion, the only unifying link between Algerian Muslims, to draw them into a true holy war against the "infidel" occupier;
-      - Another, more polished, willingly socialistic, intended for socialist countries and left-wing intellectuals who all seem to have been completely fooled by it.
+      - One that wielded the weapon of religion, the sole unifying bond among Algerian Muslims, to draw them into a veritable holy war against the "infidel" occupier;
+      - Another, more polished and readily socialist-leaning, aimed at the socialist countries and left-wing intellectuals, all of whom seem to have been completely taken in.
 
-      Roger Vétillard analyzes the identities and respective strategies of the main actors who succeeded in both imposing and hiding their Islamic and pan-Arab vision of the future Algerian Algeria – and this by marginalizing or eliminating all those who were hostile to it.
+      Roger Vétillard analyzes the identities and respective strategies of the principal actors who succeeded in both imposing and concealing their Islamic and pan-Arab vision of the future Algerian Algeria—by marginalizing or eliminating all those who were hostile to it.
 
       190 pages, 58 illustrations
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### L'arabo-islamisme dans la guerre d'Algérie
@@ -69,7 +69,7 @@ description:
       Roger Vétillard analyse les identités et les stratégies respectives des principaux acteurs qui ont réussi à la fois à imposer et à cacher leur vision islamique et panarabe de la future Algérie algérienne – et cela en marginalisant ou éliminant tous ceux qui lui ont été hostiles.
 
       190 pages, 58 illustrations
-    original: true
+    machineTranslated: false
 downloads:
   - label: Avant-propos de l'auteur
     file: /downloads/Roger-Vtillard-La-dimension-Avant-propos-de-l-auteur.pdf

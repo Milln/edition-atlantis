@@ -17,30 +17,30 @@ description:
     text: |-
       Nach dem schmerzhaften Exodus von 1962 richtet Jean Brune einen bewegenden Appell zur Versöhnung an seine Pied-Noir-Landsleute.
 
-      > Wenn alles zusammenbricht, haben formale Werte keine Gültigkeit mehr. Man muss die Pflicht neu erfinden und darf keine lächerlichen Intrigen spinnen.
+      > Wenn alles zusammenbricht, gelten die bloß formalen Werte nicht mehr. Es gilt, die Pflicht neu zu erfinden, statt armselige Intrigen zu spinnen.
       >
-      > Gründe dich stolz selbst und warte auf die Zukunft, sie wird ganz natürlich aus deinem Schweigen entstehen.
+      > Gründe dich voll Stolz neu und erwarte die Zukunft – sie wird ganz von selbst aus deinem Schweigen erwachsen.
       >
-      > Die Zukunft ist nur Inbrunst, die in Ordnung gebracht werden muss. Diese Leere, die du um dich herum entdeckst, ist die Chance, die dir das Schicksal bietet. Hier ist ein Frankreich, das es zu erschaffen gilt. Du warst ein Keim in Afrika, du wirst ein Keim in Europa sein.
+      > Die Zukunft ist nichts als Inbrunst, die es zu ordnen gilt. Diese Leere, die du rings um dich entdeckst, ist die Chance, die dir das Schicksal reicht. Hier gilt es, ein Frankreich zu schaffen. Du warst Keim in Afrika, du wirst Keim in Europa sein.
       >
-      > Im allgemeinen Wandel der Welt kann das, was du mit den Franzosen tust, eine solche beispielhafte Dimension erreichen, dass Frankreich diese Rolle als Wegweiser wiederfindet, die es in Afrika verschmäht hat.
+      > In der großen Häutung der Welt kann das, was du gemeinsam mit den Franzosen schaffst, eine solch beispielhafte Größe erlangen, dass Frankreich jene Rolle als Wegbereiter wiederfindet, die es in Afrika verschmäht hat.
       >
-      > Der Traum beginnt von neuem. (Jean Brune, 1963)
-    original: false
+      > Der Traum beginnt von Neuem. (Jean Brune, 1963)
+    machineTranslated: true
   en:
     text: |-
-      Following the painful exodus of 1962, Jean Brune launches a moving appeal for reconciliation to his fellow Pied-Noir countrymen.
+      Following the painful exodus of 1962, Jean Brune addresses a moving appeal for reconciliation to his Pied-Noir compatriots.
 
-      > When everything collapses, formal values no longer hold sway. One must reinvent duty and not weave derisory intrigues.
+      > When everything collapses, formal values no longer hold currency. One must reinvent duty, not weave petty intrigues.
       >
-      > Establish yourself proudly and await the future, it will be born naturally from your silences.
+      > Ground yourself in pride and await the future; it will be born naturally of your silences.
       >
-      > The future is merely fervor to be put in order. This void you discover around you is the opportunity that destiny offers you. Here is a France to be made. You were a seed in Africa, you will be a seed in Europe.
+      > The future is nothing more than fervor waiting to be given order. This void you discover around you is the opportunity destiny offers you. Here is a France to be built. You were a seed in Africa; you shall be a seed in Europe.
       >
-      > In the general transformation of the world, what you do with the French can reach such a dimension of example that France will rediscover this role of pioneer that it disdained in Africa.
+      > In the great metamorphosis of the world, what you accomplish alongside the French can attain such exemplary stature that France will reclaim the role of pathfinder that it disdained in Africa.
       >
-      > The dream begins again. (Jean Brune, 1963)
-    original: false
+      > The dream begins anew. (Jean Brune, 1963)
+    machineTranslated: true
   fr:
     text: |-
       Après l’exode douloureux de 1962, c’est un émouvant appel à la réconciliation que Jean Brune lance à ses compatriotes pieds-noirs.
@@ -54,6 +54,6 @@ description:
       > Dans la mue générale du monde, ce que tu feras avec les Français peut atteindre à une telle dimension d’exemple que la France retrouvera ce rôle d’éclaireur qu’elle a dédaigné en Afrique.
       >
       > Le rêve recommence. (Jean Brune, 1963)
-    original: true
+    machineTranslated: false
 downloads: null
 ---

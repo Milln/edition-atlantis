@@ -16,28 +16,28 @@ back: /images/publications/alger-ma-blanche-42-tableaux-peinture-naive-et-aqu_ba
 description:
   de:
     text: |-
-      > Als junger Ruderer im Rowing Club durchquerte ich den Hafen von Algier vier Jahre lang dreimal pro Woche kreuz und quer. Später, als Reporter für l'Écho, schritt ich täglich über seine Kais und lauschte dem Herzschlag des größten Hafens Nordafrikas, um seine Geschichte in der Schifffahrtsrubrik meiner Zeitung zu erzählen.
+      > Als junger Ruderer im Rowing Club durchquerte ich den Hafen von Algier vier Jahre lang dreimal pro Woche kreuz und quer. Später, als Reporter für l'Écho, schritt ich täglich seine Kais ab und lauschte dem Herzschlag des größten Hafens Nordafrikas, um seine Geschichte in der Schifffahrtsrubrik meiner Zeitung zu erzählen.
       > — Jean Taousson, Autor der philosophischen Erzählung Voyage au bout de l'Éden, Éd. Atlantis, 2019
 
-      > Die Jahre sind vergangen und ich sehe mein weißes Algier und Landschaften wieder. Ich atme Düfte ein. Bilder, Klänge und Gerüche drängen sich in dieser Reise rückwärts durch mein Gedächtnis zusammen.
+      > Die Jahre sind vergangen, und ich sehe Algier, meine Weiße, und Landschaften wieder vor mir. Ich atme Düfte ein. Bilder, Klänge und Gerüche drängen sich auf dieser Reise rückwärts durch meine Erinnerung.
       > — Danielle Deliot-Libmann, Alger. Mes îles aux mouettes, Éd. Atlantis, 2016
 
-      Großformat (Querformat) 30 cm x 21 cm: 90 Seiten mit 42 Farbtafeln.
+      Großformat (Querformat) 30 cm x 21 cm: 90 Seiten mit 42 farbigen Gemälden.
 
       Naive Malerei (Jean Taousson) und Aquarelle (Danielle Deliot-Libmann).
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      > As a young rower at the Rowing Club, I traveled the length and breadth of the port of Algiers three times a week for four years. Later, as a reporter for l'Écho, I walked its quays daily, listening to the heartbeat of North Africa's largest haven to tell its story in the maritime section of my newspaper.
+      > As a young rower at the Rowing Club, I crisscrossed the port of Algiers three times a week for four years. Later, as a reporter for l'Écho, I walked its quays daily, listening to the heartbeat of North Africa's greatest harbor so as to tell its story in the maritime column of my newspaper.
       > — Jean Taousson, author of the philosophical tale Voyage au bout de l'Éden, Éd. Atlantis, 2019
 
-      > Years have passed and I see Algiers the White again, landscapes. I breathe in the scents. Images, sounds, and smells jostle in this journey backwards through my memory.
+      > The years have passed and I see my Algiers the White again, landscapes. I breathe in scents. Images, sounds, and smells jostle together on this journey backward through my memory.
       > — Danielle Deliot-Libmann, Alger. Mes îles aux mouettes, Éd. Atlantis, 2016
 
       Large format (landscape) 30 cm x 21 cm: 90 pages with 42 color paintings.
 
       Naive painting (Jean Taousson) and watercolors (Danielle Deliot-Libmann).
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       > Jeune rameur au Rowing Club, j'ai parcouru le port d'Alger en long et en large trois fois par semaine pendant quatre ans. Plus tard, reporter à l'Écho, j'ai arpenté ses quais quotidiennement, écouté battre le cœur du plus grand havre d'Afrique du Nord pour raconter son histoire dans la rubrique maritime de mon journal.
@@ -49,6 +49,6 @@ description:
       Grand format (paysage) 30 cm x 21 cm : 90 pages avec 42 tableaux en couleur.
 
       Peinture naïve (Jean Taousson) et aquarelles (Danielle Deliot-Libmann).
-    original: true
+    machineTranslated: false
 downloads: null
 ---

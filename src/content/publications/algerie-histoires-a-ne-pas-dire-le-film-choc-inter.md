@@ -17,46 +17,46 @@ description:
     text: |-
       *Vorwort von Boualem Sansal*
 
-      1962 wurde Algerien unabhängig. Fast alle Nicht-Muslime verließen Algerien: eine der bedeutendsten Bevölkerungsverschiebungen in der Geschichte der Menschheit.
+      1962 wird Algerien unabhängig. Nahezu alle Nicht-Muslime verlassen Algerien: eine der größten Bevölkerungsverschiebungen in der Geschichte der Menschheit.
 
-      Warum ist es Algerien nicht gelungen, so brüderlich zu sein? War das Zusammenleben mit den Muslimen dort unmöglich? War dieses traurige Ende nur die Folge einer Panik, der extremen Gewalt am Ende des Krieges?
+      Warum ist es Algerien nicht gelungen, so brüderlich zu sein? War das Zusammenleben mit den Muslimen dort unmöglich gewesen? War dieses traurige Ende nur die Folge einer Panik, der extremen Gewalt bei Kriegsende gewesen?
 
-      Vier Algerier auf der Suche nach der Wahrheit kehren zu den Gründungsmythen des neuen Algerien und den verborgenen Verbrechen dieses "Befreiungskrieges" zurück, der auch ein Krieg der ethnischen Säuberung gegen die nicht-muslimische Bevölkerung war:
+      Vier Algerier auf der Suche nach der Wahrheit setzen sich mit den Gründungsmythen des neuen Algerien und den verschwiegenen Verbrechen dieses "Befreiungskrieges" auseinander, der auch ein Krieg der ethnischen Säuberung gegen die nicht-muslimische Bevölkerung war:
 
       - Die Massaker in El Halia (Philippeville) am 20. August 1955
-      - Die Bombenattentate und die Schlacht von Algier (1956–1957)
+      - Die Bombenattentate und die Schlacht um Algier (1956–1957)
       - Die Ermordung des jüdischen Sängers Raymond Leyris in Constantine am 22. Juni 1961
       - Die Massaker in Oran am 5. Juli 1962
 
-      > Das Wort, das dort gesprochen wird, frei, bewegt, aufgewühlt und von der Geschichte oder von oft schmerzhaften Wiedersehen, die Familienwunden aufreißen, hin- und hergeworfen, dieses Wort ist wesentlich. Wir haben nicht oft die Gelegenheit oder das Glück, es aus Algerien zu hören. Das macht den Wert und die Bedeutung von Jean-Pierre Lledos Film aus, den man unbedingt sehen sollte.
+      > Das Wort, das dort erhoben wird – frei, stürmisch, durchgerüttelt und hin- und hergeworfen von der Geschichte oder von oft schmerzhaften Wiedersehen, die alte Familienwunden wieder aufreißen –, dieses Wort ist wesentlich. Wir haben nicht oft die Gelegenheit oder das Glück, es aus Algerien zu vernehmen. Das macht den Wert und die Bedeutung von Jean-Pierre Lledos Film aus, den man unbedingt sehen muss.
       > — Serge Toubiana, Direktor der Cinémathèque française
 
       ### Jean-Pierre Lledo
 
-      Jean-Pierre Lledo wurde 1947 in Tlemcen geboren. Er ist Algerier seit dem 6. Jahrhundert vor unserer Zeitrechnung durch seine jüdischen mütterlichen Vorfahren und seit 1848 durch seine katalanischen väterlichen Vorfahren. Infolge islamistischer Drohungen musste Jean-Pierre Lledo Algerien 1993 verlassen. Seitdem hat er mehrere Dokumentarfilme über die multiethnischen Realitäten Algeriens vor 1962 gedreht, Erinnerungen, die von der offiziellen Geschichtsschreibung verdrängt wurden.
-    original: false
+      Jean-Pierre Lledo wurde 1947 in Tlemcen geboren. Er ist Algerier seit dem 6. Jahrhundert vor unserer Zeitrechnung durch seine jüdischen Vorfahren mütterlicherseits und seit 1848 durch seine katalanischen Vorfahren väterlicherseits. Nach islamistischen Drohungen musste Jean-Pierre Lledo Algerien 1993 verlassen. Seither hat er mehrere Dokumentarfilme über die multiethnischen Realitäten Algeriens vor 1962 gedreht – Erinnerungen, die von der offiziellen Geschichtsschreibung verdrängt wurden.
+    machineTranslated: true
   en:
     text: |-
       *Preface by Boualem Sansal*
 
-      In 1962, Algeria became independent. Almost all non-Muslims left Algeria: one of the most significant population displacements in the history of humanity.
+      In 1962, Algeria became independent. Nearly all non-Muslims left Algeria: one of the largest population displacements in human history.
 
-      Why did Algeria fail to be so fraternal? Had cohabitation with Muslims been impossible there? Was this sad end only the result of panic and the extreme violence at the end of the war?
+      Why did Algeria fail to be so fraternal? Had coexistence with Muslims been impossible there? Had this sad end been merely the result of panic, of the extreme violence at the close of the war?
 
       Four Algerians in search of the truth revisit the founding myths of the new Algeria and the hidden crimes of this "war of liberation," which was also a war of ethnic cleansing against the non-Muslim population:
 
-      - The massacres at El Halia (Philippeville) on August 20, 1955
+      - The massacres at El Halia (Philippeville), August 20, 1955
       - The bombings and the Battle of Algiers (1956–1957)
-      - The assassination of the Jewish singer Raymond Leyris in Constantine on June 22, 1961
-      - The massacres in Oran on July 5, 1962
+      - The assassination of the Jewish singer Raymond Leyris in Constantine, June 22, 1961
+      - The massacres in Oran, July 5, 1962
 
-      > The words spoken there, free, moving, restless, and tossed about by history or by often painful reunions reviving family wounds, these words are essential. We do not often have the opportunity or the chance to hear them coming from Algeria. This is what makes Jean-Pierre Lledo's film so valuable and important; it must be seen at all costs.
-      > — Serge Toubiana, Director of the French Cinémathèque
+      > The speech heard here—free, turbulent, buffeted and tossed about by History or by often painful reunions that reopen family wounds—that speech is essential. We rarely have the opportunity or the good fortune to hear it coming from Algeria. That is what gives Jean-Pierre Lledo's film its value and importance: a film to be seen at all costs.
+      > — Serge Toubiana, Director of the Cinémathèque française
 
       ### Jean-Pierre Lledo
 
-      Jean-Pierre Lledo was born in 1947 in Tlemcen. He has been Algerian since the 6th century BCE through his Jewish maternal ancestors, and since 1848 through his Catalan paternal ancestors. Following Islamist threats, Jean-Pierre Lledo had to leave Algeria in 1993. Since then, he has directed several documentary films related to the multiethnic realities of pre-1962 Algeria, memories repressed by official history.
-    original: false
+      Jean-Pierre Lledo was born in 1947 in Tlemcen. He is Algerian—since the 6th century BCE through his Jewish maternal ancestors, and since 1848 through his Catalan paternal ancestors. Following Islamist threats, Jean-Pierre Lledo was forced to leave Algeria in 1993. Since then, he has directed several documentary films exploring the multiethnic realities of pre-1962 Algeria, memories repressed by official history.
+    machineTranslated: true
   fr:
     text: |-
       *Préface de Boualem Sansal*
@@ -78,7 +78,7 @@ description:
       ### Jean-Pierre Lledo
 
       Jean-Pierre Lledo est né en 1947 à Tlemcen. Algérien depuis le 6e siècle avant l'ère commune, par ses ancêtres maternels juifs, et depuis 1848, par les paternels catalans. À la suite de menaces islamistes, Jean-Pierre Lledo a dû quitter l'Algérie en 1993. Depuis, il a réalisé plusieurs films documentaires liés aux réalités multiethniques de l'Algérie d'avant 1962, mémoires refoulées par l'histoire officielle.
-    original: true
+    machineTranslated: false
 downloads:
   - label: 'Bon de commande spécial Jean-Pierre Lledo : Algérie, histoires à ne pas dire'
     file: /downloads/Bon-de-Commande-Lledo.pdf

@@ -17,68 +17,68 @@ description:
     text: |-
       Bab-el-Oued raconté à Toinet (1955). Alger – Bab-el-Oued (1956). Mit Auszügen aus: Cette haine qui ressemble à l'amour (1961) – Journal d'exil (1963) – Interdit aux chiens et aux Français (1966)
 
-      Wenn Camus Belcourt besungen hat, so hat sich Brune dem Viertel von Cagayous, Bab-el-Oued, diesem faszinierenden Schmelztiegel, gewidmet.
+      Während Camus Belcourt besang, widmete sich Brune dem Viertel des Cagayous: Bab-el-Oued, diesem faszinierenden Schmelztiegel.
 
-      In seinem Roman Cette haine qui ressemble à l'amour (1961) und seinem Journal d'exil (1963) hat Brune ausführlich seine Liebe zu diesem Vorort von Algier erklärt. In Interdit aux chiens et aux Français (1966) beschrieb er seinen Leidensweg, der auch der Leidensweg des gesamten Französisch-Algeriens war.
+      In seinem Roman Cette haine qui ressemble à l'amour (1961) und seinem Journal d'exil (1963) erklärte Brune ausführlich seine Liebe zu diesem Vorort von Algier. In Interdit aux chiens et aux Français (1966) schilderte er dessen Leidensweg, der zugleich der Leidensweg des gesamten Französisch-Algerien war.
 
-      Doch bereits 1955, in einer Artikelserie für La Dépêche quotidienne, erzählte Brune voller Zärtlichkeit und Humor Toinet von Bab-el-Oued und fügte etwa fünfzig treffende Karikaturen hinzu.
+      Doch bereits 1955 hatte Brune in einer Artikelserie für La Dépêche quotidienne voll liebevoller Zuneigung und Humor „Toinet von Bab-el-Oued erzählt“ und rund fünfzig treffsichere Karikaturen beigefügt.
 
-      Alle diese Schriften sind in dieser neuen Ausgabe vereint.
+      All diese Schriften sind in dieser Neuausgabe vereint.
 
       Hören wir Jean Brune zu:
 
       > Bab-el-Oued?
       >
-      > Es ist keine spanische, weder eine italienische noch eine französische Stadt. Es ist eine neue Stadt... eine Stadt, wie es sie nirgendwo sonst gibt.
+      > Es ist weder eine spanische noch eine italienische noch eine französische Stadt. Es ist eine neue Stadt … eine Stadt, wie es sie nirgendwo sonst gibt.
       >
-      > Es ist eine Synthese-Stadt.
+      > Es ist eine Stadt der Synthese.
       >
-      > Sie ist aus der Vermischung all jener Abenteuerpilger entstanden, die das Mittelmeer zählt, deren Augen daran gewöhnt sind, jenseits des Meereshorizonts nach unerreichbaren Eldorados zu suchen.
+      > Sie ist aus der Verschmelzung all jener Pilger des Abenteuers hervorgegangen, die das Mittelmeer kennt und deren Augen daran gewöhnt sind, jenseits des Meereshorizonts nach unerreichbaren Eldorados Ausschau zu halten.
       >
-      > Es waren stolze Neapolitaner, subtile Malteser, Korsen, stolz wie Kondottieri, gleichgültige Andalusier, sture Kalabrier, tragische Katalanen... und Franzosen, die skeptischer waren als alle Völker der Welt, da sie sogar über die Wunder lachen können, die sie vollbringen.
+      > Es waren selbstbewusste Neapolitaner, feinsinnige Malteser, Korsen, stolz wie Condottieri, lässige Andalusier, dickköpfige Kalabrier, tragische Katalanen … und Franzosen, skeptischer als alle Völker der Welt, vermögen sie doch selbst über die Wunder zu lachen, die sie vollbringen.
       >
-      > Sie brachten einen erstaunlichen Arbeitseifer und all die lateinischen Traditionen mit, die zu den prächtigsten der Welt zählen.
+      > Sie brachten einen ungeheuren Arbeitseifer mit und all jene lateinischen Traditionen, die zu den prächtigsten der Welt zählen.
       >
-      > Aber vor allem brachten sie die Heiterkeit und Jugend von Rassen mit, die durch den Austausch regeneriert wurden... eine Lebendigkeit, die gefrorene und verklemmte Bourgeois als vulgär bezeichnen, die aber nur ein Ausdruck der Spontaneität aufrichtiger und einfacher Menschen ist... die vertraute Herzlichkeit von Völkern, die zu sehr gelitten haben, um nicht die Tugenden der Nachsicht erlernt zu haben... und die wissen, wie man tägliche Sorgen hinter Witzen und Gelächter verbirgt, die die Schamhaftigkeit der armen Leute sind.
+      > Vor allem aber brachten sie die Heiterkeit und Jugend von Völkern mit, die sich durch den Austausch erneuert hatten … eine Lebhaftigkeit, die unterkühlte und zugeknöpfte Bürger für gewöhnlich halten, die jedoch nichts anderes ist als Ausdruck der Spontaneität aufrichtiger und einfacher Menschen … die vertraute Gutmütigkeit von Völkern, die zu viel gelitten haben, um nicht die Tugend der Nachsicht gelernt zu haben … und die es verstehen, die Sorgen des Alltags hinter Scherzen und Gelächter zu verbergen, hinter denen sich das feine Schamgefühl der armen Leute verbirgt.
       >
       > Das ist Bab-el-Oued.
       > — Jean Brune
 
       Mit 50 Illustrationen und Karikaturen von Jean Brune.
-    original: false
+    machineTranslated: true
   en:
     text: |-
       Bab-el-Oued raconté à Toinet (1955). Alger – Bab-el-Oued (1956). With excerpts from: Cette haine qui ressemble à l'amour (1961) – Journal d'exil (1963) – Interdit aux chiens et aux Français (1966)
 
-      If Camus sang of Belcourt, Brune focused on the district of Cagayous, Bab-el-Oued, that fascinating melting pot.
+      While Camus sang of Belcourt, Brune turned his attention to Cagayous's quarter, Bab-el-Oued, that fascinating melting pot.
 
-      In his novel Cette haine qui ressemble à l'amour (1961) and his Journal d'exil (1963), Brune declared his love for this suburb of Algiers at length. In Interdit aux chiens et aux Français (1966), he described his ordeal, which was that of all French Algeria.
+      In his novel Cette haine qui ressemble à l'amour (1961) and his Journal d'exil (1963), Brune declared at length his love for this working-class district of Algiers. In Interdit aux chiens et aux Français (1966), he chronicled its ordeal, which was that of all French Algeria.
 
-      But as early as 1955, in a series of articles for La Dépêche quotidienne, it was with great tenderness and humor that Brune "told Bab-el-Oued to Toinet," adding about fifty relevant caricatures.
+      Yet as early as 1955, in a series of articles for La Dépêche quotidienne, it was with deep tenderness and humor that Brune "told Bab-el-Oued to Toinet," adding some fifty perceptive caricatures.
 
-      All these writings are gathered in this new edition.
+      All these writings are brought together in this new edition.
 
       Let us listen to Jean Brune:
 
       > Bab-el-Oued?
       >
-      > It is not a Spanish city, nor Italian, nor French. It is a new city... a city like nowhere else exists.
+      > It is neither a Spanish city, nor Italian, nor French. It is a new city... a city unlike any other.
       >
-      > It is a synthesis city.
+      > It is a city of synthesis.
       >
-      > It was born from the blending of everyone the Mediterranean counts as pilgrims of adventure, whose eyes are accustomed to searching beyond the horizon of the sea for elusive Eldorados.
+      > It was born from the mingling of all the pilgrims of adventure the Mediterranean has to offer, whose eyes are accustomed to searching beyond the sea's horizon for elusive Eldorados.
       >
-      > They were proud Neapolitans, subtle Maltese, Corsicans as proud as condottieri, nonchalant Andalusians, stubborn Calabrians, tragic Catalans... and French people more skeptical than any race in the world, since they are capable of laughing even at the miracles they perform.
+      > They were haughty Neapolitans, subtle Maltese, Corsicans as proud as condottieri, nonchalant Andalusians, stubborn Calabrians, tragic Catalans... and Frenchmen more skeptical than any race in the world, capable as they are of laughing even at the miracles they accomplish.
       >
-      > They imported a prodigious relentlessness for work and all the Latin traditions that count among the most sumptuous in the world.
+      > They brought with them a prodigious drive for hard work and all those Latin traditions that rank among the most sumptuous in the world.
       >
-      > But above all, they brought the gaiety and youth of races regenerated by exchange... a liveliness that cold and pinched bourgeois judge as vulgar, but which is only a manifestation of the spontaneity of sincere and simple people... the familiar good-naturedness of peoples who have suffered too much not to have learned the virtues of indulgence... and who know how to hide daily worries behind jokes and laughter, which are the modesty of the poor.
+      > Above all, though, they brought the gaiety and youthfulness of peoples revitalized through intermingling... a vivacity that icy, prim bourgeois deem vulgar, yet which is merely an expression of the spontaneity of sincere and simple folk... the easygoing warmth of peoples who have suffered too much not to have learned the virtues of indulgence... and who know how to conceal everyday worries behind jokes and laughter, which are the quiet reserve of the poor.
       >
       > That is Bab-el-Oued.
       > — Jean Brune
 
       With 50 illustrations and caricatures by Jean Brune.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       Bab-el-Oued raconté à Toinet (1955). Alger – Bab-el-Oued (1956). Avec des extraits de : Cette haine qui ressemble à l'amour (1961) – Journal d'exil (1963) – Interdit aux chiens et aux Français (1966)
@@ -111,6 +111,6 @@ description:
       > — Jean Brune
 
       Avec 50 illustrations et caricatures de Jean Brune.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

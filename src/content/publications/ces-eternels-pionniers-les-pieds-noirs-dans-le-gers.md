@@ -26,42 +26,42 @@ description:
 
       3.500 Pieds-Noirs kamen in das Département Gers, wo man sie oft mit Misstrauen und Feindseligkeit empfing, da man glaubte, es mit neuen Rekruten der OAS zu tun zu haben, deren Anschläge von den damaligen Medien ausgiebig angeprangert worden waren.
 
-      Wie de Gaulle hofften diese, den „algerischen Klotz am Bein“ um jeden Preis und so schnell wie möglich loszuwerden.
+      Wie de Gaulle hofften auch diese Medien, den „algerischen Klotz am Bein“ um jeden Preis und so schnell wie möglich loszuwerden.
 
-      So verloren die Pieds-Noirs alles und galten als schwarze Schafe. Zwar wurden sie manchmal mit offenen Armen empfangen, doch in den meisten Fällen begegnete man ihnen trotz all der Opfer, die sie während der beiden Weltkriege für Frankreich gebracht hatten, mit Verachtung.
+      So verloren die Pieds-Noirs alles und galten als schwarze Schafe. Zwar wurden sie mitunter mit offenen Armen empfangen, doch in den meisten Fällen begegnete man ihnen trotz all der Opfer, die sie in den beiden Weltkriegen für Frankreich gebracht hatten, mit Verachtung.
 
       ### …du wirst Keim in Europa sein.“ (Jean Brune)
 
-      Doch trotz dieser Bitterkeit und dieses Gefühls der Ungerechtigkeit, das bis heute anhält, krempeln „diese ewigen Pioniere“ die Ärmel hoch, um „auf dem Staub eine Zukunft ohne Zorn wiederaufzubauen“ (Liane Foly).
+      Doch trotz dieser Bitterkeit und dieses Gefühls der Ungerechtigkeit, die bis heute nachwirken, krempelten „diese ewigen Pioniere“ die Ärmel hoch, um „auf dem Staub eine Zukunft ohne Zorn wiederaufzubauen“ (Liane Foly).
 
       Werden sie eines Tages endlich rehabilitiert werden, wie ihre Harki-Brüder, die dasselbe Schicksal mit ihnen geteilt haben?
 
       Oder werden sie für immer „Verdammte“ bleiben, wie es Jean Brune noch 1967 befürchtete?
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      *Written by: Claudie Fieux-Gratian · Directed by: Marie-Paule Garcia · Preface by Alain Vircondelet*
+      *Compiled and written by: Claudie Fieux-Gratian · Edited by: Marie-Paule Garcia · Foreword by Alain Vircondelet*
 
       ### "You were a seed in Africa…
 
-      This collection of some forty testimonies traces the painful exodus of the Pieds-Noirs driven from their native land in 1962.
+      This collection of some forty eyewitness testimonies traces the painful exodus of the Pieds-Noirs driven from their native land in 1962.
 
-      When the kidnappings and massacres committed by the ALN and the FLN in Algeria triggered panic, more than half a million Europeans crossed to mainland France. In its complete naivety, mainland France had placed its trust in the Évian Accords and therefore did not expect such a deterioration of the situation or such a deluge.
+      When the kidnappings and massacres committed by the ALN and the FLN in Algeria triggered panic, more than half a million Europeans fled to mainland France. In its utter naivety, metropolitan France had placed its trust in the Évian Accords and therefore anticipated neither such a deterioration of the situation nor such a deluge.
 
-      3,500 Pieds-Noirs arrived in the Gers, where they were often met with suspicion and hostility, believed to be new recruits of the OAS, whose attacks had been widely denounced by the media of the time.
+      Some 3,500 Pieds-Noirs arrived in the Gers, where they were often met with suspicion and hostility by locals who believed they were dealing with fresh recruits of the OAS, whose attacks had been widely denounced by the media of the day.
 
-      Like de Gaulle, they hoped to rid themselves at all costs and as quickly as possible of the "Algerian burden."
+      Like de Gaulle, those media outlets hoped to rid themselves at all costs and as quickly as possible of the "Algerian millstone."
 
-      Thus, the Pieds-Noirs lost everything and were treated as outcasts. While they were sometimes welcomed with open arms, in most cases they were looked down upon despite all the sacrifices they had made for France during the two World Wars.
+      Thus the Pieds-Noirs lost everything and were treated like black sheep. While they were sometimes welcomed with open arms, in most cases they were met with disdain despite all the sacrifices they had made for France during the two World Wars.
 
       ### …you will be a seed in Europe." (Jean Brune)
 
-      Yet, despite this bitterness and this sense of injustice that endure to this day, "these eternal pioneers" rolled up their sleeves to "rebuild on the dust a future without anger" (Liane Foly).
+      Yet despite this bitterness and a sense of injustice that endure to this day, "these eternal pioneers" rolled up their sleeves to "rebuild upon the dust a future free of anger" (Liane Foly).
 
-      Will they one day finally be rehabilitated like their Harki brothers who shared the same fate?
+      Will they one day finally be rehabilitated like their Harki brothers who shared the very same fate?
 
-      Or will they forever remain "outcasts," as Jean Brune still feared in 1967?
-    original: false
+      Or will they forever remain "accursed," as Jean Brune still feared in 1967?
+    machineTranslated: true
   fr:
     text: |-
       *Rédaction : Claudie Fieux-Gratian · Direction : Marie-Paule Garcia · Préface d'Alain Vircondelet*
@@ -85,6 +85,6 @@ description:
       Seront-ils un jour enfin réhabilités comme leurs frères harkis qui ont partagé le même sort qu'eux ?
 
       Ou resteront-ils pour toujours des « maudits » comme le craignait Jean Brune en 1967 encore ?
-    original: true
+    machineTranslated: false
 downloads: null
 ---

@@ -15,20 +15,20 @@ back: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l_ba
 description:
   de:
     text: |-
-      Unter dem Pseudonym des großen Rhetorikers Cicero hat Maurice Calmein zwei Jahre lang in der Voix du Midi-Lauragais die Kolumne "Les maux pour le dire" veröffentlicht.
+      Unter dem Pseudonym des großen Rhetorikers Cicero veröffentlichte Maurice Calmein zwei Jahre lang in der Zeitung Voix du Midi-Lauragais die Sprachkolumne "Les maux pour le dire" (ein Wortspiel mit den im Französischen gleichlautenden Wörtern *maux*, „Übel“, und *mots*, „Worte“).
 
-      In seinen bissigen und humorvollen Beiträgen kritisiert er die aktuellen Fehlentwicklungen der französischen Sprache, das Eindringen von Anglizismen und eine gewisse sprachliche Pedanterie, die einer einfachen und guten Kommunikation abträglich ist.
+      In seinen scharfzüngigen und humorvollen Glossen nimmt er die heutigen Fehlentwicklungen der französischen Sprache, die Flut von Anglizismen sowie eine gewisse sprachliche Pedanterie aufs Korn, die einer einfachen und gelungenen Verständigung im Wege steht.
 
-      Der Erfolg, den diese Kolumne bei den Lesern der Zeitung hatte, führte zu der Idee, 90 dieser Beiträge in diesem Sammelband zusammenzufassen.
-    original: false
+      Der große Zuspruch, den diese Kolumne bei den Lesern der Zeitung fand, gab den Anstoß, 90 dieser Glossen im vorliegenden Sammelband zu vereinen.
+    machineTranslated: true
   en:
     text: |-
-      Under the pseudonym of the great rhetorician Cicero, Maurice Calmein published the column "Les maux pour le dire" in the Voix du Midi-Lauragais for two years.
+      Under the pseudonym of the great rhetorician Cicero, Maurice Calmein published the language column "Les maux pour le dire" (a pun on the French homophones *maux*, "ills," and *mots*, "words") in the newspaper Voix du Midi-Lauragais for two years.
 
-      In his incisive and humorous entries, he attacks the current drifts of the French language, the invasion of Anglicisms, and a certain pedantry of language that is detrimental to simple and effective communication.
+      In his incisive and humorous short columns, he takes aim at current misuses of the French language, the invasion of Anglicisms, and a certain verbal pedantry detrimental to clear and simple communication.
 
-      The success of this column with the newspaper's readers gave rise to the idea of gathering 90 of these entries in the present collection.
-    original: false
+      The column's popularity with the newspaper's readers inspired the idea of bringing together 90 of these pieces in the present collection.
+    machineTranslated: true
   fr:
     text: |-
       Sous le pseudonyme du grand rhétoricien Cicéron, Maurice Calmein a publié pendant deux ans dans la Voix du Midi-Lauragais la chronique "Les maux pour le dire".
@@ -36,7 +36,7 @@ description:
       Dans ses billets incisifs et humoristiques, il s'en prend aux dérives actuelles de la langue française, à l'invasion des anglicismes et à une certaine pédanterie du langage préjudiciable à une simple et bonne communication.
 
       Le succès remporté par cette chronique auprès des lecteurs du journal a fait naître l'idée de regrouper 90 de ces billets dans le présent recueil.
-    original: true
+    machineTranslated: false
 downloads:
   - label: 'Billet n° 4 : « Et voilà »'
     file: /downloads/Internet-Auszug-No-4.pdf

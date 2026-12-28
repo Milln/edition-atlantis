@@ -15,48 +15,48 @@ back: /images/publications/grand-pere-a-tue-deux-colons-8-mai-1945-en-algerie_ba
 description:
   de:
     text: |-
-      ### 8. Mai 1945: Neue unerzählte Geschichten...
+      ### 8. Mai 1945: Neue Geschichten, die man nicht erzählen darf…
 
-      In „Algérie, histoires à ne pas dire“ (Algerien, unerzählte Geschichten) erzählten muslimische Algerier zum ersten Mal im Kino von den Massakern, die sie während des Algerienkrieges (1954–1962) an europäischen Zivilisten verübt hatten.
+      In „Algérie, histoires à ne pas dire“ (Algerien – Geschichten, die man nicht erzählen darf) berichteten muslimische Algerier erstmals im Kino von den Massakern, die sie während des Algerienkrieges (1954–1962) an europäischen Zivilisten verübt hatten.
 
-      Das Buch-DVD-Projekt „Grand-Père a tué deux ‚colons‘“ (Mein Großvater tötete zwei „Siedler“) enthüllt neue unerzählte Geschichten, die sich während des gescheiterten Aufstands vom 8. Mai 1945 in der Region Chevreul (Béni-Aziz) ereigneten. Ahmed Zir, der Protagonist dieser Sequenzen, macht sich auf die Suche nach der Geschichte seines Großvaters: Hat dieser wirklich zwei Siedler getötet, bevor er selbst von der französischen Armee hingerichtet wurde?
+      Die Buch-DVD-Ausgabe „Grand-Père a tué deux ‚colons‘“ (Großvater hat zwei „Siedler“ getötet) enthüllt neue „Geschichten, die man nicht erzählen darf“ aus der Zeit des gescheiterten Aufstands vom 8. Mai 1945 in der Region Chevreul (Béni-Aziz). Ahmed Zir, der Protagonist dieser Filmsequenzen, begibt sich auf die Suche nach der Geschichte seines Großvaters: Hat dieser tatsächlich zwei Siedler getötet, bevor er seinerseits von der französischen Armee hingerichtet wurde?
 
-      Mehrere muslimische Zeugen berichten verlegen von dem entehrenden Schicksal, das die Aufständischen ihren europäischen Opfern in diesem wahren Dschihad bereiteten. Ein lokaler Anführer gesteht zudem, von seinem Pied-noir-Arbeitgeber bei einer Gegenaktion der französischen Armee in letzter Sekunde vor der Hinrichtung gerettet worden zu sein.
+      Mehrere muslimische Zeitzeugen schildern mit spürbarem Unbehagen das entehrende Schicksal, das die Aufständischen ihren europäischen Opfern in diesem wahren Dschihad bereiteten. Ein lokaler Anführer bekennt zudem, bei einer Vergeltungsaktion der französischen Armee in letzter Sekunde von seinem Pied-noir-Arbeitgeber vor der Hinrichtung gerettet worden zu sein.
 
-      Indem dieses Buch-DVD-Projekt die offizielle algerische Geschichte vom Mai 1945 erschüttert, ist es eine Hommage an alle unschuldigen Opfer – sowohl jene des muslimischen Aufstands als auch jene der Repression durch die französische Armee.
+      Indem diese Buch-DVD-Ausgabe die offizielle algerische Geschichtsschreibung zum Mai 1945 in Stücke sprengt, erweist sie allen unschuldigen Opfern die Ehre – jenen des muslimischen Aufstands ebenso wie jenen der Repression durch die französische Armee.
 
       In diesem Buch finden Sie:
 
-      - Eine DVD von Jean-Pierre Lledo (58 Minuten);
-      - Das vollständige Drehbuch der DVD mit 50 Fotos;
-      - Mehrere Dokumente, Analysen und Kommentare zum Aufstand vom 8. Mai 1945 in Chevreul (Béni-Aziz) und Sétif von Jean-Pierre Lledo, Roger Vétillard und Maurice Villard;
-      - Auszüge aus „Mon testament“ von Ferhat Abbas bezüglich des Aufstands vom Mai 1945;
-      - Eine Analyse von Wolf Albes zum Film „Hors-la-loi“ von Rachid Bouchareb (50 Seiten).
+      - eine DVD von Jean-Pierre Lledo (58 Minuten);
+      - das vollständige Drehbuch der DVD mit 50 Fotos;
+      - mehrere Dokumente, Analysen und Kommentare zum Aufstand vom 8. Mai 1945 in Chevreul (Béni-Aziz) und Sétif von Jean-Pierre Lledo, Roger Vétillard und Maurice Villard;
+      - Auszüge aus „Mon testament“ von Ferhat Abbas zum Aufstand vom Mai 1945;
+      - eine Analyse von Wolf Albes zum Film „Hors-la-loi“ von Rachid Bouchareb (50 Seiten).
 
-      Buch-DVD: 230 Seiten und 50 Fotos, teilweise in Farbe.
-    original: false
+      Buch mit DVD: 230 Seiten und 50 Fotos, teilweise in Farbe.
+    machineTranslated: true
   en:
     text: |-
-      ### 8 May 1945: New untold stories...
+      ### 8 May 1945: New stories not to be told…
 
-      In Algérie, histoires à ne pas dire (Algeria, untold stories), for the first time on film, Muslim Algerians recounted the massacres they committed against European civilians during the Algerian War (1954-1962).
+      In Algérie, histoires à ne pas dire (Algeria: Stories Not to Be Told), for the first time in cinema, Muslim Algerians recounted the massacres they had committed against European civilians during the Algerian War (1954-1962).
 
-      The book-DVD Grand-Père a tué deux "colons" (My Grandfather killed two "settlers") reveals new "untold stories" that took place during the failed insurrection of 8 May 1945 in the Chevreul (Béni-Aziz) region. Ahmed Zir, the protagonist of these sequences, sets out in search of his grandfather's history: did he really kill two settlers before being executed in turn by the French army?
+      The book-and-DVD edition Grand-Père a tué deux "colons" (Grandfather Killed Two "Settlers") reveals new "stories not to be told" set during the failed insurrection of 8 May 1945 in the Chevreul (Béni-Aziz) region. Ahmed Zir, the protagonist of these sequences, sets out in search of his grandfather's story: did he really kill two settlers before being executed in turn by the French army?
 
-      Several Muslim witnesses recall with embarrassment the dishonorable fate the insurgents reserved for their European victims in this true Jihad. A local leader also admits to having been saved in extremis from execution by his Pied-noir employer during a counter-attack by the French army.
+      Several Muslim witnesses recall with palpable discomfort the dishonorable fate the insurgents reserved for their European victims in this veritable Jihad. A local leader also admits to having been saved in extremis from execution by his Pied-Noir employer during a retaliatory operation by the French army.
 
-      By shattering the official Algerian narrative of May 1945, this book-DVD is a tribute to all innocent victims – those of the Muslim insurrection, as well as those of the repression by the French army.
+      By shattering the official Algerian history of May 1945, this book-and-DVD edition pays tribute to all innocent victims—those of the Muslim insurrection as well as those of the repression by the French army.
 
       In this book, you will find:
 
-      - A DVD by Jean-Pierre Lledo (58 minutes);
-      - The complete script of the DVD with 50 photos;
-      - Several documents, analyses, and commentaries on the insurrection of 8 May 1945 in Chevreul (Béni-Aziz) and Sétif by Jean-Pierre Lledo, Roger Vétillard, and Maurice Villard;
-      - Extracts from Mon testament by Ferhat Abbas concerning the May 1945 insurrection;
-      - An analysis by Wolf Albes of the film Hors-la-loi by Rachid Bouchareb (50 pages).
+      - a DVD by Jean-Pierre Lledo (58 minutes);
+      - the complete script of the DVD with 50 photos;
+      - several documents, analyses, and commentaries on the insurrection of 8 May 1945 in Chevreul (Béni-Aziz) and Sétif by Jean-Pierre Lledo, Roger Vétillard, and Maurice Villard;
+      - extracts from Mon testament by Ferhat Abbas concerning the May 1945 insurrection;
+      - an analysis by Wolf Albes of the film Hors-la-loi by Rachid Bouchareb (50 pages).
 
       Book-DVD: 230 pages and 50 photos, partly in color.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### 8 mai 1945 : de nouvelles histoires à ne pas dire…
@@ -78,6 +78,6 @@ description:
       - une analyse de Wolf Albes du film Hors-la-loi de Rachid Bouchareb (50 pages).
 
       Livre-DVD : 230 pages et 50 photos, en partie en couleur.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

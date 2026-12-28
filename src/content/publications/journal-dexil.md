@@ -15,58 +15,58 @@ back: /images/publications/journal-dexil_back.jpg
 description:
   de:
     text: |-
-      In seinem Journal d'exil beschreibt Jean Brune seine Wanderschaft durch Europa von Juli 1961 bis Februar 1963. Es ist eine Erzählung, die zugleich voller Bitterkeit und Traurigkeit, aber auch voller Aufruhr und Humor ist. Und natürlich strahlt sie vor Poesie.
+      In seinem Journal d'exil beschreibt Jean Brune seine rastlose Irrfahrt durch Europa von Juli 1961 bis Februar 1963. Es ist ein Bericht voller Bitterkeit und Traurigkeit, zugleich aber auch voller Auflehnung und Humor. Und selbstverständlich strahlend vor Poesie.
 
       ### Dort drüben
 
-      > Die Schönheit des italienischen Himmels  
+      > Die Schönheit der italienischen Himmel  
       > verletzt mich wie eine Unverschämtheit oder eine Herausforderung,  
       > weil sie mich unwiderstehlich  
       > zu den verlorenen Landschaften zurückführt.  
-      > Die Magie des Lichts  
+      > Der Zauber des Lichts  
       > auf den steinigen Hochebenen,  
-      > der Zorn der Wellen an den Stränden  
-      > und die Wolken, die der Wind formt  
-      > zu beruhigenden Gestalten  
-      > wie vertraute Hirngespinste,  
-      > alles, was dort  
-      > drüben ist,  
-      > ist zugleich ähnlich und verschieden  
-      > von dem, was mir hier  
-      > die gleichen Bäume, die gleichen Küsten und  
-      > dieselben Himmel bieten, denn  
+      > das Zürnen der Wellen an den Stränden  
+      > und die Wolken, die der Wind knetet  
+      > zu tröstlichen Gebilden  
+      > gleich vertrauten Chimären,  
+      > all das, was  
       > dort drüben  
-      > ist alles beschwert von einem großen Geheimnis,  
-      > das die Erinnerung an das erste Staunen  
-      > der Kindheit ist.
-    original: false
+      > zugleich ähnlich und doch anders ist  
+      > als das, was mir hier  
+      > dieselben Bäume, dieselben Ufer und  
+      > gleiche Himmel bieten, weil  
+      > dort drüben  
+      > alles schwer ist von einem großen Geheimnis,  
+      > das die Erinnerung ist an das erste Staunen  
+      > der Kindheit.
+    machineTranslated: true
   en:
     text: |-
-      In his Journal d'exil, Jean Brune describes his wanderings across Europe from July 1961 to February 1963. It is a narrative at once full of bitterness and sadness, but also of revolt and humor. And, of course, radiating with poetry.
+      In his Journal d'exil, Jean Brune describes his wanderings across Europe from July 1961 to February 1963. It is an account at once full of bitterness and sadness, yet also of defiance and humor. And, of course, radiant with poetry.
 
       ### Over there
 
       > The beauty of the Italian skies  
       > wounds me like an insolence or a challenge,  
-      > because it leads me irresistibly  
+      > because it draws me irresistibly  
       > back to lost landscapes.  
       > The magic of the light  
-      > on stony plateaus,  
-      > the anger of the waves on the beaches  
+      > upon stony plateaus,  
+      > the fury of the waves upon the beaches  
       > and the clouds that the wind kneads  
       > into reassuring shapes  
       > like familiar chimeras,  
-      > everything that is  
+      > everything that  
       > over there  
-      > at once similar and different  
+      > is at once similar to and different  
       > from what is offered to me here  
       > by the same trees, the same shores and  
       > identical skies, because  
       > over there,  
-      > everything is weighed down by a great secret  
-      > which is the memory of the first wonders  
+      > everything is heavy with a great secret  
+      > which is the memory of the first enchantments  
       > of childhood.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       Dans son Journal d'exil, Jean Brune décrit son errance à travers l'Europe, de juillet 1961 jusqu'en février 1963. C'est un récit à la fois plein d'amertume et de tristesse, mais aussi de révolte et d'humour. Et, bien entendu, rayonnant de poésie.
@@ -93,6 +93,6 @@ description:
       > tout est alourdi d'un grand secret  
       > qui est le souvenir des premiers émerveillements  
       > de l'enfance.
-    original: true
+    machineTranslated: false
 downloads: null
 ---

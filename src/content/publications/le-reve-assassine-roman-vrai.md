@@ -15,44 +15,44 @@ back: /images/publications/le-reve-assassine-roman-vrai_back.jpg
 description:
   de:
     text: |-
-      Dieses Werk wurde mit dem Preis 2017 der Stiftung für das Gedenken an den Algerienkrieg sowie die Kämpfe in Marokko und Tunesien ausgezeichnet. Die Zeremonie fand am 19. Oktober 2017 in Paris statt.
+      Dieses Werk wurde mit dem Preis 2017 der Stiftung für das Gedenken an den Algerienkrieg sowie die Kämpfe in Marokko und Tunesien ausgezeichnet. Die Preisverleihung fand am 19. Oktober 2017 in Paris statt.
 
-      In der Nacht des 8. April 1958 wurden Félix Vallat, Bürgermeister von Thiersville, und seine Ehefrau Madeleine, eine Lehrerin, auf dem Heimweg zu ihrer Farm von einem Terrorkommando der FLN grausam ermordet. Wie durch ein Wunder überlebten ihre drei Söhne.
+      In der Nacht des 8. April 1958 wurden Félix Vallat, Bürgermeister von Thiersville, und seine Ehefrau Madeleine, eine Grundschullehrerin, auf dem Heimweg zu ihrem Hof von einem Terrorkommando der FLN grausam ermordet. Wie durch ein Wunder überlebten ihre drei Söhne.
 
-      In jener Nacht galt der Anschlag weder dem Agraringenieur, noch dem ehemaligen RAF-Piloten oder dem herausragenden Organisator. Nein, es war schlichtweg dieser wahre Apostel der französisch-muslimischen Annäherung, der die algerischen Nationalisten störte und der daher samt seiner Familie eliminiert werden musste.
+      In jener Nacht galt der Anschlag weder dem Agraringenieur noch dem ehemaligen RAF-Piloten noch dem herausragenden Gestalter des Gemeinschaftslebens. Nein, es war schlichtweg dieser wahre Apostel der französisch-muslimischen Annäherung, der den algerischen Nationalisten ein Dorn im Auge war und daher samt seiner ganzen Familie ausgelöscht werden musste.
 
-      Mit ihnen ermordeten sie den Traum eines neuen Algeriens, eines autonomen und brüderlichen, multiethnischen und toleranten Algeriens, das eng mit Frankreich verbunden war: das Algerien, von dem auch Albert Camus träumte.
+      Mit ihnen ermordeten sie den Traum eines neuen Algeriens – eines autonomen und brüderlichen, multiethnischen und toleranten Algeriens, das eng mit Frankreich verbunden war: jenes Algerien, von dem auch Albert Camus träumte.
 
-      Maïa Alonso liefert uns hier den wahren Roman über das Leben des Ehepaars Vallat:
+      Maïa Alonso legt hier den „wahren Roman“ über das Leben der Eheleute Vallat vor:
 
-      > "Ich möchte die Stimmen aller Akteure dieses Dramas hörbar machen – auch die des Auftraggebers dieses abscheulichen Mordes, eines der engen muslimischen Freunde von Félix Vallat. Und wenn der Terror der FLN angeprangert wird, so ist die Rache, die manche Verzweifelte danach ausübten, nicht weniger verschleiert."
+      > "Ich möchte die Stimmen aller Akteure dieses Dramas hörbar machen – selbst die des Auftraggebers dieses abscheulichen Mordes, eines der engen muslimischen Freunde von Félix Vallat. Und wenn der Terror der FLN beim Namen genannt wird, so wird die Rache, zu der sich manche in ihrer Verzweiflung danach hinreißen ließen, ebenso wenig verschwiegen."
 
-      Dieser Roman ist von brennender Aktualität: Wird das friedliche Zusammenleben in den Ländern des Islam immer nur ein Traum bleiben?
+      Dieser Roman ist von brennender Aktualität: Wird das friedliche Zusammenleben in den Ländern des Islam immer ein Traum bleiben?
 
       Maïa Alonso hat bereits vier Romane veröffentlicht: L’odyssée de Grain de Bled en terre d’Ifriqiya (2013), Le soleil colonial (2014), Les enfants de la Licorne (2015) und Le papillon ensablé (2016).
 
-      254 Seiten – mit Dokumentation und etwa fünfzig Abbildungen.
-    original: false
+      254 Seiten – mit einer Dokumentation und rund fünfzig Abbildungen.
+    machineTranslated: true
   en:
     text: |-
-      This work received the 2017 Prize from the Foundation for the Memory of the Algerian War and the combats in Morocco and Tunisia. The ceremony took place on October 19, 2017, in Paris.
+      This work received the 2017 Prize of the Foundation for the Memory of the Algerian War and the Fighting in Morocco and Tunisia. The ceremony took place on October 19, 2017, in Paris.
 
-      In the night of April 8, 1958, while returning to their farm, Félix Vallat, mayor of Thiersville, and his wife Madeleine, a schoolteacher, were savagely assassinated by an FLN terrorist commando. Miraculously, their three sons survived.
+      On the night of April 8, 1958, while returning to their farm, Félix Vallat, mayor of Thiersville, and his wife Madeleine, a schoolteacher, were savagely assassinated by an FLN terrorist commando. Miraculously, their three sons survived.
 
-      That night, it was neither the agricultural engineer, nor the former RAF pilot, nor the peerless community leader who was being targeted. No, it was simply this true apostle of Franco-Muslim reconciliation who troubled the Algerian nationalists and who therefore had to be eliminated along with his entire family.
+      That night, it was neither the agricultural engineer, nor the former RAF pilot, nor the peerless community leader who was targeted. No, it was quite simply this true apostle of Franco-Muslim rapprochement who stood in the way of the Algerian nationalists and who therefore had to be eliminated along with his entire family.
 
-      With them, they assassinated the dream of a new Algeria, an autonomous and fraternal, multi-ethnic and tolerant Algeria, closely linked to France: the Algeria that Albert Camus also dreamed of.
+      With them, they assassinated the dream of a new Algeria—an autonomous and fraternal, multiethnic and tolerant Algeria, closely bound to France: the Algeria of which Albert Camus also dreamed.
 
-      Maïa Alonso gives us here the true story of the life of the Vallat couple:
+      Maïa Alonso delivers here the "true novel" of the lives of the Vallat couple:
 
-      > "I want to make the voices of all the actors in this drama heard – even that of the mastermind behind this heinous assassination, one of Félix Vallat's close Muslim friends. And if the terror of the FLN is singled out, the vengeance to which some desperate individuals resorted afterwards is no less obscured."
+      > "I want to make the voices of all the actors in this drama heard – even that of the mastermind behind this heinous assassination, one of Félix Vallat's close Muslim friends. And while the terror of the FLN is called out, the vengeance to which some, driven by despair, resorted afterwards is by no means glossed over either."
 
-      This novel is of burning relevance: will peaceful coexistence in the lands of Islam always remain a dream?
+      This novel is of burning relevance: will peaceful coexistence in the lands of Islam forever remain a dream?
 
       Maïa Alonso has already published four novels: L’odyssée de Grain de Bled en terre d’Ifriqiya (2013), Le soleil colonial (2014), Les enfants de la Licorne (2015), and Le papillon ensablé (2016).
 
-      254 pages – with documentation and about fifty illustrations.
-    original: false
+      254 pages – with documentation and some fifty illustrations.
+    machineTranslated: true
   fr:
     text: |-
       Cet ouvrage a reçu le Prix 2017 de la Fondation pour la Mémoire de la Guerre d'Algérie, des combats du Maroc et de Tunisie. La cérémonie a eu lieu le 19 octobre 2017 à Paris.
@@ -72,7 +72,7 @@ description:
       Maïa Alonso a déjà publié quatre romans : L’odyssée de Grain de Bled en terre d’Ifriqiya (2013), Le soleil colonial (2014), Les enfants de la Licorne (2015) et Le papillon ensablé (2016).
 
       254 pages - avec une documentation et une cinquantaine d'illustrations.
-    original: true
+    machineTranslated: false
 downloads:
   - label: Table des matières
     file: /downloads/Rve-assassin---1---Table-des-matires.pdf

@@ -15,36 +15,36 @@ back: null
 description:
   de:
     text: |-
-      Die Auswahl aus dem Werk von Jean Brune ist ein echtes Wagnis. Diese Sammlung vereint die besten Texte, Skizzen, Gemälde und Fotos – von denen viele noch unveröffentlicht sind – und ermöglicht es, das immense Talent dieses großen Schriftstellers, Journalisten und Malers zu entdecken.
+      Eine Auswahl aus dem Werk von Jean Brune zu treffen, ist ein echtes Wagnis. Indem dieser Band die besten Texte, Skizzen, Gemälde und Fotografien vereint – darunter viele bisher unveröffentlichte –, lässt er das immense Talent dieses großen Schriftstellers, Journalisten und Malers entdecken.
 
-      ### Plötzlich leben wieder auf
+      ### Plötzlich werden wieder lebendig
 
-      - Jean Brune – Algerier, aus Algier
+      - Jean Brune – Algerier, Bürger Algiers
       - Jean Brune – Freund von Albert Camus
       - Die Schriftsteller – Freunde und Feinde
       - Kampf für das französische Algerien
       - Der Humor von Jean Brune
-      - Das Verschwinden von Jean Brune
+      - Der Tod von Jean Brune
       - Skizzen
       - Gemälde
       - Fotos
-    original: false
+    machineTranslated: true
   en:
     text: |-
-      Selecting from the work of Jean Brune is a real challenge. Bringing together the best texts, sketches, paintings, and photos - many of which are still unpublished - this collection allows for the discovery of the immense talent of this great writer, journalist, and painter.
+      Making a selection from the work of Jean Brune is a formidable challenge. Bringing together his finest texts, sketches, paintings, and photographs—many of them previously unpublished—this volume reveals the immense talent of this great writer, journalist, and painter.
 
-      ### Suddenly Revived
+      ### Suddenly Brought Back to Life
 
-      - Jean Brune - Algerian, native of Algiers
-      - Jean Brune - friend of Albert Camus
-      - The writers - friends and enemies
-      - The struggle for French Algeria
+      - Jean Brune – Algerian, man of Algiers
+      - Jean Brune – friend of Albert Camus
+      - The writers – friends and enemies
+      - Struggle for French Algeria
       - The humor of Jean Brune
-      - The disappearance of Jean Brune
+      - The passing of Jean Brune
       - Sketches
       - Paintings
       - Photos
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       Choisir dans l'œuvre de Jean Brune est une véritable gageure. Réunissant les meilleurs textes, croquis, tableaux et photos - dont beaucoup sont encore inédits - ce recueil permet de découvrir l'immense talent de ce grand écrivain, journaliste et peintre.
@@ -60,6 +60,6 @@ description:
       - Croquis
       - Tableaux
       - Photos
-    original: true
+    machineTranslated: false
 downloads: null
 ---

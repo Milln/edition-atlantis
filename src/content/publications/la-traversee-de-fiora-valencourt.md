@@ -17,42 +17,42 @@ description:
     text: |-
       *Vorwort von Maurice Calmein.*
 
-      Wird es die letzte ihres Lebens sein, diese Überfahrt von Marseille nach Oran, die Frau Valencourt im Frühjahr 1961 unternimmt, um in ihre Heimat zurückzukehren?
+      Wird es die letzte ihres Lebens sein, diese Überfahrt von Marseille nach Oran, die Madame Valencourt im Frühjahr 1961 unternimmt, um in ihre Heimat zurückzukehren?
 
-      Um sie herum auf dem Dampfer trifft die alte Dame nur auf die besorgten Gesichter der Franzosen aus Algerien, angespannt in der Angst vor dem Morgen. Sie flüchtet sich in ihre Vergangenheit, eine Vergangenheit, die nur aus Liebe bestand, und dieses Buch könnte nur die schöne Geschichte zweier Menschen sein, die sich einst in den Halfagrasfeldern der Hochebenen von Oran liebten, wenn die Gegenwart nicht den Glanz des Himmels und der Sonne über dem Meer trüben würde.
+      Um sie herum auf dem Passagierdampfer begegnet die alte Dame nur den sorgenvollen Gesichtern der Algerienfranzosen, angespannt in der Angst vor dem nächsten Tag. Sie selbst flüchtet sich in ihre Vergangenheit, eine Vergangenheit, die ganz aus Liebe bestand – und dieses Buch wäre wohl nichts weiter als die schöne Geschichte zweier Menschen, die sich einst in den Halfagrasfeldern auf den Hochebenen um Oran liebten, trübte die Gegenwart nicht den Glanz des Himmels und der Sonne über dem Meer.
 
-      Wer wissen und verstehen will, wer die Franzosen aus Algerien wirklich sind, muss dieses Buch lesen.
+      Wer wissen und verstehen will, wer die Algerienfranzosen wirklich sind, muss dieses Buch lesen.
 
-      Als dieser Roman 1961 zum ersten Mal erschien, wusste man noch nicht, was aus Algerien werden würde und was aus einer Million Pieds-Noirs werden würde, für die dieses Land ihr eigenes war. Sie hatten es geschaffen und kultiviert.
+      Als dieser Roman 1961 zum ersten Mal erschien, wusste noch niemand, was aus Algerien werden und welches Schicksal eine Million Pieds-Noirs ereilen würde, für die dieses Land das ihre war. Sie hatten es aufgebaut und zur Blüte gebracht.
 
-      Die Neuauflage dieses Buches im Jahr 2011 macht es nur noch authentischer, da sich die politischen Überlegungen, die die Franzosen 1962 zerreißen sollten, noch nicht einmischen.
+      Die Neuauflage dieses Buches im Jahr 2011 lässt es nur noch authentischer wirken, da in ihm noch nicht jene politischen Erwägungen anklingen, welche die Franzosen 1962 zerreißen sollten.
 
-      Janine Montupet gehört mit jeder Faser ihres Wesens zum Boden Algeriens. Ihre Vorfahren ließen sich dort bereits 1848 nieder.
+      Janine Montupet gehört mit jeder Faser ihres Wesens der Erde Algeriens an. Ihre Vorfahren ließen sich dort bereits 1848 nieder.
 
-      Durch dieses große romaneske Fresko, das die Trilogie La Fontaine rouge darstellt, hat Janine Montupet sich ausgedacht, uns die aufeinanderfolgenden Eigentümer des Anwesens Fontaine rouge in der Ebene von Mitidja zu beschreiben.
+      Mit dem großen Romanfresko der Trilogie La Fontaine rouge verfolgte Janine Montupet die Idee, uns die aufeinanderfolgenden Eigentümer des Landguts La Fontaine rouge in der Mitidja-Ebene zu schildern.
 
-      La Traversée de Fiora Valencourt schließt diese große algerische Saga ab.
-    original: false
+      La Traversée de Fiora Valencourt bildet den Abschluss dieser großen algerischen Saga.
+    machineTranslated: true
   en:
     text: |-
       *Preface by Maurice Calmein.*
 
-      Will it be the last of her life, this Marseille to Oran crossing that Mrs. Valencourt undertakes in the spring of 1961 to return to her native land?
+      Will it be the last of her life, this crossing from Marseille to Oran that Madame Valencourt undertakes in the spring of 1961 to return to her native land?
 
-      Around her, on the ocean liner, the old lady encounters only the anxious faces of the French in Algeria, tense with the anguish of the next day. As for her, she escapes into her past, a past that was all love, and this book could only be the beautiful story of two beings who loved each other, long ago, in the alfa fields of the Oran highlands, if the present did not tarnish the radiance of the sky and the sun over the sea.
+      Around her, aboard the passenger liner, the old lady encounters only the anxious faces of the French of Algeria, taut with dread of what tomorrow may bring. She herself escapes into her past, a past that was all love—and this book would be nothing more than the beautiful story of two souls who loved each other long ago amid the fields of alfa grass on the high plateaus of Oran, did the present not dim the radiance of sky and sun upon the sea.
 
-      Whoever wants to know and understand who the French in Algeria truly are must read this book.
+      Whoever wishes to know and understand who the French of Algeria truly are must read this book.
 
-      When this novel was first published in 1961, no one yet knew what was to become of Algeria or what would happen to a million Pieds-Noirs for whom this country was theirs. They had created it and developed it.
+      When this novel first appeared in 1961, no one yet knew what would become of Algeria or what fate awaited a million Pieds-Noirs for whom this country was their own. They had built it and made it flourish.
 
-      The 2011 reissue of this book only makes it more authentic, as it is not yet clouded by the political considerations that would tear the French apart in 1962.
+      The 2011 reissue of this book only heightens its authenticity, untouched as it still is by the political considerations that would tear the French apart in 1962.
 
-      Janine Montupet belongs to the land of Algeria with every fiber of her being. Her ancestors settled there as early as 1848.
+      With every fiber of her being, Janine Montupet belongs to the soil of Algeria. Her ancestors settled there as early as 1848.
 
-      Through this great novelistic fresco that constitutes the La Fontaine rouge trilogy, Janine Montupet imagined describing to us the successive owners of the La Fontaine rouge estate located in the Mitidja plain.
+      Across the sweeping novelistic fresco of the La Fontaine rouge trilogy, Janine Montupet set out to portray the successive owners of the Fontaine Rouge estate in the Mitidja plain.
 
       La Traversée de Fiora Valencourt brings this great Algerian saga to a close.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       *Préface de Maurice Calmein.*
@@ -72,7 +72,7 @@ description:
       Au travers de cette grande fresque romanesque que constitue la trilogie La Fontaine rouge, Janine Montupet a imaginé de nous décrire les propriétaires successifs du domaine de la Fontaine rouge situé dans la plaine de la Mitidja.
 
       La Traversée de Fiora Valencourt vient clore cette grande saga algérienne.
-    original: true
+    machineTranslated: false
 downloads:
   - label: La Préface de Maurice Calmein
     file: /downloads/Preface-Fiora-Internet.pdf

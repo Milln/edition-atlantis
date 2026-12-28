@@ -17,34 +17,34 @@ description:
     text: |-
       28. Mai 1977, Hossegor:
 
-      Maïsée, eine junge Frau, die seit ihrer algerischen Kindheit psychisch zerbrechlich ist, verschwindet auf mysteriöse Weise und hinterlässt ihre Schwester Hélène und ihren Ehemann Adrien, einen ehemaligen Abenteurer, in tiefer Verzweiflung. Die eine auf der Insel Noirmoutier, der andere im Hochland des Hérault, verschließen sie sich in der Vergangenheit und den Reuegefühlen.
+      Maïsée, eine seit ihrer algerischen Kindheit seelisch zerbrechliche junge Frau, verschwindet auf mysteriöse Weise und lässt ihre Schwester Hélène sowie ihren Ehemann Adrien, einen ehemaligen Haudegen und Abenteurer, in tiefer Bestürzung und Ratlosigkeit zurück. Die eine auf der Insel Noirmoutier, der andere im Hochland des Hérault, verschließen sie sich in der Vergangenheit und im Bedauern.
 
-      Im November 2007 taucht der Algerier Rachid auf, der sie in ein Geisterdorf am Fuße des Berges, der singt, führt, wo sich dreißig Jahre lang ein anderes Leben abgespielt hat, bevölkert von barocken Charakteren:
+      Im November 2007 taucht der Algerier Rachid auf, der sie in ein verlassenes Geisterdorf (Douar) am Fuße des „Berges, der singt“ mitnimmt, wo sich dreißig Jahre lang ein anderes Leben abgespielt hat, bevölkert von barocken Gestalten:
 
-      Karima, die Mörderin, Majdala, die stolze Berberin, Ali, der Unschuldige, Baba Antoine, der Fundamentalist, Qura, die Stimme des Berges, und andere.
+      Karima, die Mörderin, Majdala, die stolze Berberin, Ali, der Unschuldige, Baba Antoine, der Fundamentalist, Qura, die Stimme des Berges, und noch manche andere.
 
-      Ein Roman, durchzogen von unausgesprochenen und schwierigen Lieben, in dem „jeder Tag ein Sieg ist“.
+      Ein Roman, durchzogen von uneingestandenen und schwierigen Lieben, in dem „jeder Tag ein Sieg ist“.
 
       Maïa Alonso lebt in der Gascogne nach einer nomadischen Jugend zwischen Mascara, Toulouse, London und Paris. Sie hat drei Romane veröffentlicht:
 
       L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le soleil colonial – Au Royaume des cailloux (Atlantis, 2014; Prix Terre d'Eghriss 2014) und Les enfants de la Licorne (Atlantis, 2015).
-    original: false
+    machineTranslated: true
   en:
     text: |-
       May 28, 1977, Hossegor:
 
-      Maïsée, a young woman who has been psychologically fragile since her Algerian childhood, disappears mysteriously, leaving her sister Hélène and her husband Adrien, a former adventurer, in deep distress. One on the island of Noirmoutier, the other in the highlands of Hérault, they lock themselves in the past and regrets.
+      Maïsée, a young woman psychologically fragile since her Algerian childhood, disappears mysteriously, leaving her sister Hélène and her husband Adrien, a former battle-hardened adventurer, in profound distress. One on the island of Noirmoutier, the other in the highlands of Hérault, they shut themselves away in the past and in regret.
 
-      In November 2007, Rachid the Algerian appears, leading them to a ghost village at the foot of the Mountain that sings where, for thirty years, another life has unfolded, populated by baroque characters:
+      In November 2007, Rachid the Algerian appears, drawing them to a ghost hamlet (douar) at the foot of the Mountain That Sings, where for thirty years another life has unfolded, populated by baroque figures:
 
       Karima, the murderess, Majdala, the proud Berber, Ali, the innocent, Baba Antoine, the fundamentalist, Qura, the voice of the Mountain, and others still.
 
-      A novel crossed by unacknowledged and difficult loves, where "every day is a victory".
+      A novel threaded with unavowed and difficult loves, where "every day is a victory."
 
       Maïa Alonso lives in Gascony after a nomadic youth between Mascara, Toulouse, London, and Paris. She has published three novels:
 
       L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le soleil colonial – Au Royaume des cailloux (Atlantis, 2014; Prix Terre d'Eghriss 2014), and Les enfants de la Licorne (Atlantis, 2015).
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       28 mai 1977, Hossegor :
@@ -60,6 +60,6 @@ description:
       Maïa Alonso vit en Gascogne après une jeunesse nomade entre Mascara, Toulouse, Londres et Paris. Elle a publié trois romans :
 
       L'odyssée de Grain de Bled en terre d'Ifriqiya (L'Harmattan, 2013), Le soleil colonial – Au Royaume des cailloux (Atlantis, 2014 ; Prix Terre d'Eghriss 2014) et Les enfants de la Licorne (Atlantis, 2015).
-    original: true
+    machineTranslated: false
 downloads: null
 ---

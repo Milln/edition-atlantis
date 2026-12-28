@@ -24,30 +24,30 @@ description:
       Der Autor, Herbert Wittmann (geb. 1935), ist im Allgäu aufgewachsen und wohnt seit 1974 in Biessenhofen. Als Mathematik- und Physiklehrer war er 39 Jahre lang im Schuldienst tätig und ging 1998 als Leiter der Realschule Marktoberdorf in den Ruhestand. Seitdem kann sich der passionierte Fotograf – mit 14 erstand er seine erste Kamera – endlich ganz seinem Steckenpferd widmen: das Leben und Werk einheimischer Bildhauer zu erforschen. Zahlreiche Publikationen (u. a. Allgäuer Zeitung, Das schöne Allgäu, Alt Füssen, Extra Verren, Landsberger Geschichtsblätter) zeugen von seinem starken Engagement für die lokale Kunstgeschichte.
 
       Siehe auch seine beiden anderen Werke, die ebenfalls in unserem Verlag erschienen sind.
-    original: true
+    machineTranslated: false
   en:
     text: |-
-      The East Allgäu region is home to a surprisingly large number of churches and chapels worth seeing. For the first time, the most important and charming among them are presented here, which need not shy away from any comparison with the gems of the Pfaffenwinkel region.
+      The Ostallgäu region is home to an astonishingly large number of churches and chapels well worth visiting. For the first time, the most important and charming among them are presented here—and they have no reason to shy away from comparison with the gems of the Pfaffenwinkel.
 
-      More than 600 illustrations – all original photos by the author – complement the 114 descriptions, which are understandable for laypeople while remaining scientifically accurate.
+      More than 600 illustrations—all photographs taken by the author himself—complement the 114 descriptions, which are accessible to lay readers while remaining scholarly and accurate.
 
-      In the appendix, the reader is provided with information on the most significant local and foreign artists who worked in the described churches in more than 70 short biographies.
+      In the appendix, more than 70 brief biographies provide the reader with information on the most significant local artists and artists from elsewhere who worked in the churches described.
 
-      The author, Herbert Wittmann (born 1935), grew up in the Allgäu and has lived in Biessenhofen since 1974. As a mathematics and physics teacher, he served in the school system for 39 years and retired in 1998 as the principal of the Marktoberdorf secondary school. Since then, the passionate photographer – he bought his first camera at age 14 – has finally been able to dedicate himself entirely to his hobby: researching the life and work of local sculptors. Numerous publications (including Allgäuer Zeitung, Das schöne Allgäu, Alt Füssen, Extra Verren, Landsberger Geschichtsblätter) testify to his strong commitment to local art history.
+      The author, Herbert Wittmann (born 1935), grew up in the Allgäu and has lived in Biessenhofen since 1974. As a mathematics and physics teacher, he served in education for 39 years and retired in 1998 as principal of the Marktoberdorf Realschule (secondary school). Since then, the passionate photographer—he bought his first camera at age 14—has finally been able to devote himself entirely to his cherished pursuit: researching the life and work of local sculptors. Numerous publications (including Allgäuer Zeitung, Das schöne Allgäu, Alt Füssen, Extra Verren, Landsberger Geschichtsblätter) testify to his deep commitment to local art history.
 
-      See also his other two works, which have also been published by our publishing house.
-    original: false
+      See also his other two works, likewise published by our publishing house.
+    machineTranslated: true
   fr:
     text: |-
-      Il existe dans l'Ostallgäu un nombre étonnamment élevé d'églises et de chapelles qui méritent d'être vues. Pour la première fois, les plus importantes et les plus charmantes d'entre elles sont présentées ici, ne craignant en rien la comparaison avec les joyaux du Pfaffenwinkel.
+      L'Ostallgäu compte un nombre étonnamment élevé d'églises et de chapelles qui méritent le détour. Pour la première fois sont présentées ici les plus importantes et les plus séduisantes d'entre elles, qui n'ont nullement à rougir de la comparaison avec les joyaux du Pfaffenwinkel.
 
-      Plus de 600 illustrations – toutes des photos personnelles de l'auteur – complètent les 114 descriptions, qui sont compréhensibles pour les profanes tout en restant scientifiquement exactes.
+      Plus de 600 illustrations – toutes réalisées par l'auteur lui-même – complètent les 114 descriptions, accessibles aux profanes tout en restant scientifiquement rigoureuses.
 
-      En annexe, le lecteur trouvera des informations sur les artistes locaux et étrangers les plus importants ayant travaillé dans les églises décrites, à travers plus de 70 courtes biographies.
+      En annexe, plus de 70 courtes biographies renseignent le lecteur sur les principaux artistes, locaux ou venus d'ailleurs, qui ont œuvré dans les églises décrites.
 
-      L'auteur, Herbert Wittmann (né en 1935), a grandi dans l'Allgäu et réside à Biessenhofen depuis 1974. Professeur de mathématiques et de physique, il a travaillé dans l'enseignement pendant 39 ans et a pris sa retraite en 1998 en tant que directeur de l'école secondaire de Marktoberdorf. Depuis lors, ce photographe passionné – il a acheté son premier appareil photo à 14 ans – peut enfin se consacrer entièrement à son passe-temps favori : la recherche sur la vie et l'œuvre des sculpteurs locaux. De nombreuses publications (entre autres Allgäuer Zeitung, Das schöne Allgäu, Alt Füssen, Extra Verren, Landsberger Geschichtsblätter) témoignent de son engagement fort pour l'histoire de l'art local.
+      L'auteur, Herbert Wittmann (né en 1935), a grandi dans l'Allgäu et réside à Biessenhofen depuis 1974. Professeur de mathématiques et de physique, il a enseigné pendant 39 ans avant de prendre sa retraite en 1998 en tant que directeur de la Realschule (collège d'enseignement secondaire) de Marktoberdorf. Depuis lors, ce photographe passionné – il a acquis son premier appareil photo à 14 ans – peut enfin se consacrer entièrement à son violon d'Ingres : étudier la vie et l'œuvre des sculpteurs locaux. De nombreuses publications (entre autres Allgäuer Zeitung, Das schöne Allgäu, Alt Füssen, Extra Verren, Landsberger Geschichtsblätter) témoignent de son vif engagement en faveur de l'histoire de l'art locale.
 
-      Voir également ses deux autres ouvrages, également parus aux éditions de notre maison.
-    original: false
+      Voir également ses deux autres ouvrages, parus eux aussi dans notre maison d'édition.
+    machineTranslated: true
 downloads: null
 ---

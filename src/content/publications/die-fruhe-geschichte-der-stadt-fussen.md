@@ -30,42 +30,42 @@ description:
       Nicht nur der Einfluss früherer Religionen rückt in den Blick des Lesers, sondern auch ein ganz anderer Volksstamm, der bisher kaum Erwähnung fand: die Räter.
 
       Schließlich zeigt der Autor auf, wie der Geigenbau in Füssen entstand – und eben nur hier entstehen konnte.
-    original: true
+    machineTranslated: false
   en:
     text: |-
-      Füssen, the city that controlled the crossing over the Alps from the German to the Italian part of the empire, gained more significance in European history than many a large city due to the leading role of the Romans and later the Germanic peoples.
+      Füssen, the town that controlled the Alpine crossing from the German to the Italian part of the Empire, gained greater significance in European history than many a major city owing to the leading role played by the Romans and later the Germanic peoples.
 
-      However, the settlement, with a name presumably originating from the Rhaetian language and a Sicilian coat of arms, is much older than the empire founded by the Romans. Many earlier transport routes, cult sites, and even a holy mountain, the Säuling, confirm this.
+      Yet the settlement—bearing a name presumably of Rhaetian origin and its Sicilian coat of arms—is far older than the empire founded by the Romans. Numerous earlier trade and transit routes, cult sites, and even a sacred mountain, the Säuling, attest to this.
 
-      While the history of Füssen has previously been written almost exclusively from the narrow perspective of Latin-versed schoolteachers, the author, in his new approach, incorporates not only technological and climatological aspects but also economic and social ones.
+      Whereas the history of Füssen had previously been written almost exclusively from the narrow vantage point of schoolmasters versed in Latin, the author's fresh approach incorporates not only technological and climatological perspectives, but also economic and social ones.
 
-      He also considers inventions and processes in distant regions such as the Holy Land, Spain, and Italy, as well as northern climes, which were of considerable importance for the development of this early transport hub.
+      In doing so, he also takes account of inventions and developments in distant regions—such as the Holy Land, Spain, and Italy, as well as northern climes—that proved vital to the growth of this early transport hub.
 
-      In the course of his meticulous research and expert analysis, P. A. Bletschacher repeatedly arrives at fascinating theses that cast many previous theories in a questionable light.
+      Through meticulous research and expert analysis, P. A. Bletschacher repeatedly arrives at fascinating theses that cast serious doubt on many long-held theories.
 
-      For instance, he suggests a new route for the Via Claudia in some sections, and the peaks of the surrounding mountains form what he calls an Allgäu Stonehenge.
+      In his account, for instance, the Via Claudia follows a new course along several stretches, and the peaks of the surrounding mountains align to form an Allgäu Stonehenge.
 
-      Not only does the influence of earlier religions come into the reader's view, but also a completely different tribe that has hardly been mentioned so far: the Rhaetians.
+      Not only does the influence of pre-Christian religions come into view, but also an entirely different people scarcely mentioned hitherto: the Rhaetians.
 
-      Finally, the author shows how violin making originated in Füssen – and how it could only have originated here.
-    original: false
+      Finally, the author demonstrates how violin-making originated in Füssen—and why it could only have originated there.
+    machineTranslated: true
   fr:
     text: |-
-      Füssen, la ville qui dominait la traversée des Alpes entre la partie allemande et la partie italienne de l'Empire, a acquis, grâce au rôle prédominant des Romains puis des Germains, une importance dans l'histoire européenne supérieure à celle de nombreuses grandes villes.
+      Füssen, la ville qui commandait la traversée des Alpes entre la partie allemande et la partie italienne de l'Empire, a acquis dans l'histoire européenne, grâce au rôle prépondérant des Romains puis des peuples germaniques, une importance supérieure à celle de bien des grandes cités.
 
-      Cependant, cette colonie, dont le nom provient probablement du rhétique et qui porte un blason sicilien, est bien plus ancienne que l'Empire fondé par les Romains. De nombreuses voies de circulation anciennes, des lieux de culte et même une montagne sacrée, le Säuling, en témoignent.
+      Pourtant, cette localité au nom vraisemblablement d'origine rhétique et au blason sicilien est bien plus ancienne que l'Empire fondé par les Romains. De nombreuses voies de communication antérieures, des lieux de culte et même une montagne sacrée, le Säuling, en témoignent.
 
-      Alors que jusqu'à présent l'histoire de Füssen a été presque exclusivement écrite sous l'angle étroit de professeurs de latin, l'auteur intègre dans sa nouvelle approche non seulement des aspects technologiques et climatologiques, mais aussi économiques et sociaux.
+      Alors que l'histoire de Füssen avait jusqu'ici été écrite presque exclusivement sous l'angle étroit de maîtres d'école latinistes, l'auteur intègre dans sa nouvelle approche des aspects non seulement technologiques et climatologiques, mais aussi économiques et sociaux.
 
-      Il prend également en compte les inventions et les processus survenus dans des régions lointaines telles que la Terre sainte, l'Espagne, l'Italie, mais aussi les contrées nordiques, qui furent d'une importance considérable pour le développement de ce carrefour de transit précoce.
+      Il tient également compte d'inventions et d'évolutions survenues dans des contrées lointaines – Terre sainte, Espagne, Italie, mais aussi régions septentrionales – qui revêtirent une importance considérable pour l'essor de ce carrefour de transit précoce.
 
-      Au fil de ses recherches méticuleuses et de ses analyses expertes, P. A. Bletschacher parvient à des thèses fascinantes qui jettent une lumière douteuse sur de nombreuses théories antérieures.
+      Au fil de ses recherches méticuleuses et de ses analyses expertes, P. A. Bletschacher ne cesse d'aboutir à des thèses fascinantes qui jettent le doute sur de nombreuses théories admises jusqu'alors.
 
-      Ainsi, la Via Claudia prend pour lui un nouveau tracé sur certains tronçons, et les sommets des montagnes environnantes se forment en un Stonehenge de l'Allgäu.
+      Ainsi, la Via Claudia emprunte chez lui un nouveau tracé sur certains tronçons, tandis que les sommets des montagnes environnantes dessinent un véritable Stonehenge de l'Allgäu.
 
-      L'influence des religions anciennes n'est pas la seule à attirer l'attention du lecteur, un autre peuple, jusqu'ici peu mentionné, est également mis en avant : les Rhètes.
+      Non seulement l'influence de religions plus anciennes retient l'attention du lecteur, mais tout un peuple jusqu'ici à peine mentionné entre en scène : les Rhètes.
 
-      Enfin, l'auteur démontre comment la lutherie est née à Füssen – et comment elle ne pouvait naître qu'ici.
-    original: false
+      Enfin, l'auteur montre comment la lutherie est née à Füssen – et pourquoi elle ne pouvait voir le jour qu'ici.
+    machineTranslated: true
 downloads: null
 ---

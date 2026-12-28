@@ -32,47 +32,47 @@ description:
       Hélie de Saint Marc, Grand Croix de la Légion d’honneur (2011), lebte bis zu seinem Tod am 26. August 2013 in Lyon und auf einem kleinen Gut in der Nähe von La Garde-Adhémar (Drôme provençale).
 
       Diese bei Perrin erschienenen Memoiren „Les Champs de braises“ avancierten in Frankreich zum Bestseller. Sie wurden mehrfach ausgezeichnet, u. a. 1996 mit dem „Prix Femina“.
-    original: true
+    machineTranslated: false
   en:
     text: |-
-      Quietly, reflectively, without pathos and with uncompromising honesty, Hélie de Saint Marc outlines the stages of his life, in which the crises and upheavals of French society in the 20th century are reflected.
+      Calmly, reflectively, without theatrics and with uncompromising honesty, Hélie de Saint Marc traces the stages of his life—a life that mirrors the crises and upheavals of twentieth-century French society.
 
       ### Resistance – Buchenwald – Foreign Legion
 
-      In 1940, at the age of eighteen, Saint Marc joined the Resistance. In 1943, he was betrayed, arrested by the Gestapo, and deported to Buchenwald. He survived as if by a miracle. As a graduate of the Saint-Cyr-Coëtquidan military academy, he began his career as an officer in the Foreign Legion.
+      In 1940, at the age of eighteen, Saint Marc joined the French Resistance. In 1943, he was betrayed, arrested by the Gestapo, and deported to Buchenwald. Miraculously, he survived. After graduating from the Saint-Cyr-Coëtquidan military academy, he embarked on an officer's career in the Foreign Legion.
 
-      ### Indochina and Algerian War
+      ### The Indochina and Algerian Wars
 
-      From 1948, Saint Marc fought in Indochina against the communist Viet Minh. After the disaster of Dien Bien Phu, he was deployed to Algeria in 1954 to serve against the National Liberation Front (FLN). Under General Challe, the French army subdued the FLN in 1959.
+      From 1948 onward, Saint Marc fought in Indochina against the communist Viet Minh. Following the disaster of Dien Bien Phu, he was deployed to Algeria in 1954 to fight the National Liberation Front (FLN). Under General Challe, the French army subdued the FLN in 1959.
 
-      ### Coup against de Gaulle and Prison
+      ### Putsch against de Gaulle and Imprisonment
 
-      When De Gaulle nevertheless wanted to give up Algeria, accepting a human and political fiasco, a coup by the four generals Challe, Jouhaud, Zeller, and Salan took place in Algiers in April 1961. Saint Marc participated at the head of the legendary 1st Foreign Parachute Regiment (1er REP). Since the other generals held back, the coup plotters surrendered. Saint Marc turned himself in and spent over five years in prison.
+      When de Gaulle nevertheless resolved to give up Algeria, accepting a human and political fiasco, the putsch of the four generals Challe, Jouhaud, Zeller, and Salan broke out in Algiers in April 1961. Saint Marc took part at the head of the legendary 1st Foreign Parachute Regiment (1er REP). Because the other generals held back, the putschists gave up. Saint Marc turned himself in to the authorities and spent more than five years in prison.
 
       Hélie de Saint Marc, Grand Cross of the Legion of Honor (2011), lived until his death on August 26, 2013, in Lyon and on a small estate near La Garde-Adhémar (Drôme provençale).
 
-      These memoirs, published by Perrin under the title "Les Champs de braises", became a bestseller in France. They were awarded several times, including the "Prix Femina" in 1996.
-    original: false
+      These memoirs, published by Perrin under the title *Les Champs de braises*, became a bestseller in France. They won several awards, including the Prix Femina in 1996.
+    machineTranslated: true
   fr:
     text: |-
-      Calme, réfléchi, sans pathos et avec une honnêteté sans compromis, Hélie de Saint Marc esquisse les étapes de sa vie, dans laquelle se reflètent les crises et les bouleversements de la société française du XXe siècle.
+      Calme, réfléchi, sans emphase et avec une honnêteté sans compromis, Hélie de Saint Marc retrace les étapes d'une vie dans laquelle se reflètent les crises et les bouleversements de la société française au XXe siècle.
 
       ### Résistance – Buchenwald – Légion étrangère
 
-      En 1940, à l'âge de dix-huit ans, Saint Marc s'engage dans la Résistance. En 1943, il est trahi, arrêté par la Gestapo et déporté à Buchenwald. Il survit comme par miracle. Diplômé de l'école militaire de Saint-Cyr-Coëtquidan, il commence sa carrière d'officier dans la Légion étrangère.
+      En 1940, à l'âge de dix-huit ans, Saint Marc s'engage dans la Résistance. En 1943, trahi, il est arrêté par la Gestapo et déporté à Buchenwald. Il survit comme par miracle. Diplômé de l'école militaire de Saint-Cyr-Coëtquidan, il entame une carrière d'officier dans la Légion étrangère.
 
       ### Guerres d'Indochine et d'Algérie
 
-      À partir de 1948, Saint Marc combat en Indochine contre le Vietminh communiste. Après le désastre de Diên Biên Phu, il est envoyé en Algérie en 1954 pour lutter contre le Front de libération nationale (FLN). Sous le commandement du général Challe, l'armée française réduit le FLN en 1959.
+      À partir de 1948, Saint Marc combat en Indochine contre le Viêt-minh communiste. Après le désastre de Diên Biên Phu, il est envoyé en Algérie en 1954 pour combattre le Front de libération nationale (FLN). Sous le commandement du général Challe, l'armée française vient à bout du FLN en 1959.
 
       ### Putsch contre de Gaulle et prison
 
-      Lorsque De Gaulle décide malgré tout d'abandonner l'Algérie, acceptant ainsi un fiasco humain et politique, le putsch des quatre généraux Challe, Jouhaud, Zeller et Salan éclate à Alger en avril 1961. Saint Marc y participe à la tête du légendaire 1er Régiment étranger de parachutistes (1er REP). Les autres généraux restant en retrait, les putschistes abandonnent. Saint Marc se livre à la justice et passe plus de cinq ans en prison.
+      Lorsque de Gaulle décide malgré tout d'abandonner l'Algérie, au prix d'un fiasco humain et politique, le putsch des quatre généraux Challe, Jouhaud, Zeller et Salan éclate à Alger en avril 1961. Saint Marc y prend part à la tête du légendaire 1er Régiment étranger de parachutistes (1er REP). Les autres généraux restant en retrait, les putschistes renoncent. Saint Marc se livre à la justice et passe plus de cinq ans en prison.
 
-      Hélie de Saint Marc, Grand-Croix de la Légion d'honneur (2011), a vécu jusqu'à sa mort le 26 août 2013 à Lyon et dans un petit domaine près de La Garde-Adhémar (Drôme provençale).
+      Hélie de Saint Marc, Grand-Croix de la Légion d'honneur (2011), a vécu jusqu'à sa mort le 26 août 2013 à Lyon et dans une petite propriété près de La Garde-Adhémar (Drôme provençale).
 
-      Ces mémoires parus chez Perrin ("Les Champs de braises") sont devenus un best-seller en France. Ils ont été récompensés à plusieurs reprises, notamment par le "Prix Femina" en 1996.
-    original: false
+      Ces mémoires parus chez Perrin (« Les Champs de braises ») sont devenus un best-seller en France. Ils ont été récompensés à plusieurs reprises, notamment par le « Prix Femina » en 1996.
+    machineTranslated: true
 downloads:
   - label: Die Rezension von Rudolph Chimelli „Soldat mit vier Leben“ in der Süddeutschen Zeitung vom 12. Juli 1998
     file: /downloads/Chimelli.pdf

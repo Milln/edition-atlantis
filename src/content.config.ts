@@ -10,19 +10,19 @@ const localizedTextSchema = z.union([
     de: z
       .object({
         text: z.string(),
-        original: z.boolean().optional(),
+        machineTranslated: z.boolean().optional(),
       })
       .optional(),
     en: z
       .object({
         text: z.string(),
-        original: z.boolean().optional(),
+        machineTranslated: z.boolean().optional(),
       })
       .optional(),
     fr: z
       .object({
         text: z.string(),
-        original: z.boolean().optional(),
+        machineTranslated: z.boolean().optional(),
       })
       .optional(),
   }),

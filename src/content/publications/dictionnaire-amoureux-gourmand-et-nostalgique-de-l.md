@@ -15,28 +15,28 @@ back: /images/publications/dictionnaire-amoureux-gourmand-et-nostalgique-de-l_ba
 description:
   de:
     text: |-
-      ### Einladung zur Reise...
+      ### Einladung zur Reise …
 
-      Ich lade Sie ein, diese Mounas zu teilen, die gerade aus dem Ofen kommen. Ihr unvergleichlicher Duft wird Sie auf einem Spaziergang durch das französische Algerien begleiten, durch ein Labyrinth aus Wörtern französischen, spanischen, italienischen, maltesischen und arabischen Ursprungs.
+      Ich lade Sie ein, diese ofenfrischen Mounas mit mir zu teilen. Ihr unvergleichlicher Duft begleitet Sie auf einem Streifzug durch Französisch-Algerien – durch ein Labyrinth aus Wörtern französischen, spanischen, italienischen, maltesischen und arabischen Ursprungs …
 
-      Sie werden dann die fleischlichen Bande wiederfinden oder entdecken, die die Pieds-Noirs mit diesem Algerien verbanden, dem sie so viel gegeben haben und das ihnen so viel zurückgegeben hat.
+      Dabei können Sie jene tiefen, innigen Bande wiederfinden oder neu entdecken, die die Pieds-Noirs mit diesem Algerien verbanden, dem sie so viel gegeben haben und das ihnen im Gegenzug so viel geschenkt hat.
 
-      Dieses Algerien, das trotz des Leids der Trennung und des Exils für immer in ihrem Herzen geblieben ist.
+      Dieses Algerien, das trotz des Schmerzes des Bruchs und des Exils für immer in ihrem Herzen geblieben ist.
 
-      368 Seiten - 30 Illustrationen - 660 g
-    original: false
+      368 Seiten – 30 Illustrationen – 660 g
+    machineTranslated: true
   en:
     text: |-
-      ### Invitation to travel...
+      ### Invitation to a Journey...
 
-      I invite you to share these mounas straight out of the oven. Their incomparable scent will accompany you on a walk through French Algeria, through a labyrinth of words of French, Spanish, Italian, Maltese, and Arabic origin.
+      I invite you to share these mounas fresh from the oven. Their incomparable aroma will accompany you on a stroll through French Algeria, winding through a labyrinth of words of French, Spanish, Italian, Maltese, and Arabic origin...
 
-      You will then be able to rediscover or discover the carnal bonds that united the Pieds-Noirs to this Algeria, to which they contributed so much and which gave them so much in return.
+      Along the way, you will rediscover—or discover for the first time—the visceral bonds that united the Pieds-Noirs with this Algeria, to which they brought so much and which gave them so much in return.
 
-      This Algeria that has remained forever in their hearts, despite the suffering of the rupture and exile.
+      This Algeria that has remained forever in their hearts, despite the pain of rupture and exile.
 
       368 pages - 30 illustrations - 660g
-    original: false
+    machineTranslated: true
   fr:
     text: |-
       ### Invitation au voyage...
@@ -48,6 +48,6 @@ description:
       Cette Algérie qui est restée à jamais dans leur cœur, malgré les souffrances de la rupture et de l'exil.
 
       368 pages - 30 illustrations - 660g
-    original: true
+    machineTranslated: false
 downloads: null
 ---

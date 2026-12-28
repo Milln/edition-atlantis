@@ -22,26 +22,26 @@ description:
       Josef Mair, bekannt durch seine exzellenten Studien zu Balthasar Riepp (2003) und Paul Zeiller (2008), hat nun auch Johann Jakob Zeillers Werk übersichtlich skizziert und – auch für den Laien verständlich – erläutert.
 
       60 Seiten mit über 60 fast ausschließlich farbigen Abbildungen.
-    original: true
+    machineTranslated: false
   en:
     text: |-
-      Johann Jakob Zeiller, the most significant scion of the Reutte painter family Zeiller, played a decisive role in the development of the late Baroque fresco.
+      Johann Jakob Zeiller, the most prominent scion of the Zeiller family of painters from Reutte, played a decisive role in the development of late Baroque fresco painting.
 
-      His most magnificent work is certainly the Ettal dome fresco. He worked in Ottobeuren for seven whole years. With his ideas implemented al fresco, this virtuoso of Baroque painting proved to be a brilliant interpreter of the built architecture.
+      His grandest achievement is undoubtedly the dome fresco at Ettal Abbey. He spent seven full years working at Ottobeuren. Realizing his artistic vision *al fresco*, this virtuoso of Baroque painting proved himself an inspired interpreter wholly attuned to the built architecture.
 
-      Josef Mair, known for his excellent studies on Balthasar Riepp (2003) and Paul Zeiller (2008), has now also clearly outlined and explained Johann Jakob Zeiller's work, making it understandable even for the layperson.
+      Josef Mair, known for his excellent studies on Balthasar Riepp (2003) and Paul Zeiller (2008), now provides a clear overview of Johann Jakob Zeiller's oeuvre and illuminates it in a way that is readily accessible to the general reader as well.
 
       60 pages with over 60 almost exclusively color illustrations.
-    original: false
+    machineTranslated: true
   fr:
     text: |-
-      Johann Jakob Zeiller, le plus important rejeton de la famille de peintres Zeiller de Reutte, a joué un rôle déterminant dans le développement de la fresque baroque tardive.
+      Johann Jakob Zeiller, le plus illustre représentant de la dynastie de peintres Zeiller de Reutte, a joué un rôle déterminant dans l'évolution de la fresque du baroque tardif.
 
-      Son œuvre la plus grandiose est certainement la fresque de la coupole d'Ettal. Il a travaillé pendant sept années entières à Ottobeuren. Avec ses idées mises en œuvre al fresco, ce virtuose de la peinture baroque s'est avéré être un interprète brillant de l'architecture construite.
+      Son œuvre la plus grandiose demeure sans conteste la fresque de la coupole d'Ettal. Il travailla sept années entières à Ottobeuren. Par ses conceptions picturales réalisées *al fresco*, ce virtuose de la peinture baroque s'est révélé un interprète de génie, en parfaite harmonie avec l'architecture bâtie.
 
-      Josef Mair, connu pour ses excellentes études sur Balthasar Riepp (2003) et Paul Zeiller (2008), a maintenant également esquissé et expliqué l'œuvre de Johann Jakob Zeiller de manière claire, la rendant compréhensible même pour les profanes.
+      Josef Mair, reconnu pour ses excellentes études consacrées à Balthasar Riepp (2003) et à Paul Zeiller (2008), retrace et éclaire ici avec clarté l'œuvre de Johann Jakob Zeiller, dans une approche accessible même aux non-spécialistes.
 
       60 pages avec plus de 60 illustrations presque exclusivement en couleur.
-    original: false
+    machineTranslated: true
 downloads: null
 ---
