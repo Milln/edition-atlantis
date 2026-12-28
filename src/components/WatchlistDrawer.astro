@@ -548,6 +548,7 @@ const i18nData = {
     let toastTimer: number | null = null;
     let clearConfirmTimer: number | null = null;
     let clearConfirmArmed = false;
+    let lastFocusedEl: HTMLElement | null = null;
 
     const resetClearConfirm = () => {
       clearConfirmArmed = false;
@@ -748,10 +749,10 @@ const i18nData = {
 
             return `
               <li class="py-3.5 flex items-start gap-3.5" data-item-id="${safeId}">
-                <a href="${safeUrl}" class="w-14 h-20 rounded border border-gray-200/80 bg-gray-50 overflow-hidden shrink-0 block shadow-xs hover:border-primary/40 transition-colors">
+                <a href="${safeUrl}" tabindex="-1" aria-hidden="true" class="w-14 h-20 rounded border border-gray-200/80 bg-gray-50 overflow-hidden shrink-0 block shadow-xs hover:border-primary/40 transition-colors">
                   <img
                     src="${safeCover}"
-                    alt="${safeTitle}"
+                    alt=""
                     class="w-full h-full object-cover"
                     loading="lazy"
                     onerror="this.onerror=null;this.src='${escapeHtml(i18n.placeholderCover)}';"
@@ -823,6 +824,9 @@ const i18nData = {
     };
 
     const openDrawer = (step: 'list' | 'inquiry' = 'list') => {
+      if (!isOpen && document.activeElement instanceof HTMLElement) {
+        lastFocusedEl = document.activeElement;
+      }
       activeStep = step;
       isOpen = true;
       hideToast();
@@ -840,6 +844,10 @@ const i18nData = {
       backdrop.classList.add('opacity-0', 'pointer-events-none');
       drawer.classList.add('translate-x-full');
       document.body.style.overflow = '';
+      if (lastFocusedEl && lastFocusedEl.isConnected) {
+        lastFocusedEl.focus();
+      }
+      lastFocusedEl = null;
     };
 
     // Event delegation for item quantity & remove buttons
