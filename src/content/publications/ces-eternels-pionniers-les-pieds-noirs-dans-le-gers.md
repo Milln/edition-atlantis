@@ -5,7 +5,7 @@ coAuthors:
   - marie-paule-garcia
 language: fr
 category: Collection France-Algérie
-publicationDate: '2026-12-20'
+publicationDate: 2026-12-20
 isbn10: '3932711882'
 isbn13: '9783932711886'
 pageCount: 116
@@ -18,7 +18,7 @@ description:
     text: |-
       *Redaktion: Claudie Fieux-Gratian · Leitung: Marie-Paule Garcia · Vorwort von Alain Vircondelet*
 
-      **„Du warst Keim in Afrika…**
+      ### „Du warst Keim in Afrika…
 
       Diese Sammlung von rund vierzig Zeitzeugenberichten zeichnet den schmerzhaften Exodus der Pieds-Noirs nach, die 1962 aus ihrer Heimat vertrieben wurden.
 
@@ -30,7 +30,7 @@ description:
 
       So verloren die Pieds-Noirs alles und galten als schwarze Schafe. Zwar wurden sie manchmal mit offenen Armen empfangen, doch in den meisten Fällen begegnete man ihnen trotz all der Opfer, die sie während der beiden Weltkriege für Frankreich gebracht hatten, mit Verachtung.
 
-      **…du wirst Keim in Europa sein.“ (Jean Brune)**
+      ### …du wirst Keim in Europa sein.“ (Jean Brune)
 
       Doch trotz dieser Bitterkeit und dieses Gefühls der Ungerechtigkeit, das bis heute anhält, krempeln „diese ewigen Pioniere“ die Ärmel hoch, um „auf dem Staub eine Zukunft ohne Zorn wiederaufzubauen“ (Liane Foly).
 
@@ -42,7 +42,7 @@ description:
     text: |-
       *Written by: Claudie Fieux-Gratian · Directed by: Marie-Paule Garcia · Preface by Alain Vircondelet*
 
-      **"You were a seed in Africa…**
+      ### "You were a seed in Africa…
 
       This collection of some forty testimonies traces the painful exodus of the Pieds-Noirs driven from their native land in 1962.
 
@@ -54,7 +54,7 @@ description:
 
       Thus, the Pieds-Noirs lost everything and were treated as outcasts. While they were sometimes welcomed with open arms, in most cases they were looked down upon despite all the sacrifices they had made for France during the two World Wars.
 
-      **…you will be a seed in Europe." (Jean Brune)**
+      ### …you will be a seed in Europe." (Jean Brune)
 
       Yet, despite this bitterness and this sense of injustice that endure to this day, "these eternal pioneers" rolled up their sleeves to "rebuild on the dust a future without anger" (Liane Foly).
 
@@ -66,7 +66,7 @@ description:
     text: |-
       *Rédaction : Claudie Fieux-Gratian · Direction : Marie-Paule Garcia · Préface d'Alain Vircondelet*
 
-      **« Tu étais germe en Afrique…**
+      ### « Tu étais germe en Afrique…
 
       Ce recueil d'une quarantaine de témoignages retrace le douloureux exode des Pieds-Noirs chassés de leur terre natale en 1962.
 
@@ -78,7 +78,7 @@ description:
 
       Ainsi, les Pieds-Noirs perdront tout et seront considérés comme des brebis galeuses. Si parfois on les reçoit à bras ouverts, dans la plupart des cas on les méprise en dépit de tous les sacrifices qu'ils ont faits pour la France pendant les deux guerres mondiales.
 
-      **…tu seras germe en Europe. » (Jean Brune)**
+      ### …tu seras germe en Europe. » (Jean Brune)
 
       Cependant, malgré cette amertume et ce sentiment d'injustice qui perdurent encore aujourd'hui, « ces éternels pionniers » vont retrousser les manches et « reconstruire sur la poussière un avenir sans colère » (Liane Foly).
 

@@ -1,71 +1,53 @@
 ---
-title: Les maux pour le dire. Chroniques de Cicéron pour la défense du français.
+title: Les maux pour le dire. Chroniques de Cicéron pour la défense du français
 author: maurice-calmein
 coAuthors: null
 language: fr
 category: Langue française
-publicationDate: '2012-01-01'
+publicationDate: 2012-01-01
 isbn10: '3932711602'
 isbn13: '9783932711602'
 pageCount: 186
 binding: null
 price: 12
 cover: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l.jpg
-back: >-
-  /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l_back.jpg
+back: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l_back.jpg
 description:
   de:
-    text: >-
-      Unter dem Pseudonym des großen Rhetorikers Cicero hat Maurice Calmein zwei
-      Jahre lang in der Voix du Midi-Lauragais die Kolumne "Les maux pour le
-      dire" veröffentlicht. In seinen bissigen und humorvollen Beiträgen
-      kritisiert er die aktuellen Fehlentwicklungen der französischen Sprache,
-      das Eindringen von Anglizismen und eine gewisse sprachliche Pedanterie,
-      die einer einfachen und guten Kommunikation abträglich ist. Der Erfolg,
-      den diese Kolumne bei den Lesern der Zeitung hatte, führte zu der Idee, 90
-      dieser Beiträge in diesem Sammelband zusammenzufassen.
+    text: |-
+      Unter dem Pseudonym des großen Rhetorikers Cicero hat Maurice Calmein zwei Jahre lang in der Voix du Midi-Lauragais die Kolumne "Les maux pour le dire" veröffentlicht.
+
+      In seinen bissigen und humorvollen Beiträgen kritisiert er die aktuellen Fehlentwicklungen der französischen Sprache, das Eindringen von Anglizismen und eine gewisse sprachliche Pedanterie, die einer einfachen und guten Kommunikation abträglich ist.
+
+      Der Erfolg, den diese Kolumne bei den Lesern der Zeitung hatte, führte zu der Idee, 90 dieser Beiträge in diesem Sammelband zusammenzufassen.
     original: false
   en:
-    text: >-
-      Under the pseudonym of the great rhetorician Cicero, Maurice Calmein
-      published the column "Les maux pour le dire" in the Voix du Midi-Lauragais
-      for two years. In his incisive and humorous entries, he attacks the
-      current drifts of the French language, the invasion of Anglicisms, and a
-      certain pedantry of language that is detrimental to simple and effective
-      communication. The success of this column with the newspaper's readers
-      gave rise to the idea of gathering 90 of these entries in the present
-      collection.
+    text: |-
+      Under the pseudonym of the great rhetorician Cicero, Maurice Calmein published the column "Les maux pour le dire" in the Voix du Midi-Lauragais for two years.
+
+      In his incisive and humorous entries, he attacks the current drifts of the French language, the invasion of Anglicisms, and a certain pedantry of language that is detrimental to simple and effective communication.
+
+      The success of this column with the newspaper's readers gave rise to the idea of gathering 90 of these entries in the present collection.
     original: false
   fr:
-    text: >-
-      Sous le pseudonyme du grand rhétoricien Cicéron, Maurice Calmein a publié
-      pendant deux ans dans la Voix du Midi-Lauragais la chronique "Les maux
-      pour le dire".
+    text: |-
+      Sous le pseudonyme du grand rhétoricien Cicéron, Maurice Calmein a publié pendant deux ans dans la Voix du Midi-Lauragais la chronique "Les maux pour le dire".
 
+      Dans ses billets incisifs et humoristiques, il s'en prend aux dérives actuelles de la langue française, à l'invasion des anglicismes et à une certaine pédanterie du langage préjudiciable à une simple et bonne communication.
 
-      Dans ses billets incisifs et humoristiques, il s'en prend aux dérives
-      actuelles de la langue française, à l'invasion des anglicismes et à une
-      certaine pédanterie du langage préjudiciable à une simple et bonne
-      communication.
-
-
-      Le succès remporté par cette chronique auprès des lecteurs du journal a
-      fait naître l'idée de regrouper 90 de ces billets dans le présent recueil.
+      Le succès remporté par cette chronique auprès des lecteurs du journal a fait naître l'idée de regrouper 90 de ces billets dans le présent recueil.
     original: true
 downloads:
-  - label: 'Pour lire le billet N° 4 : "Et voilà " veuillez cliquer ici'
+  - label: 'Billet n° 4 : « Et voilà »'
     file: /downloads/Internet-Auszug-No-4.pdf
-  - label: 'Pour lire le billet N° 45 : "Une Orange un peu amère" veuillez cliquer ici'
+  - label: 'Billet n° 45 : « Une Orange un peu amère »'
     file: /downloads/Internet-Auszug-No-45.pdf
-  - label: 'Pour lire le billet N° 51 : "Au revoir, Mademoiselle" veuillez cliquer ici'
+  - label: 'Billet n° 51 : « Au revoir, Mademoiselle »'
     file: /downloads/Internet-Auszug-No-51.pdf
-  - label: 'Pour lire le billet N° 83 : "L’horreur absolue !" veuillez cliquer ici'
+  - label: 'Billet n° 83 : « L’horreur absolue ! »'
     file: /downloads/Internet-Auszug-No-83.pdf
-  - label: >-
-      Pour lire le billet N° 86 : "La teuf de la zik, trop peu pour moi !"
-      veuillez cliquer ici
+  - label: 'Billet n° 86 : « La teuf de la zik, trop peu pour moi ! »'
     file: /downloads/Internet-Auszug-No-86.pdf
-  - label: 'Pour lire le billet N° 90 : "Le franglais résistant" veuillez cliquer ici'
+  - label: 'Billet n° 90 : « Le franglais résistant »'
     file: /downloads/Internet-Auszug-No-90.pdf
 ---
-

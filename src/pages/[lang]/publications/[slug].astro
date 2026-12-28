@@ -4,7 +4,7 @@ import Layout from '../../../layouts/Layout.astro';
 import PublicationCard from '../../../components/PublicationCard.astro';
 import { useTranslations, getPath } from '../../../i18n/utils';
 import { languages } from '../../../i18n/ui';
-import { parseMarkdown } from '../../../utils/markdown';
+import { parseMarkdown, stripMarkdown } from '../../../utils/markdown';
 import { Icon } from 'astro-icon/components';
 
 export async function getStaticPaths() {
@@ -105,7 +105,8 @@ if (typeof publication.data.description === 'string') {
   }
 }
 
-const metaDescription = fullDescription.substring(0, 160) + (fullDescription.length > 160 ? '...' : '');
+const plainDescription = stripMarkdown(fullDescription);
+const metaDescription = plainDescription.substring(0, 160) + (plainDescription.length > 160 ? '...' : '');
 
 // Compute up to 3 related publications (same author -> same category -> same language)
 const relatedPublications = allPublications
