@@ -14,8 +14,6 @@ const i18nData = {
   recipientEmail,
   placeholderCover,
   remove: t('watchlist.remove'),
-  clear: t('watchlist.clear'),
-  clearConfirm: t('watchlist.clear_confirm'),
   preorderBadge: t('watchlist.preorder_badge'),
   preorderEmailTag: t('watchlist.preorder_email_tag'),
   previewToggleShow: t('watchlist.preview_toggle_show'),
@@ -89,9 +87,11 @@ const i18nData = {
       <button
         id="watchlist-clear-btn"
         type="button"
-        class="hidden px-2 py-1 rounded text-xs font-semibold text-gray-500 hover:text-accent hover:bg-gray-100 transition-colors"
+        aria-label={t('watchlist.clear')}
+        title={t('watchlist.clear')}
+        class="hidden p-1.5 rounded-md text-gray-400 hover:text-accent hover:bg-gray-100 transition-colors"
       >
-        {t('watchlist.clear')}
+        <Icon name="lucide:trash-2" class="h-4 w-4" />
       </button>
       <button
         id="watchlist-close-btn"
@@ -123,8 +123,33 @@ const i18nData = {
 
   <!-- VIEW 2: List Overview -->
   <div id="watchlist-list-view" class="hidden flex-1 flex flex-col min-h-0">
+    <!-- Inline Clear Confirmation Bar -->
+    <div
+      id="watchlist-clear-confirm-bar"
+      role="alert"
+      class="hidden px-5 py-2.5 bg-accent/10 border-b border-accent/25 text-xs flex items-center justify-between gap-3 shrink-0"
+    >
+      <span class="font-semibold text-gray-900 leading-snug">{t('watchlist.clear_confirm_prompt')}</span>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button
+          id="watchlist-clear-cancel"
+          type="button"
+          class="px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700 font-semibold hover:bg-gray-50 transition-colors"
+        >
+          {t('watchlist.clear_confirm_cancel')}
+        </button>
+        <button
+          id="watchlist-clear-confirm"
+          type="button"
+          class="px-2.5 py-1 rounded-md bg-accent text-white font-semibold hover:bg-accent/90 transition-colors shadow-xs"
+        >
+          {t('watchlist.clear_confirm_yes')}
+        </button>
+      </div>
+    </div>
+
     <!-- Slim Non-Binding Notice Strip -->
-    <div class="px-5 py-2 bg-amber-50/90 border-b border-amber-200/70 text-amber-950 text-xs flex items-center gap-2 shrink-0">
+    <div id="watchlist-nonbinding-strip" class="px-5 py-2 bg-amber-50/90 border-b border-amber-200/70 text-amber-950 text-xs flex items-center gap-2 shrink-0">
       <Icon name="lucide:info" class="h-3.5 w-3.5 text-amber-700 shrink-0" />
       <span class="font-medium leading-snug">{t('watchlist.non_binding_short')}</span>
     </div>
@@ -436,8 +461,6 @@ const i18nData = {
     recipientEmail: string;
     placeholderCover: string;
     remove: string;
-    clear: string;
-    clearConfirm: string;
     preorderBadge: string;
     preorderEmailTag: string;
     previewToggleShow: string;
@@ -513,6 +536,10 @@ const i18nData = {
     const bookstoreNameInput = document.getElementById('watchlist-bookstore-name') as HTMLInputElement | null;
     const prepareBtn = document.getElementById('watchlist-prepare-btn');
     const clearBtn = document.getElementById('watchlist-clear-btn') as HTMLButtonElement | null;
+    const clearConfirmBar = document.getElementById('watchlist-clear-confirm-bar');
+    const clearCancelBtn = document.getElementById('watchlist-clear-cancel');
+    const clearConfirmBtn = document.getElementById('watchlist-clear-confirm');
+    const nonBindingStrip = document.getElementById('watchlist-nonbinding-strip');
     const backBtn = document.getElementById('watchlist-back-btn');
     const inquirySummaryBadge = document.getElementById('watchlist-inquiry-summary-badge');
 
@@ -546,22 +573,19 @@ const i18nData = {
     let isOpen = false;
     let activeStep: 'list' | 'inquiry' = 'list';
     let toastTimer: number | null = null;
-    let clearConfirmTimer: number | null = null;
-    let clearConfirmArmed = false;
+    let clearConfirmOpen = false;
     let lastFocusedEl: HTMLElement | null = null;
 
-    const resetClearConfirm = () => {
-      clearConfirmArmed = false;
-      if (clearConfirmTimer) {
-        window.clearTimeout(clearConfirmTimer);
-        clearConfirmTimer = null;
-      }
-      if (clearBtn) {
-        clearBtn.textContent = i18n.clear;
-        clearBtn.classList.remove('text-accent', 'font-bold');
-        clearBtn.classList.add('text-gray-500');
-      }
+    const setClearConfirmOpen = (open: boolean) => {
+      clearConfirmOpen = open;
+      clearConfirmBar?.classList.toggle('hidden', !open);
+      nonBindingStrip?.classList.toggle('hidden', open);
+      clearBtn?.classList.toggle('text-accent', open);
+      clearBtn?.classList.toggle('bg-accent/10', open);
+      clearBtn?.classList.toggle('text-gray-400', !open);
     };
+
+    const resetClearConfirm = () => setClearConfirmOpen(false);
 
     const isFutureRelease = (releaseDate?: string): Date | null => {
       if (!releaseDate) return null;
@@ -889,16 +913,14 @@ const i18nData = {
     });
 
     clearBtn?.addEventListener('click', () => {
-      if (!clearConfirmArmed) {
-        clearConfirmArmed = true;
-        if (clearBtn) {
-          clearBtn.textContent = i18n.clearConfirm;
-          clearBtn.classList.remove('text-gray-500');
-          clearBtn.classList.add('text-accent', 'font-bold');
-        }
-        clearConfirmTimer = window.setTimeout(resetClearConfirm, 3500);
-        return;
-      }
+      setClearConfirmOpen(!clearConfirmOpen);
+    });
+
+    clearCancelBtn?.addEventListener('click', () => {
+      resetClearConfirm();
+    });
+
+    clearConfirmBtn?.addEventListener('click', () => {
       resetClearConfirm();
       clearWatchlist();
     });
