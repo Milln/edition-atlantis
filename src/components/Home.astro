@@ -29,7 +29,7 @@ const sortedPublications = [...allPublications].sort((a, b) => {
 });
 
 const heroBooks = sortedPublications.slice(0, 3);
-const newestPublications = sortedPublications.slice(0, 6);
+const newestPublications = sortedPublications.slice(0, 8);
 
 // Dynamic stats
 const totalPublications = allPublications.length;
@@ -216,7 +216,7 @@ const langCounts = {
       </a>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5 lg:gap-6">
       {newestPublications.map((publication, idx) => (
         <PublicationCard
           publication={publication}
@@ -224,7 +224,7 @@ const langCounts = {
           authorName={getAuthorName(publication.data.author)}
           coAuthorNames={publication.data.coAuthors ? publication.data.coAuthors.map((ca) => getAuthorName(ca)).join(', ') : undefined}
           showFilters={false}
-          eager={idx < 3}
+          eager={idx < 4}
         />
       ))}
     </div>

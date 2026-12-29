@@ -105,7 +105,7 @@ if (typeof publication.data.description === 'string') {
 const plainDescription = stripMarkdown(fullDescription);
 const metaDescription = plainDescription.substring(0, 160) + (plainDescription.length > 160 ? '...' : '');
 
-// Compute up to 3 related publications (same author -> same category -> same language)
+// Compute up to 4 related publications (same author -> same category -> same language)
 const relatedPublications = allPublications
   .filter((p) => p.id !== publication.id)
   .map((p) => {
@@ -118,7 +118,7 @@ const relatedPublications = allPublications
     return { pub: p, score, dateVal };
   })
   .sort((a, b) => b.score - a.score || b.dateVal - a.dateVal)
-  .slice(0, 3)
+  .slice(0, 4)
   .map((x) => x.pub);
 
 const frontCoverSrc = getPath(getPublicationDetail(publication.data.cover));
@@ -751,7 +751,7 @@ const breadcrumbJsonLd = {
           </a>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5 lg:gap-6">
           {relatedPublications.map((rel) => (
             <PublicationCard
               publication={rel}

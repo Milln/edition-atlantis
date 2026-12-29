@@ -56,7 +56,7 @@ const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
 >
   <button
     type="button"
-    class="watchlist-card-btn absolute top-2.5 right-2.5 z-20 p-2 rounded-full bg-white/92 hover:bg-white text-gray-600 hover:text-primary shadow-md border border-gray-200/80 backdrop-blur-xs transition-all duration-200 active:scale-95"
+    class="watchlist-card-btn absolute top-2 right-2 sm:top-2.5 sm:right-2.5 z-20 p-1.5 sm:p-2 rounded-full bg-white/92 hover:bg-white text-gray-600 hover:text-primary shadow-md border border-gray-200/80 backdrop-blur-xs transition-all duration-200 active:scale-95"
     data-id={publication.id}
     data-title={publication.data.title}
     data-author={displayAuthor}
@@ -97,36 +97,36 @@ const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
       )}
     </div>
 
-    <div class="p-4 sm:p-5 flex flex-col flex-grow">
+    <div class="p-3 sm:p-4 flex flex-col flex-grow">
       {publication.data.category && (
-        <span class="text-[11px] font-semibold text-primary/70 uppercase tracking-wider line-clamp-1 mb-1">
+        <span class="text-[10px] sm:text-[11px] font-semibold text-primary/70 uppercase tracking-wider line-clamp-1 mb-1">
           {publication.data.category}
         </span>
       )}
 
       <h3
-        class="font-serif text-base sm:text-lg font-bold text-gray-900 group-hover:text-primary line-clamp-2 leading-snug mb-1.5 transition-colors"
+        class="font-serif text-sm sm:text-base font-bold text-gray-900 group-hover:text-primary line-clamp-2 leading-snug mb-1 transition-colors"
         title={publication.data.title}
       >
         {publication.data.title}
       </h3>
 
-      <p class="text-xs sm:text-sm text-accent font-medium line-clamp-1 mb-4">
+      <p class="text-xs text-accent font-medium line-clamp-1 mb-3">
         {authorName}{coAuthorNames && <span>, {coAuthorNames}</span>}
       </p>
 
-      <div class="mt-auto pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2 text-xs text-gray-500">
+      <div class="mt-auto pt-2.5 border-t border-gray-100 flex items-center justify-between gap-1.5">
+        <div class="flex items-center gap-1.5 text-[11px] sm:text-xs text-gray-500 min-w-0">
           {publication.data.publicationDate && (
-            <span class="font-medium">{publication.data.publicationDate.getFullYear()}</span>
+            <span class="font-medium tabular-nums">{publication.data.publicationDate.getFullYear()}</span>
           )}
-          <span class="text-[10px] font-bold uppercase tracking-wider text-primary/80 bg-primary/5 border border-primary/15 px-1.5 py-0.5 rounded">
+          <span class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-primary/80 bg-primary/5 border border-primary/15 px-1.5 py-0.5 rounded truncate">
             {languageLabel}
           </span>
         </div>
 
         {formattedPrice && (
-          <span class="text-sm font-bold text-primary whitespace-nowrap">
+          <span class="text-xs sm:text-sm font-bold text-primary whitespace-nowrap tabular-nums">
             {formattedPrice}
           </span>
         )}
