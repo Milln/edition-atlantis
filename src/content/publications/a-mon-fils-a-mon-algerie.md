@@ -8,7 +8,9 @@ publicationDate: 2001-01-01
 isbn10: '3932711246'
 isbn13: '9783932711244'
 pageCount: 141
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 19
 cover: /images/publications/a-mon-fils-a-mon-algerie.jpg
 back: /images/publications/a-mon-fils-a-mon-algerie_back.jpg

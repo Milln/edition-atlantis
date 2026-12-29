@@ -9,7 +9,9 @@ publicationDate: 2019-01-01
 isbn10: '3932711653'
 isbn13: '9783932711657'
 pageCount: 90
-binding: null
+binding: softcover
+format: 30 × 21 cm (A4)
+weight: 460
 price: 23
 cover: /images/publications/alger-ma-blanche-42-tableaux-peinture-naive-et-aqu.jpg
 back: /images/publications/alger-ma-blanche-42-tableaux-peinture-naive-et-aqu_back.jpg

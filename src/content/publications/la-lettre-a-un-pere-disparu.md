@@ -8,7 +8,9 @@ publicationDate: 2009-01-01
 isbn10: '3932711548'
 isbn13: '9783932711541'
 pageCount: 10
-binding: null
+binding: softcover
+format: 20 cm.
+weight: 40
 price: 6
 cover: /images/publications/la-lettre-a-un-pere-disparu.jpg
 back: null

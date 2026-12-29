@@ -8,7 +8,9 @@ publicationDate: 2001-01-01
 isbn10: 393271153X
 isbn13: '9783932711534'
 pageCount: 396
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 25.15
 cover: /images/publications/la-france-et-la-tierce-allemagne-a-lexemple-de-la-.jpg
 back: null

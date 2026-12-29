@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2022-01-01
 isbn10: '3932711793'
 isbn13: '9783932711794'
-pageCount: null
-binding: null
+pageCount: 98
+binding: softcover
+format: 21 cm (~A5)
+weight: 200
 price: 16
 cover: /images/publications/un-combat-tranquille-une-fille-de-harki-se-souvien.jpg
 back: /images/publications/un-combat-tranquille-une-fille-de-harki-se-souvien_back.jpg

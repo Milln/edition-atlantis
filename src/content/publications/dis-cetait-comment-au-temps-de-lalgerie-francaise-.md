@@ -8,7 +8,9 @@ publicationDate: 2014-01-01
 isbn10: '3932711416'
 isbn13: '9783932711411'
 pageCount: 134
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 257
 price: 17
 cover: /images/publications/dis-cetait-comment-au-temps-de-lalgerie-francaise.jpg
 back: /images/publications/dis-cetait-comment-au-temps-de-lalgerie-francaise_back.jpg

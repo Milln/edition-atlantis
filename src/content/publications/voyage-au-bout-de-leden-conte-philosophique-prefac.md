@@ -8,7 +8,9 @@ publicationDate: 2019-01-01
 isbn10: '3932711637'
 isbn13: '9783932711633'
 pageCount: 140
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 220
 price: 17
 cover: /images/publications/voyage-au-bout-de-leden-conte-philosophique-prefac.jpg
 back: /images/publications/voyage-au-bout-de-leden-conte-philosophique-prefac_back.jpg

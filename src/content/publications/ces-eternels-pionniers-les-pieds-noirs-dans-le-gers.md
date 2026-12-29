@@ -9,7 +9,9 @@ publicationDate: 2026-12-20
 isbn10: '3932711882'
 isbn13: '9783932711886'
 pageCount: 116
-binding: null
+binding: softcover
+format: 20,5 cm (~A5)
+weight: 225
 price: 18
 cover: /images/publications/ces-eternels-pionniers-les-pieds-noirs-dans-le-gers.jpg
 back: /images/publications/ces-eternels-pionniers-les-pieds-noirs-dans-le-gers_back.jpg

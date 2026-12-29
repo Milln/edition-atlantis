@@ -8,7 +8,9 @@ publicationDate: 2015-01-01
 isbn10: '3932711807'
 isbn13: '9783932711800'
 pageCount: 250
-binding: null
+binding: softcover
+format: 22 cm
+weight: 460
 price: 22
 cover: /images/publications/les-enfants-de-la-licorne.jpg
 back: /images/publications/les-enfants-de-la-licorne_back.jpg

@@ -80,6 +80,18 @@
         "null"
       ]
     },
+    "format": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "weight": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
     "description": {
       "anyOf": [
         {

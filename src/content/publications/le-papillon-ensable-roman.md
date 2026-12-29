@@ -8,7 +8,9 @@ publicationDate: 2016-01-01
 isbn10: '3932711491'
 isbn13: '9783932711497'
 pageCount: 230
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 22
 cover: /images/publications/le-papillon-ensable-roman.jpg
 back: /images/publications/le-papillon-ensable-roman_back.jpg

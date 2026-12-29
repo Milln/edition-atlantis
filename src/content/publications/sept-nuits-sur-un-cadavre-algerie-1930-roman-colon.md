@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2020-01-01
 isbn10: '3932711750'
 isbn13: '9783932711756'
-pageCount: null
-binding: null
+pageCount: 168
+binding: softcover
+format: 21 cm (~A5)
+weight: 300
 price: 19
 cover: /images/publications/sept-nuits-sur-un-cadavre-algerie-1930-roman-colon.jpg
 back: /images/publications/sept-nuits-sur-un-cadavre-algerie-1930-roman-colon_back.jpg

@@ -129,6 +129,18 @@ const displayAuthorName = [
   ...coAuthors.map((ca) => ca?.data?.name).filter(Boolean),
 ].join(', ');
 const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
+const bindingTranslationKeys: Record<string, Parameters<typeof t>[0]> = {
+  softcover: 'publication.binding.softcover',
+  hardcover: 'publication.binding.hardcover',
+  calendar: 'publication.binding.calendar',
+  brochure: 'publication.binding.brochure',
+  pdf: 'publication.binding.pdf',
+};
+const displayBinding = publication.data.binding
+  ? bindingTranslationKeys[publication.data.binding]
+    ? t(bindingTranslationKeys[publication.data.binding])
+    : publication.data.binding
+  : null;
 const frontCoverAlt = t('a11y.cover_alt').replace('{title}', publication.data.title);
 const backCoverAlt = t('a11y.back_cover_alt').replace('{title}', publication.data.title);
 const mailtoHref = `mailto:contact@editionatlantis.de?subject=${encodeURIComponent(t('publication.request_info_subject'))}&body=${encodeURIComponent(t('publication.request_info_body').replace('{title}', publication.data.title))}`;
@@ -456,10 +468,10 @@ const breadcrumbJsonLd = {
                   <span><strong class="text-gray-800">{publication.data.pageCount}</strong> {t('publication.pages_unit')}</span>
                 </span>
               )}
-              {publication.data.binding && (
+              {displayBinding && (
                 <span class="inline-flex items-center gap-1.5">
                   <Icon name="lucide:layers" class="h-3.5 w-3.5 text-primary/60" />
-                  <span class="text-gray-800 font-medium">{publication.data.binding}</span>
+                  <span class="text-gray-800 font-medium">{displayBinding}</span>
                 </span>
               )}
               {publication.data.isbn13 && (
@@ -558,14 +570,38 @@ const breadcrumbJsonLd = {
               </div>
             )}
 
-            {publication.data.binding && (
+            {displayBinding && (
               <div class="flex items-start gap-3">
                 <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
                   <Icon name="lucide:layers" class="h-4 w-4" />
                 </div>
                 <div>
                   <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.binding')}</dt>
-                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{publication.data.binding}</dd>
+                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{displayBinding}</dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.format && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:ruler" class="h-4 w-4" />
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.format')}</dt>
+                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{publication.data.format}</dd>
+                </div>
+              </div>
+            )}
+
+            {publication.data.weight && (
+              <div class="flex items-start gap-3">
+                <div class="mt-0.5 bg-primary/5 p-2 rounded-md text-primary shrink-0">
+                  <Icon name="lucide:scale" class="h-4 w-4" />
+                </div>
+                <div>
+                  <dt class="text-[11px] uppercase font-bold tracking-wider text-gray-400">{t('publication.weight')}</dt>
+                  <dd class="text-sm font-semibold text-gray-900 mt-0.5">{publication.data.weight} g</dd>
                 </div>
               </div>
             )}

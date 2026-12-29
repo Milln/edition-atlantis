@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2020-01-01
 isbn10: '3932711769'
 isbn13: '9783932711763'
-pageCount: null
-binding: null
+pageCount: 368
+binding: softcover
+format: 21 cm (~A5)
+weight: 530
 price: 25
 cover: /images/publications/le-troisieme-rubicon-forces-francaises-libres-13-m.jpg
 back: /images/publications/le-troisieme-rubicon-forces-francaises-libres-13-m_back.jpg

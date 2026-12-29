@@ -8,7 +8,9 @@ publicationDate: 2013-01-01
 isbn10: '3932711378'
 isbn13: '9783932711374'
 pageCount: 211
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 335
 price: 22
 cover: /images/publications/oran-1961-1962-journal-dun-pretre-en-algerie.jpg
 back: /images/publications/oran-1961-1962-journal-dun-pretre-en-algerie_back.jpg

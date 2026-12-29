@@ -8,8 +8,10 @@ category: Collection France-Algérie
 publicationDate: 2026-04-13
 isbn10: '3932711866'
 isbn13: '9783932711862'
-pageCount: null
-binding: null
+pageCount: 366
+binding: softcover
+format: 21 cm (~A5)
+weight: 370
 price: 26
 cover: /images/publications/setif-1945-insurrection-en-algerie-mythes-et-realite.jpg
 back: /images/publications/setif-1945-insurrection-en-algerie-mythes-et-realite_back.jpg

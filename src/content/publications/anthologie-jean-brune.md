@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711084'
 isbn13: '9783932711084'
 pageCount: 208
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 17
 cover: /images/publications/anthologie-jean-brune.jpg
 back: null

@@ -8,7 +8,9 @@ publicationDate: 2000-01-01
 isbn10: '3932711203'
 isbn13: '9783932711206'
 pageCount: 98
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 16
 cover: /images/publications/livre-blanc-alger-le-26-mars-1962-la-fusillade-de-.jpg
 back: /images/publications/livre-blanc-alger-le-26-mars-1962-la-fusillade-de-_back.jpg

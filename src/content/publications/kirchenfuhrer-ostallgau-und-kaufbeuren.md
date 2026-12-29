@@ -7,8 +7,10 @@ category: null
 publicationDate: 2016-01-01
 isbn10: '3932711556'
 isbn13: '9783932711558'
-pageCount: null
-binding: null
+pageCount: 188
+binding: hardcover
+format: 22 × 30 cm (~A4)
+weight: null
 price: 34.9
 cover: /images/publications/kirchenfuhrer-ostallgau-und-kaufbeuren.jpg
 back: /images/publications/kirchenfuhrer-ostallgau-und-kaufbeuren_back.jpg

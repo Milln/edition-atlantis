@@ -8,7 +8,9 @@ publicationDate: 2009-01-01
 isbn10: '3932711289'
 isbn13: '9783932711282'
 pageCount: 213
-binding: null
+binding: softcover
+format: 21 cm.
+weight: 350
 price: 20
 cover: /images/publications/le-sel-des-andalouses.jpg
 back: /images/publications/le-sel-des-andalouses_back.jpg

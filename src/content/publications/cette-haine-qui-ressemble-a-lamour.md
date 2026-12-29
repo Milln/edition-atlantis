@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711041'
 isbn13: '9783932711046'
 pageCount: 446
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 36
 cover: /images/publications/cette-haine-qui-ressemble-a-lamour.jpg
 back: /images/publications/cette-haine-qui-ressemble-a-lamour_back.jpg

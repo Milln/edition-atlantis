@@ -8,7 +8,9 @@ publicationDate: 2012-01-01
 isbn10: '3932711602'
 isbn13: '9783932711602'
 pageCount: 186
-binding: null
+binding: softcover
+format: 15 cm
+weight: 140
 price: 12
 cover: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l.jpg
 back: /images/publications/les-maux-pour-le-dire-chroniques-de-ciceron-pour-l_back.jpg

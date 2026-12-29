@@ -8,7 +8,9 @@ publicationDate: 2001-01-01
 isbn10: '3932711238'
 isbn13: '9783932711237'
 pageCount: 106
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 15
 cover: /images/publications/lautre-rivage.jpg
 back: null

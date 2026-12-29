@@ -7,8 +7,10 @@ category: null
 publicationDate: 2017-01-01
 isbn10: '3932711580'
 isbn13: '9783932711589'
-pageCount: null
-binding: null
+pageCount: 186
+binding: hardcover
+format: 29 cm
+weight: null
 price: 32.9
 cover: /images/publications/die-fruhe-geschichte-der-stadt-fussen.jpg
 back: /images/publications/die-fruhe-geschichte-der-stadt-fussen_back.jpg

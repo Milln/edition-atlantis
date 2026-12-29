@@ -8,7 +8,9 @@ publicationDate: 2017-01-01
 isbn10: '3932711483'
 isbn13: '9783932711480'
 pageCount: 254
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 470
 price: 22
 cover: /images/publications/le-reve-assassine-roman-vrai.jpg
 back: /images/publications/le-reve-assassine-roman-vrai_back.jpg

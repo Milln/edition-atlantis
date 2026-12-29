@@ -9,7 +9,9 @@ publicationDate: 2002-01-01
 isbn10: '3932711254'
 isbn13: '9783932711251'
 pageCount: 124
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 16
 cover: /images/publications/dis-cetait-comment-lalgerie-francaise-20-questions.jpg
 back: null

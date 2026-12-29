@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2021-01-01
 isbn10: '3932711777'
 isbn13: '9783932711770'
-pageCount: null
-binding: null
+pageCount: 250
+binding: softcover
+format: 21 cm (~A5)
+weight: 470
 price: 22
 cover: /images/publications/death-of-a-dream-algeria-1958-a-true-novel.jpg
 back: /images/publications/death-of-a-dream-algeria-1958-a-true-novel_back.jpg

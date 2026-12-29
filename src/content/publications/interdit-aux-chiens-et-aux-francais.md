@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: 393271105X
 isbn13: '9783932711053'
 pageCount: 168
-binding: null
+binding: softcover
+format: null
+weight: null
 price: 18.5
 cover: /images/publications/interdit-aux-chiens-et-aux-francais.jpg
 back: /images/publications/interdit-aux-chiens-et-aux-francais_back.jpg

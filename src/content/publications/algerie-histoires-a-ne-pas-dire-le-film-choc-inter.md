@@ -8,7 +8,9 @@ publicationDate: 2011-01-01
 isbn10: '3932711319'
 isbn13: '9783932711312'
 pageCount: 188
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 370
 price: 20
 cover: /images/publications/algerie-histoires-a-ne-pas-dire-le-film-choc-inter.jpg
 back: /images/publications/algerie-histoires-a-ne-pas-dire-le-film-choc-inter_back.jpg

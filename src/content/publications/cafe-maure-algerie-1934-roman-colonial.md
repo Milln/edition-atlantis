@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2020-01-01
 isbn10: '3932711645'
 isbn13: '9783932711640'
-pageCount: null
-binding: null
+pageCount: 214
+binding: softcover
+format: 21 cm (~A5)
+weight: 400
 price: 22
 cover: /images/publications/cafe-maure-algerie-1934-roman-colonial.jpg
 back: /images/publications/cafe-maure-algerie-1934-roman-colonial_back.jpg

@@ -7,8 +7,10 @@ category: null
 publicationDate: 2018-01-01
 isbn10: '3932711610'
 isbn13: '9783932711619'
-pageCount: null
-binding: null
+pageCount: 56
+binding: softcover
+format: 30 cm (~A4)
+weight: 250
 price: 17
 cover: /images/publications/die-st-martinskirche-zu-leutkirch-urkirche-des-nib.jpg
 back: /images/publications/die-st-martinskirche-zu-leutkirch-urkirche-des-nib_back.jpg

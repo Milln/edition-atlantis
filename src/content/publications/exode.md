@@ -8,7 +8,9 @@ publicationDate: 2012-01-01
 isbn10: null
 isbn13: null
 pageCount: 8
-binding: null
+binding: brochure
+format: null
+weight: null
 price: 3
 cover: /images/publications/exode.jpg
 back: null

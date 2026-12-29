@@ -7,8 +7,10 @@ category: null
 publicationDate: 2015-01-01
 isbn10: '3932711521'
 isbn13: '9783932711527'
-pageCount: null
-binding: null
+pageCount: 230
+binding: softcover
+format: 21 cm (~A5)
+weight: 440
 price: 22
 cover: /images/publications/sonnensprossen-funfzehn-etwas-andere-liebesgeschic.jpg
 back: /images/publications/sonnensprossen-funfzehn-etwas-andere-liebesgeschic_back.jpg

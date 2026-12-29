@@ -7,8 +7,10 @@ category: null
 publicationDate: 2019-01-01
 isbn10: '3932711661'
 isbn13: '9783932711664'
-pageCount: null
-binding: null
+pageCount: 14
+binding: calendar
+format: 42 × 30 cm (A3)
+weight: null
 price: 19
 cover: /images/publications/kirchenfresken-ostallgau-und-kaufbeuren-kalender-2.jpg
 back: null

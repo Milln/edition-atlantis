@@ -8,7 +8,9 @@ publicationDate: 2011-01-01
 isbn10: '3932711343'
 isbn13: '9783932711343'
 pageCount: 230
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 29
 cover: /images/publications/grand-pere-a-tue-deux-colons-8-mai-1945-en-algerie.jpg
 back: /images/publications/grand-pere-a-tue-deux-colons-8-mai-1945-en-algerie_back.jpg

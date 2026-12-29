@@ -8,7 +8,9 @@ publicationDate: 2001-01-01
 isbn10: 393271122X
 isbn13: '9783932711220'
 pageCount: 132
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 17
 cover: /images/publications/memoire-dabsence.jpg
 back: /images/publications/memoire-dabsence_back.jpg

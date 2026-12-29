@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711114'
 isbn13: '9783932711114'
 pageCount: 150
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 17
 cover: /images/publications/les-oliviers-de-la-justice.jpg
 back: null

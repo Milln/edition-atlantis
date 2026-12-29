@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711076'
 isbn13: '9783932711077'
 pageCount: 34
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 4.6
 cover: /images/publications/lettre-a-un-maudit.jpg
 back: null

@@ -8,7 +8,9 @@ publicationDate: 2011-01-01
 isbn10: '3932711327'
 isbn13: '9783932711329'
 pageCount: 102
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 17
 cover: /images/publications/les-oranges-ameres-de-blida.jpg
 back: /images/publications/les-oranges-ameres-de-blida_back.jpg

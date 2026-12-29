@@ -8,7 +8,9 @@ publicationDate: 2015-01-01
 isbn10: '3932711459'
 isbn13: '9783932711459'
 pageCount: 130
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 250
 price: 17
 cover: /images/publications/fernand-destaing-medecin-de-lhistoire-biographie.jpg
 back: /images/publications/fernand-destaing-medecin-de-lhistoire-biographie_back.jpg

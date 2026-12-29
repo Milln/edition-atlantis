@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711122'
 isbn13: '9783932711121'
 pageCount: 102
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 14
 cover: /images/publications/jean-brune-et-albert-camus-deux-ecrivains-pieds-no.jpg
 back: /images/publications/jean-brune-et-albert-camus-deux-ecrivains-pieds-no_back.jpg

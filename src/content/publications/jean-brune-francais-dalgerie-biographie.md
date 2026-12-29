@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '2907862421'
 isbn13: '9782907862424'
 pageCount: 270
-binding: null
+binding: softcover
+format: 24 × 16 cm
+weight: null
 price: 17
 cover: /images/publications/jean-brune-francais-dalgerie-biographie.jpg
 back: null

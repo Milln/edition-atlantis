@@ -9,7 +9,9 @@ publicationDate: 2021-01-01
 isbn10: '3932711815'
 isbn13: '9783932711817'
 pageCount: 140
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 380
 price: 19
 cover: /images/publications/tradition-et-revolution-larmee-prussienne-en-1870.jpg
 back: /images/publications/tradition-et-revolution-larmee-prussienne-en-1870_back.jpg

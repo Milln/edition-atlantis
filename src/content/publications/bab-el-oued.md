@@ -8,7 +8,9 @@ publicationDate: 2015-01-01
 isbn10: '3932711432'
 isbn13: '9783932711435'
 pageCount: 88
-binding: null
+binding: softcover
+format: 30 cm (~A4)
+weight: 350
 price: 7.6
 cover: /images/publications/bab-el-oued.jpg
 back: /images/publications/bab-el-oued_back.jpg

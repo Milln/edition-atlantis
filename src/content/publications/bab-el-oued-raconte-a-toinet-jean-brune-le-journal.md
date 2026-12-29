@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711130'
 isbn13: '9783932711138'
 pageCount: 69
-binding: null
+binding: softcover
+format: 20 × 14 cm (~A5)
+weight: null
 price: 11
 cover: /images/publications/bab-el-oued-raconte-a-toinet-jean-brune-le-journal.jpg
 back: null

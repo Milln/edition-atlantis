@@ -8,7 +8,9 @@ publicationDate: 2012-01-01
 isbn10: 393271119X
 isbn13: '9783932711190'
 pageCount: 404
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 27
 cover: /images/publications/les-ecrivains-pieds-noirs-face-a-la-guerre-dalgeri.jpg
 back: /images/publications/les-ecrivains-pieds-noirs-face-a-la-guerre-dalgeri_back.jpg

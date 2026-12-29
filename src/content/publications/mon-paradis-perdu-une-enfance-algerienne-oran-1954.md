@@ -8,7 +8,9 @@ publicationDate: 2012-01-01
 isbn10: '3932711351'
 isbn13: '9783932711350'
 pageCount: 100
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 17
 cover: /images/publications/mon-paradis-perdu-une-enfance-algerienne-oran-1954.jpg
 back: /images/publications/mon-paradis-perdu-une-enfance-algerienne-oran-1954_back.jpg

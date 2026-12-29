@@ -8,7 +8,9 @@ publicationDate: 2020-01-01
 isbn10: '3932711688'
 isbn13: '9783932711688'
 pageCount: 302
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 24
 cover: /images/publications/la-guerre-dalgerie-une-guerre-sainte.jpg
 back: /images/publications/la-guerre-dalgerie-une-guerre-sainte_back.jpg

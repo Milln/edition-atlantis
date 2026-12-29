@@ -8,7 +8,9 @@ publicationDate: 2024-01-01
 isbn10: '3932711858'
 isbn13: '9783932711855'
 pageCount: 82
-binding: null
+binding: softcover
+format: 30 cm (~A4)
+weight: 345
 price: 23
 cover: /images/publications/orientalisme-et-laureats-de-la-villa-abd-el-tif-ca.jpg
 back: /images/publications/orientalisme-et-laureats-de-la-villa-abd-el-tif-ca_back.jpg

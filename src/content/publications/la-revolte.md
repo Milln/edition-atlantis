@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711106'
 isbn13: '9783932711107'
 pageCount: 348
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 20
 cover: /images/publications/la-revolte.jpg
 back: null

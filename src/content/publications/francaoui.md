@@ -8,7 +8,9 @@ publicationDate: 2015-01-01
 isbn10: '3932711424'
 isbn13: '9783932711428'
 pageCount: 310
-binding: null
+binding: softcover
+format: 20 cm
+weight: 600
 price: 24
 cover: /images/publications/francaoui.jpg
 back: /images/publications/francaoui_back.jpg

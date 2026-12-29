@@ -8,7 +8,9 @@ publicationDate: 2002-01-01
 isbn10: '3932711270'
 isbn13: '9783932711275'
 pageCount: 105
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 15
 cover: /images/publications/il-etait-une-fois-ma-vie-alger-la-blanche.jpg
 back: null

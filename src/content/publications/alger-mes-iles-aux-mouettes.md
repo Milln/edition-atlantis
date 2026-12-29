@@ -8,7 +8,9 @@ publicationDate: 2016-01-01
 isbn10: '3932711467'
 isbn13: '9783932711466'
 pageCount: 82
-binding: null
+binding: softcover
+format: 30 × 20 cm (~A4)
+weight: 380
 price: 24
 cover: /images/publications/alger-mes-iles-aux-mouettes.jpg
 back: /images/publications/alger-mes-iles-aux-mouettes_back.jpg

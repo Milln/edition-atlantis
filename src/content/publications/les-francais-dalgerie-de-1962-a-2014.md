@@ -8,7 +8,9 @@ publicationDate: 2014-01-01
 isbn10: '3932711386'
 isbn13: '9783932711381'
 pageCount: 432
-binding: null
+binding: softcover
+format: 22 cm
+weight: 750
 price: 25
 cover: /images/publications/les-francais-dalgerie-de-1962-a-2014.jpg
 back: /images/publications/les-francais-dalgerie-de-1962-a-2014_back.jpg

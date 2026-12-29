@@ -8,7 +8,9 @@ publicationDate: 2002-01-01
 isbn10: '3932711262'
 isbn13: '9783932711268'
 pageCount: 144
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 18.5
 cover: /images/publications/alger-marseille-journal-dune-rapatriee.jpg
 back: /images/publications/alger-marseille-journal-dune-rapatriee_back.jpg

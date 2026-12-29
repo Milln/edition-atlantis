@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711068'
 isbn13: '9783932711060'
 pageCount: 30
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 4.6
 cover: /images/publications/aventures-prodigieuses-de-georges-untel-en-algerie.jpg
 back: null

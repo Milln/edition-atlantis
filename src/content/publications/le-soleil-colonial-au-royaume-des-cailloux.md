@@ -8,7 +8,9 @@ publicationDate: 2014-01-01
 isbn10: '3932711408'
 isbn13: '9783932711404'
 pageCount: 248
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 350
 price: 22
 cover: /images/publications/le-soleil-colonial-au-royaume-des-cailloux.jpg
 back: /images/publications/le-soleil-colonial-au-royaume-des-cailloux_back.jpg

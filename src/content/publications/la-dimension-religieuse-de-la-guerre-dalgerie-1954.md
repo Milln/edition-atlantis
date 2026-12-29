@@ -8,7 +8,9 @@ publicationDate: 2018-01-01
 isbn10: '3932711599'
 isbn13: '9783932711596'
 pageCount: 190
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 440
 price: 22
 cover: /images/publications/la-dimension-religieuse-de-la-guerre-dalgerie-1954.jpg
 back: /images/publications/la-dimension-religieuse-de-la-guerre-dalgerie-1954_back.jpg

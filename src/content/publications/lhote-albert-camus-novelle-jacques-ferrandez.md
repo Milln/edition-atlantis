@@ -9,7 +9,9 @@ publicationDate: 2018-01-01
 isbn10: '3932711718'
 isbn13: '9783932711718'
 pageCount: 120
-binding: null
+binding: softcover
+format: 30 cm (~A4)
+weight: 470
 price: 22
 cover: /images/publications/lhote-albert-camus-novelle-jacques-ferrandez.jpg
 back: /images/publications/lhote-albert-camus-novelle-jacques-ferrandez_back.jpg

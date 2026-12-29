@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711157'
 isbn13: '9783932711152'
 pageCount: 150
-binding: null
+binding: softcover
+format: 21 × 15 cm (~A5)
+weight: null
 price: 16
 cover: /images/publications/acacia-ou-un-arbre-sous-la-dune.jpg
 back: /images/publications/acacia-ou-un-arbre-sous-la-dune_back.jpg

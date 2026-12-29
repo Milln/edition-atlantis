@@ -9,7 +9,9 @@ publicationDate: 2025-01-01
 isbn10: '3932711874'
 isbn13: '9783932711879'
 pageCount: 446
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 480
 price: 27
 cover: /images/publications/les-harkis-drame-ou-tragedie-1955-2025-un-premier-.jpg
 back: /images/publications/les-harkis-drame-ou-tragedie-1955-2025-un-premier-_back.jpg

@@ -8,7 +8,9 @@ publicationDate: 2020-01-01
 isbn10: null
 isbn13: null
 pageCount: null
-binding: null
+binding: pdf
+format: null
+weight: null
 price: null
 cover: /images/publications/la-guerre-dalgerie-vue-par-six-anciens-combattants.jpg
 back: null

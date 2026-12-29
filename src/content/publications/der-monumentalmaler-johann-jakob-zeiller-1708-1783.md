@@ -8,7 +8,9 @@ publicationDate: 2020-01-01
 isbn10: '3932711726'
 isbn13: '9783932711725'
 pageCount: 60
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 160
 price: 14
 cover: /images/publications/der-monumentalmaler-johann-jakob-zeiller-1708-1783.jpg
 back: /images/publications/der-monumentalmaler-johann-jakob-zeiller-1708-1783_back.jpg

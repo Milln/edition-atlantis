@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2015-01-01
 isbn10: '3932711440'
 isbn13: '9783932711442'
-pageCount: null
-binding: null
+pageCount: 242
+binding: softcover
+format: 21 cm (~A5)
+weight: 460
 price: 20.4
 cover: /images/publications/cetait-lalgerie-heureuse-1915-1965-nouvelle-editio.jpg
 back: /images/publications/cetait-lalgerie-heureuse-1915-1965-nouvelle-editio_back.jpg

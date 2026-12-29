@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711092'
 isbn13: '9783932711091'
 pageCount: 138
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 13
 cover: /images/publications/journal-dexil.jpg
 back: /images/publications/journal-dexil_back.jpg

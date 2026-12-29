@@ -4,11 +4,13 @@ author: jean-brune
 coAuthors: null
 language: fr
 category: Collection France-Algérie
-publicationDate: 1999-01-01
+publicationDate: 2015-01-01
 isbn10: '3932711033'
 isbn13: '9783932711039'
 pageCount: 68
-binding: null
+binding: softcover
+format: 20 cm
+weight: null
 price: 7.6
 cover: /images/publications/alger-bab-el-oued.jpg
 back: /images/publications/alger-bab-el-oued_back.jpg

@@ -8,7 +8,9 @@ publicationDate: 2016-01-01
 isbn10: '3932711564'
 isbn13: '9783932711565'
 pageCount: 92
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 220
 price: 15
 cover: /images/publications/la-mort-mysterieuse-du-colonel-halpert-le-15-fevri.jpg
 back: /images/publications/la-mort-mysterieuse-du-colonel-halpert-le-15-fevri_back.jpg

@@ -10,7 +10,9 @@ publicationDate: 2013-01-01
 isbn10: 393271136X
 isbn13: '9783932711367'
 pageCount: 106
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 130
 price: 17
 cover: /images/publications/algerie-1962-journal-de-lapocalypse-tagebuch-der-a.jpg
 back: /images/publications/algerie-1962-journal-de-lapocalypse-tagebuch-der-a_back.jpg

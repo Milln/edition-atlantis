@@ -38,6 +38,8 @@ const publications = defineCollection({
     isbn13: z.string().nullable().optional(),
     pageCount: z.number().nullable().optional(),
     binding: z.string().nullable().optional(),
+    format: z.string().nullable().optional(),
+    weight: z.number().nullable().optional(),
     description: localizedTextSchema,
     cover: z.string(),
     back: z.string().nullable().optional(),

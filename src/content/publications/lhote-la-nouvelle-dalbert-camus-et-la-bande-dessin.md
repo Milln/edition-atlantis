@@ -4,11 +4,13 @@ author: wolf-albes
 coAuthors: null
 language: fr
 category: null
-publicationDate: 2013-01-01
+publicationDate: 2018-01-01
 isbn10: 393271170X
 isbn13: '9783932711701'
 pageCount: 198
-binding: null
+binding: softcover
+format: 30 cm (~A4)
+weight: null
 price: null
 cover: /images/publications/lhote-la-nouvelle-dalbert-camus-et-la-bande-dessin.jpg
 back: /images/publications/lhote-la-nouvelle-dalbert-camus-et-la-bande-dessin_back.jpg

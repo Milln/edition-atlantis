@@ -8,7 +8,9 @@ publicationDate: 2017-01-01
 isbn10: '3932711572'
 isbn13: '9783932711572'
 pageCount: 170
-binding: null
+binding: hardcover
+format: 31 cm
+weight: null
 price: 32.9
 cover: /images/publications/peter-heel-der-vornehme-bildhauer-von-pfronten-169.jpg
 back: /images/publications/peter-heel-der-vornehme-bildhauer-von-pfronten-169_back.jpg

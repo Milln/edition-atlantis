@@ -7,8 +7,10 @@ category: null
 publicationDate: 2023-01-01
 isbn10: 393271184X
 isbn13: '9783932711848'
-pageCount: null
-binding: null
+pageCount: 110
+binding: softcover
+format: 21 cm (~A5)
+weight: 220
 price: 15
 cover: /images/publications/a-demain-dans-les-etoiles-carnets-vagabonds.jpg
 back: /images/publications/a-demain-dans-les-etoiles-carnets-vagabonds_back.jpg

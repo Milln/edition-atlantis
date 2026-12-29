@@ -8,7 +8,9 @@ publicationDate: 1998-01-01
 isbn10: '3932711505'
 isbn13: '9783932711503'
 pageCount: 282
-binding: null
+binding: softcover
+format: 22 cm
+weight: null
 price: 25.9
 cover: /images/publications/asche-und-glut-erinnerungen-resistance-und-kz-buch.jpg
 back: /images/publications/asche-und-glut-erinnerungen-resistance-und-kz-buch_back.jpg

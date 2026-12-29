@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2020-01-01
 isbn10: '3932711734'
 isbn13: '9783932711732'
-pageCount: null
-binding: null
+pageCount: 164
+binding: softcover
+format: 21 cm (~A5)
+weight: 350
 price: 20
 cover: /images/publications/du-sang-sur-la-dune-algerie-1920-roman-colonial.jpg
 back: /images/publications/du-sang-sur-la-dune-algerie-1920-roman-colonial_back.jpg

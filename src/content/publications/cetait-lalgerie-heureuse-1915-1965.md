@@ -8,7 +8,9 @@ publicationDate: 2000-01-01
 isbn10: '3932711181'
 isbn13: '9783932711183'
 pageCount: 249
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 20.4
 cover: /images/publications/cetait-lalgerie-heureuse-1915-1965.jpg
 back: /images/publications/cetait-lalgerie-heureuse-1915-1965_back.jpg

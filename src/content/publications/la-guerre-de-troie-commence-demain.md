@@ -8,7 +8,9 @@ publicationDate: 1997-01-01
 isbn10: '3932711025'
 isbn13: '9783932711022'
 pageCount: 106
-binding: null
+binding: softcover
+format: 20 cm
+weight: null
 price: 9.9
 cover: /images/publications/la-guerre-de-troie-commence-demain.jpg
 back: /images/publications/la-guerre-de-troie-commence-demain_back.jpg

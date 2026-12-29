@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2020-01-01
 isbn10: '3932711696'
 isbn13: '9783932711695'
-pageCount: null
-binding: null
+pageCount: 208
+binding: softcover
+format: 21 cm (~A5)
+weight: 400
 price: 22
 cover: /images/publications/la-brousse-qui-mangea-lhomme-algerie-1914-roman-co.jpg
 back: /images/publications/la-brousse-qui-mangea-lhomme-algerie-1914-roman-co_back.jpg

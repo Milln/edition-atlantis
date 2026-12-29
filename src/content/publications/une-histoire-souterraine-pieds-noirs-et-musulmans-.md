@@ -14,7 +14,9 @@ publicationDate: 2000-01-01
 isbn10: '3932711173'
 isbn13: '9783932711176'
 pageCount: 140
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 14.5
 cover: /images/publications/une-histoire-souterraine-pieds-noirs-et-musulmans-.jpg
 back: /images/publications/une-histoire-souterraine-pieds-noirs-et-musulmans-_back.jpg

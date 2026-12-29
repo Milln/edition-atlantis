@@ -8,7 +8,9 @@ publicationDate: 2011-01-01
 isbn10: '3932711300'
 isbn13: '9783932711305'
 pageCount: 72
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 180
 price: 13
 cover: /images/publications/algeriens-nous-sommes-que-histoire-de-lalgerianism.jpg
 back: null

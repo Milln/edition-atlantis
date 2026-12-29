@@ -8,7 +8,9 @@ publicationDate: 2000-01-01
 isbn10: '3932711513'
 isbn13: '9783932711510'
 pageCount: 184
-binding: null
+binding: softcover
+format: 22 cm
+weight: null
 price: 16
 cover: /images/publications/die-wachter-des-abends.jpg
 back: /images/publications/die-wachter-des-abends_back.jpg

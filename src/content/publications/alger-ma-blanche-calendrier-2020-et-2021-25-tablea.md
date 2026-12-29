@@ -7,8 +7,10 @@ category: Collection France-Algérie
 publicationDate: 2019-01-01
 isbn10: 393271167X
 isbn13: '9783932711671'
-pageCount: null
-binding: null
+pageCount: 26
+binding: calendar
+format: 21 × 30 cm (A4)
+weight: 350
 price: 17
 cover: /images/publications/alger-ma-blanche-calendrier-2020-et-2021-25-tablea.jpg
 back: null

@@ -7,8 +7,10 @@ category: null
 publicationDate: 2022-01-01
 isbn10: '3932711785'
 isbn13: '9783932711787'
-pageCount: null
-binding: null
+pageCount: 186
+binding: softcover
+format: 21 cm (~A5)
+weight: 400
 price: 20
 cover: /images/publications/mythos-legion-etrangere-mai-avere-paura-erinnerung.jpg
 back: /images/publications/mythos-legion-etrangere-mai-avere-paura-erinnerung_back.jpg

@@ -8,7 +8,9 @@ publicationDate: 2001-01-01
 isbn10: '3932711211'
 isbn13: '9783932711213'
 pageCount: 148
-binding: null
+binding: softcover
+format: 20 cm
+weight: null
 price: 20
 cover: /images/publications/mon-beau-navire-o-ma-memoire-les-paquebots-de-la-m.jpg
 back: /images/publications/mon-beau-navire-o-ma-memoire-les-paquebots-de-la-m_back.jpg

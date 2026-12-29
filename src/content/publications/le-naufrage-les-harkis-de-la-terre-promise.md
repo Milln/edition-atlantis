@@ -8,7 +8,9 @@ publicationDate: 2026-12-22
 isbn10: '3932711890'
 isbn13: '9783932711893'
 pageCount: 116
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 225
 price: 18
 cover: /images/publications/le-naufrage-les-harkis-de-la-terre-promise.jpg
 back: /images/publications/le-naufrage-les-harkis-de-la-terre-promise_back.jpg

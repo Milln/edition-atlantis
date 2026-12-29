@@ -8,7 +8,9 @@ publicationDate: 2011-01-01
 isbn10: '3932711297'
 isbn13: '9783932711299'
 pageCount: 411
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 500
 price: 27
 cover: /images/publications/la-traversee-de-fiora-valencourt.jpg
 back: /images/publications/la-traversee-de-fiora-valencourt_back.jpg

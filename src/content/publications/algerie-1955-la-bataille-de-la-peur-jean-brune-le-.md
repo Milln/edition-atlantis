@@ -8,7 +8,9 @@ publicationDate: 1999-01-01
 isbn10: '3932711149'
 isbn13: '9783932711145'
 pageCount: 80
-binding: null
+binding: softcover
+format: 21 × 15 cm (~A5)
+weight: null
 price: 12
 cover: /images/publications/algerie-1955-la-bataille-de-la-peur-jean-brune-le-.jpg
 back: null

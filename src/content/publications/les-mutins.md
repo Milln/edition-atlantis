@@ -8,7 +8,9 @@ publicationDate: 1997-01-01
 isbn10: '3932711017'
 isbn13: '9783932711015'
 pageCount: 108
-binding: null
+binding: softcover
+format: 20 cm
+weight: null
 price: 10
 cover: /images/publications/les-mutins.jpg
 back: null

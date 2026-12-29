@@ -8,7 +8,9 @@ publicationDate: 2022-01-01
 isbn10: '3932711831'
 isbn13: '9783932711831'
 pageCount: 140
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 270
 price: 19
 cover: /images/publications/los-caracoles-lepopee-dune-famille-espagnole-a-tra.jpg
 back: /images/publications/los-caracoles-lepopee-dune-famille-espagnole-a-tra_back.jpg

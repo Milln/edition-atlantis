@@ -10,7 +10,9 @@ publicationDate: 2026-12-21
 isbn10: '3932711823'
 isbn13: '9783932711824'
 pageCount: 90
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 220
 price: 15
 cover: /images/publications/et-que-dansent-les-etoiles-whispering-stars.jpg
 back: /images/publications/et-que-dansent-les-etoiles-whispering-stars_back.jpg

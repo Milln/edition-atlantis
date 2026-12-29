@@ -8,7 +8,9 @@ publicationDate: 2014-01-01
 isbn10: '3932711394'
 isbn13: '9783932711398'
 pageCount: 60
-binding: null
+binding: softcover
+format: 22 cm
+weight: null
 price: 17
 cover: /images/publications/douze-fables-en-sabir-avec-le-cd-du-disque-origina.jpg
 back: /images/publications/douze-fables-en-sabir-avec-le-cd-du-disque-origina_back.jpg

@@ -8,7 +8,9 @@ publicationDate: 2000-01-01
 isbn10: '3932711165'
 isbn13: '9783932711169'
 pageCount: 292
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: null
 price: 22
 cover: /images/publications/algerie-1960-la-victoire-trahie-guerre-psychologiq.jpg
 back: /images/publications/algerie-1960-la-victoire-trahie-guerre-psychologiq_back.jpg

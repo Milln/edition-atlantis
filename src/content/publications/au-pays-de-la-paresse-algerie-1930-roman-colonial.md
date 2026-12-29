@@ -8,7 +8,9 @@ publicationDate: 2020-01-01
 isbn10: '3932711742'
 isbn13: '9783932711749'
 pageCount: 184
-binding: null
+binding: softcover
+format: 21 cm (~A5)
+weight: 400
 price: 22
 cover: /images/publications/au-pays-de-la-paresse-algerie-1930-roman-colonial.jpg
 back: /images/publications/au-pays-de-la-paresse-algerie-1930-roman-colonial_back.jpg
