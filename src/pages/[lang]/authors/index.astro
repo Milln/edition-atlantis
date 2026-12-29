@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { useTranslations, getPath } from '../../../i18n/utils';
 import { languages } from '../../../i18n/ui';
 import { parseMarkdown } from '../../../utils/markdown';
+import { getAuthorThumb } from '../../../utils/images';
 import { Icon } from 'astro-icon/components';
 
 export function getStaticPaths() {
@@ -178,7 +179,7 @@ const toPlainExcerpt = (md: string) =>
         const pubCount = authorPubs.length;
         const pubLabel = pubCount === 1 ? t('author.publication_singular') : t('author.publication_plural');
         const initialLetter = getInitialLetter(author.data.name);
-        const photoSrc = getPath(author.data.photo || '/images/placeholder-author.png');
+        const photoSrc = getPath(author.data.photo ? getAuthorThumb(author.data.photo) : '/images/placeholder-author.png');
         const placeholderAuthorSrc = getPath('/images/placeholder-author.png');
         const authorPubsHref = getPath(`/${lang}/publications?author=${author.id}`);
         const bioHtml = displayBio ? parseMarkdown(displayBio) : '';

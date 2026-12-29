@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { getPublicationThumb } from '../utils/images';
 
 export async function GET() {
     const publications = await getCollection('publications');
@@ -31,7 +32,7 @@ export async function GET() {
             slug: publication.id,
             lang: pubLanguages.join(' / '),
             year: publication.data.publicationDate ? publication.data.publicationDate.getFullYear() : 'unknown',
-            cover: publication.data.cover,
+            cover: getPublicationThumb(publication.data.cover),
         };
     });
 

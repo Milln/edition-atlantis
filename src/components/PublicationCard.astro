@@ -1,5 +1,6 @@
 ---
 import { getPath, useTranslations } from '../i18n/utils';
+import { getPublicationThumb, PLACEHOLDER_PUBLICATION } from '../utils/images';
 import type { CollectionEntry } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 
@@ -33,7 +34,7 @@ const publicationYear = publication.data.publicationDate
 const isFuture = publication.data.publicationDate ? publication.data.publicationDate > new Date() : false;
 const formattedPrice = publication.data.price ? `${Number(publication.data.price).toFixed(2).replace('.', ',')} €` : null;
 const detailHref = getPath(`/${lang}/publications/${publication.id}`);
-const coverSrc = getPath(publication.data.cover);
+const coverSrc = getPath(getPublicationThumb(publication.data.cover));
 const displayAuthor = coAuthorNames ? `${authorName}, ${coAuthorNames}` : authorName;
 const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
 ---
@@ -82,7 +83,7 @@ const displayIsbn = publication.data.isbn13 || publication.data.isbn10 || '';
         class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
-        onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+        onerror={`this.onerror=null;this.src='${getPath(PLACEHOLDER_PUBLICATION)}';`}
       />
       <div class="absolute inset-0 bg-gradient-to-t from-primary/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
 

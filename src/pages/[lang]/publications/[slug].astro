@@ -5,6 +5,7 @@ import PublicationCard from '../../../components/PublicationCard.astro';
 import { useTranslations, getPath } from '../../../i18n/utils';
 import { languages } from '../../../i18n/ui';
 import { parseMarkdown, stripMarkdown } from '../../../utils/markdown';
+import { getPublicationThumb, getPublicationDetail, getAuthorThumb, PLACEHOLDER_PUBLICATION } from '../../../utils/images';
 import { Icon } from 'astro-icon/components';
 
 export async function getStaticPaths() {
@@ -120,9 +121,11 @@ const relatedPublications = allPublications
   .slice(0, 3)
   .map((x) => x.pub);
 
-const frontCoverSrc = getPath(publication.data.cover);
-const backCoverSrc = publication.data.back ? getPath(publication.data.back) : null;
-const placeholderCoverSrc = getPath('/images/placeholder-publication.png');
+const frontCoverSrc = getPath(getPublicationDetail(publication.data.cover));
+const backCoverSrc = publication.data.back ? getPath(getPublicationDetail(publication.data.back)) : null;
+const frontCoverThumbSrc = getPath(getPublicationThumb(publication.data.cover));
+const backCoverThumbSrc = publication.data.back ? getPath(getPublicationThumb(publication.data.back)) : null;
+const placeholderCoverSrc = getPath(PLACEHOLDER_PUBLICATION);
 const detailHref = getPath(`/${pageLang}/publications/${publication.id}`);
 const displayAuthorName = [
   author?.data?.name || getAuthorName(publication.data.author),
@@ -259,7 +262,7 @@ const breadcrumbJsonLd = {
               >
                 <span class="w-9 h-12 flex items-center justify-center shrink-0">
                   <img
-                    src={frontCoverSrc}
+                    src={frontCoverThumbSrc}
                     alt=""
                     class="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-sm"
                     onerror={`this.onerror=null;this.src='${placeholderCoverSrc}';`}
@@ -276,7 +279,7 @@ const breadcrumbJsonLd = {
               >
                 <span class="w-9 h-12 flex items-center justify-center shrink-0">
                   <img
-                    src={backCoverSrc}
+                    src={backCoverThumbSrc}
                     alt=""
                     class="max-w-full max-h-full w-auto h-auto object-contain rounded-[2px] shadow-sm"
                     onerror="this.closest('button').classList.add('hidden');"
@@ -331,7 +334,7 @@ const breadcrumbJsonLd = {
               {author.data.photo && (
                 <div class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-gray-100 shrink-0 bg-gray-50">
                   <img
-                    src={getPath(author.data.photo)}
+                    src={getPath(getAuthorThumb(author.data.photo))}
                     alt={author.data.name}
                     class="w-full h-full object-cover"
                     onerror="this.parentElement.style.display='none'"
@@ -358,7 +361,7 @@ const breadcrumbJsonLd = {
                 {ca.data.photo && (
                   <div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-gray-100 shrink-0 bg-gray-50">
                     <img
-                      src={getPath(ca.data.photo)}
+                      src={getPath(getAuthorThumb(ca.data.photo))}
                       alt={ca.data.name}
                       class="w-full h-full object-cover"
                       onerror="this.parentElement.style.display='none'"
@@ -404,7 +407,7 @@ const breadcrumbJsonLd = {
                   data-author={displayAuthorName}
                   data-isbn={displayIsbn}
                   data-price={publication.data.price != null ? String(publication.data.price) : ''}
-                  data-cover={frontCoverSrc}
+                  data-cover={frontCoverThumbSrc}
                   data-url={detailHref}
                   data-release-date={publication.data.publicationDate ? publication.data.publicationDate.toISOString() : ''}
                   data-label-add={t('watchlist.add')}

@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { useTranslations, getPath } from '../i18n/utils';
+import { getPublicationThumb, PLACEHOLDER_PUBLICATION } from '../utils/images';
 import type { languages } from '../i18n/ui';
 import PublicationCard from './PublicationCard.astro';
 import { Icon } from 'astro-icon/components';
@@ -95,12 +96,12 @@ const langCounts = {
               title={heroBooks[1].data.title}
             >
               <img
-                src={getPath(heroBooks[1].data.cover)}
+                src={getPath(getPublicationThumb(heroBooks[1].data.cover))}
                 alt={heroBooks[1].data.title}
                 class="w-full h-full object-cover"
                 loading="eager"
                 decoding="async"
-                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+                onerror={`this.onerror=null;this.src='${getPath(PLACEHOLDER_PUBLICATION)}';`}
               />
             </a>
 
@@ -111,12 +112,12 @@ const langCounts = {
               title={heroBooks[2].data.title}
             >
               <img
-                src={getPath(heroBooks[2].data.cover)}
+                src={getPath(getPublicationThumb(heroBooks[2].data.cover))}
                 alt={heroBooks[2].data.title}
                 class="w-full h-full object-cover"
                 loading="eager"
                 decoding="async"
-                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+                onerror={`this.onerror=null;this.src='${getPath(PLACEHOLDER_PUBLICATION)}';`}
               />
             </a>
 
@@ -127,12 +128,12 @@ const langCounts = {
               title={heroBooks[0].data.title}
             >
               <img
-                src={getPath(heroBooks[0].data.cover)}
+                src={getPath(getPublicationThumb(heroBooks[0].data.cover))}
                 alt={heroBooks[0].data.title}
                 class="w-full h-full object-cover"
                 loading="eager"
                 decoding="async"
-                onerror={`this.onerror=null;this.src='${getPath('/images/placeholder-publication.png')}';`}
+                onerror={`this.onerror=null;this.src='${getPath(PLACEHOLDER_PUBLICATION)}';`}
               />
             </a>
           </div>
